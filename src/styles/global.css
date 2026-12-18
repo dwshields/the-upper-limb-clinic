@@ -1,0 +1,57 @@
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --color-navy-950: #071930;
+  --color-navy-900: #0B2545;
+  --color-navy-800: #133B63;
+  --color-navy-700: #1D4E7A;
+  --color-navy-100: #E6EFF7;
+  --color-navy-50: #F2F7FB;
+
+  --color-clinical-700: #0B5D69;
+  --color-clinical-600: #0E7490;
+  --color-clinical-500: #0891B2;
+  --color-clinical-100: #E0F4F7;
+  --color-clinical-50: #F0FAFC;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    color: #1E293B;
+    background-color: #FFFFFF;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+}
+
+/* Clinical prose styling for condition, procedure, and rehab pages */
+.clinical-prose {
+  --tw-prose-headings: #0B2545;
+  --tw-prose-body: #334155;
+  --tw-prose-bold: #0B2545;
+  --tw-prose-links: #0E7490;
+  --tw-prose-bullets: #0E7490;
+}
+
+/* Print-friendly styles for Patient Information & Rehab Protocols */
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+    font-size: 11pt !important;
+  }
+  a[href]::after {
+    content: "";
+  }
+}

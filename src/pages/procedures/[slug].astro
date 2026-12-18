@@ -1,0 +1,103 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CLINIC } from '../../data/clinic';
+import { withBase } from '../../utils/url';
+
+export async function getStaticPaths() {
+  const entries = await getCollection('procedures');
+  return entries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+---
+
+<BaseLayout
+  title={`${entry.data.title} | ${CLINIC.name}`}
+  description={entry.data.summary}
+>
+  <section class="bg-navy-50 border-b border-slate-200 py-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-xs font-medium text-slate-500 mb-4 no-print">
+        <a href={withBase('/procedures')} class="hover:text-clinical-700">Procedures</a>
+        <span class="mx-2">/</span>
+        <span class="text-navy-900">{entry.data.category}</span>
+      </nav>
+      <h1 class="text-3xl sm:text-4xl font-bold text-navy-900 mb-3">{entry.data.title}</h1>
+      <p class="text-slate-600 text-lg leading-relaxed max-w-3xl">{entry.data.summary}</p>
+    </div>
+  </section>
+
+  <section class="py-12">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-3 gap-10">
+      <div class="lg:col-span-2 space-y-8">
+        <!-- At-a-Glance Recovery Table -->
+        <div class="rounded-xl border border-slate-200 overflow-hidden bg-white">
+          <div class="bg-navy-900 text-white px-5 py-3 text-sm font-bold">
+            Procedure Overview &amp; Typical Recovery Milestones
+          </div>
+          <dl class="divide-y divide-slate-200 text-sm">
+            <div class="grid grid-cols-3 gap-4 px-5 py-3.5">
+              <dt class="font-semibold text-navy-900">Anaesthetic</dt>
+              <dd class="col-span-2 text-slate-700">{entry.data.anaesthetic}</dd>
+            </div>
+            <div class="grid grid-cols-3 gap-4 px-5 py-3.5">
+              <dt class="font-semibold text-navy-900">Hospital Stay</dt>
+              <dd class="col-span-2 text-slate-700">{entry.data.hospitalStay}</dd>
+            </div>
+            <div class="grid grid-cols-3 gap-4 px-5 py-3.5">
+              <dt class="font-semibold text-navy-900">Sling / Splint</dt>
+              <dd class="col-span-2 text-slate-700">{entry.data.slingOrSplint}</dd>
+            </div>
+            <div class="grid grid-cols-3 gap-4 px-5 py-3.5">
+              <dt class="font-semibold text-navy-900">Return to Driving</dt>
+              <dd class="col-span-2 text-slate-700">{entry.data.returnToDriving}</dd>
+            </div>
+            <div class="grid grid-cols-3 gap-4 px-5 py-3.5">
+              <dt class="font-semibold text-navy-900">Return to Work</dt>
+              <dd class="col-span-2 text-slate-700">{entry.data.returnToDeskWork}</dd>
+            </div>
+          </dl>
+        </div>
+
+        <article class="prose prose-slate clinical-prose max-w-none">
+          <Content />
+        </article>
+      </div>
+
+      <aside class="space-y-6 no-print">
+        {entry.data.relatedRehab && (
+          <div class="p-6 rounded-xl border border-clinical-600/30 bg-clinical-50">
+            <h3 class="font-bold text-navy-900 mb-2">Post-Operative Rehab</h3>
+            <p class="text-xs text-slate-600 leading-relaxed mb-4">
+              View or print the phased physiotherapy protocol for this procedure.
+            </p>
+            <a
+              href={withBase(`/rehabilitation/${entry.data.relatedRehab}`)}
+              class="inline-block text-sm font-semibold text-clinical-700 hover:underline"
+            >
+              Open Rehabilitation Protocol →
+            </a>
+          </div>
+        )}
+
+        <div class="p-6 rounded-xl bg-navy-900 text-white">
+          <h3 class="font-bold text-lg mb-2">Questions About Surgery?</h3>
+          <p class="text-xs text-slate-300 leading-relaxed mb-4">
+            Every procedure is tailored to your scan findings and personal goals. Arrange a consultation with Mr. Shields to discuss your options.
+          </p>
+          <a
+            href={withBase('/appointments')}
+            class="block w-full text-center px-4 py-2.5 rounded-lg bg-clinical-500 text-white text-sm font-semibold hover:bg-clinical-600 transition-colors"
+          >
+            Book Consultation
+          </a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</BaseLayout>

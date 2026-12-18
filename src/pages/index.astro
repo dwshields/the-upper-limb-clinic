@@ -1,0 +1,302 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CLINIC } from '../data/clinic';
+import { withBase } from '../utils/url';
+
+const conditions = (await getCollection('conditions')).sort((a, b) => a.data.order - b.data.order);
+const rehabProtocols = (await getCollection('rehab')).sort((a, b) => a.data.order - b.data.order);
+
+const regionLabels: Record<string, string> = {
+  shoulder: 'Shoulder',
+  elbow: 'Elbow',
+  'wrist-hand': 'Wrist & Hand',
+};
+---
+
+<BaseLayout>
+  <!-- Hero Section -->
+  <section class="relative overflow-hidden bg-gradient-to-b from-navy-50 via-white to-white border-b border-slate-200/80">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-clinical-100 text-clinical-700 text-xs font-semibold tracking-wide uppercase mb-6">
+            <span class="w-2 h-2 rounded-full bg-clinical-600"></span>
+            Ross Hall Hospital, Glasgow
+          </div>
+          <h1 class="text-4xl sm:text-5xl font-bold text-navy-900 leading-[1.12] mb-6">
+            Specialist Shoulder, Elbow, Wrist &amp; Hand Care
+          </h1>
+          <p class="text-lg text-slate-600 leading-relaxed mb-8 max-w-2xl">
+            Consultant-led diagnosis, evidence-based non-surgical care, and modern arthroscopic &amp; reconstructive surgery — delivered personally by <strong class="text-navy-900">{CLINIC.leadClinician.name}</strong>.
+          </p>
+          <div class="flex flex-wrap gap-3.5 mb-10">
+            <a
+              href={withBase('/appointments')}
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-clinical-600 text-white font-semibold hover:bg-clinical-700 transition-colors shadow-sm"
+            >
+              Book a Consultation
+            </a>
+            <a
+              href={withBase('/conditions')}
+              class="inline-flex items-center justify-center px-6 py-3.5 rounded-lg bg-white text-navy-900 font-semibold border border-slate-300 hover:border-navy-900 hover:bg-slate-50 transition-colors"
+            >
+              Explore Conditions
+            </a>
+          </div>
+
+          <!-- Clinical Trust Strip -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-slate-200">
+            <div>
+              <div class="text-sm font-bold text-navy-900">Triple Fellowship-Trained</div>
+              <div class="text-xs text-slate-500 mt-0.5">Bern · Wrightington · Sheffield</div>
+            </div>
+            <div>
+              <div class="text-sm font-bold text-navy-900">Academic &amp; NHS Consultant</div>
+              <div class="text-xs text-slate-500 mt-0.5">QEUH &amp; University of Glasgow</div>
+            </div>
+            <div>
+              <div class="text-sm font-bold text-navy-900">Insured &amp; Self-Pay</div>
+              <div class="text-xs text-slate-500 mt-0.5">Bupa, AXA, Aviva, Vitality &amp; more</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Consultant Summary Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-lg shadow-slate-200/50 p-7 sm:p-8">
+            <div class="flex items-center gap-4 pb-6 border-b border-slate-100">
+              <div class="w-16 h-16 rounded-xl bg-navy-900 text-white flex items-center justify-center font-display font-bold text-xl shrink-0">
+                DS
+              </div>
+              <div>
+                <h2 class="text-xl font-bold text-navy-900">{CLINIC.leadClinician.name}</h2>
+                <p class="text-xs font-semibold text-clinical-700 uppercase tracking-wide mt-0.5">
+                  {CLINIC.leadClinician.qualifications}
+                </p>
+                <p class="text-sm text-slate-500 mt-0.5">{CLINIC.leadClinician.title}</p>
+              </div>
+            </div>
+
+            <dl class="mt-6 space-y-4 text-sm">
+              <div class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-clinical-600 mt-2 shrink-0"></span>
+                <div>
+                  <dt class="font-semibold text-navy-900">Private Practice</dt>
+                  <dd class="text-slate-600">{CLINIC.location.hospital}, {CLINIC.location.city}</dd>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-clinical-600 mt-2 shrink-0"></span>
+                <div>
+                  <dt class="font-semibold text-navy-900">NHS &amp; Academic Role</dt>
+                  <dd class="text-slate-600">Queen Elizabeth University Hospital &amp; Honorary Clinical Associate Professor, University of Glasgow</dd>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="w-1.5 h-1.5 rounded-full bg-clinical-600 mt-2 shrink-0"></span>
+                <div>
+                  <dt class="font-semibold text-navy-900">Direct Appointments</dt>
+                  <dd class="text-slate-600">
+                    <a href={CLINIC.contact.phoneHref} class="text-clinical-700 font-semibold hover:underline">
+                      {CLINIC.contact.phoneDisplay}
+                    </a>
+                    <span class="mx-1.5 text-slate-300">·</span>
+                    <a href={CLINIC.contact.whatsappHref} target="_blank" rel="noopener" class="text-clinical-700 hover:underline">
+                      WhatsApp
+                    </a>
+                  </dd>
+                </div>
+              </div>
+            </dl>
+
+            <div class="mt-6 pt-5 border-t border-slate-100 flex items-center justify-between">
+              <a href={withBase('/about')} class="text-sm font-semibold text-clinical-700 hover:text-navy-900">
+                View full biography &amp; fellowships →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Symptom-Led Pathways (Glasgow Shoulder Clinic style) -->
+  <section class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <p class="text-xs font-semibold uppercase tracking-wider text-clinical-700 mb-2">How Can We Help?</p>
+        <h2 class="text-3xl font-bold text-navy-900 mb-3">Find Guidance by Symptom or Region</h2>
+        <p class="text-slate-600">
+          You don’t need a medical diagnosis before getting in touch. Start with the problem affecting your daily life or sport.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {CLINIC.symptomPathways.map((item) => (
+          <a
+            href={withBase(item.href)}
+            class="group flex flex-col justify-between p-6 rounded-xl bg-slate-50 border border-slate-200/90 hover:bg-white hover:border-clinical-600 hover:shadow-md transition-all"
+          >
+            <div>
+              <span class="inline-block px-2.5 py-1 rounded-md bg-clinical-100 text-clinical-700 text-xs font-semibold mb-4">
+                {item.tag}
+              </span>
+              <h3 class="text-lg font-bold text-navy-900 group-hover:text-clinical-700 transition-colors mb-2">
+                {item.title}
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                {item.description}
+              </p>
+            </div>
+            <div class="mt-5 text-sm font-semibold text-clinical-700 group-hover:translate-x-0.5 transition-transform">
+              Explore options →
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Clinical Pathway / Patient Journey -->
+  <section class="py-16 lg:py-20 bg-navy-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-12">
+        <p class="text-xs font-semibold uppercase tracking-wider text-sky-300 mb-2">Clinical Pathway</p>
+        <h2 class="text-3xl font-bold mb-3">A Clear, Consultant-Led Journey</h2>
+        <p class="text-slate-300">
+          From initial assessment and rapid diagnostics through to surgery or non-operative recovery, every stage is coordinated around clear evidence and realistic expectations.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        {CLINIC.patientJourney.map((item) => (
+          <div class="p-6 rounded-xl bg-navy-800/70 border border-navy-700">
+            <div class="font-display text-2xl font-bold text-sky-300 mb-3">{item.step}</div>
+            <h3 class="text-lg font-bold text-white mb-2">{item.title}</h3>
+            <p class="text-sm text-slate-300 leading-relaxed">{item.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Conditions Directory Preview -->
+  <section class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-semibold uppercase tracking-wider text-clinical-700 mb-2">Patient Education Hub</p>
+          <h2 class="text-3xl font-bold text-navy-900">Common Conditions Treated</h2>
+        </div>
+        <a href={withBase('/conditions')} class="text-sm font-semibold text-clinical-700 hover:text-navy-900">
+          View all conditions →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {conditions.slice(0, 6).map((entry) => (
+          <a
+            href={withBase(`/conditions/${entry.id}`)}
+            class="group p-6 rounded-xl border border-slate-200 hover:border-clinical-600 hover:shadow-sm transition-all flex flex-col justify-between"
+          >
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-clinical-700">
+                {regionLabels[entry.data.region]}
+              </span>
+              <h3 class="text-lg font-bold text-navy-900 group-hover:text-clinical-700 mt-1.5 mb-2">
+                {entry.data.title}
+              </h3>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                {entry.data.summary}
+              </p>
+            </div>
+            <div class="mt-4 pt-4 border-t border-slate-100 text-sm font-semibold text-navy-900 group-hover:text-clinical-700">
+              Read clinical guide →
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Rehabilitation Protocols Preview (ShoulderDoc style) -->
+  <section class="py-16 lg:py-20 bg-slate-50 border-y border-slate-200">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div class="max-w-2xl">
+          <p class="text-xs font-semibold uppercase tracking-wider text-clinical-700 mb-2">For Patients &amp; Physiotherapists</p>
+          <h2 class="text-3xl font-bold text-navy-900 mb-2">Rehabilitation Protocols</h2>
+          <p class="text-slate-600">
+            Clear, phase-by-phase post-operative milestones and precautions — print-ready for you and your treating physiotherapist.
+          </p>
+        </div>
+        <a href={withBase('/rehabilitation')} class="text-sm font-semibold text-clinical-700 hover:text-navy-900">
+          All protocols →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {rehabProtocols.map((protocol) => (
+          <a
+            href={withBase(`/rehabilitation/${protocol.id}`)}
+            class="group bg-white p-6 rounded-xl border border-slate-200 hover:border-clinical-600 hover:shadow-sm transition-all"
+          >
+            <div class="text-xs font-semibold text-clinical-700 uppercase tracking-wider mb-2">
+              {protocol.data.type}
+            </div>
+            <h3 class="text-lg font-bold text-navy-900 group-hover:text-clinical-700 mb-2">
+              {protocol.data.title}
+            </h3>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              {protocol.data.summary}
+            </p>
+            <div class="text-xs text-slate-500 pt-3 border-t border-slate-100">
+              <strong class="text-navy-900">Sling:</strong> {protocol.data.slingDuration}
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Insurers & Booking CTA -->
+  <section class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-8">
+        <p class="text-xs font-semibold uppercase tracking-wider text-clinical-700 mb-2">Recognised Provider</p>
+        <h2 class="text-2xl font-bold text-navy-900">Major Medical Insurers &amp; Self-Pay</h2>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-3 mb-14">
+        {CLINIC.insurers.map((insurer) => (
+          <span class="px-4 py-2 rounded-lg bg-slate-50 border border-slate-200 text-sm font-semibold text-navy-900">
+            {insurer}
+          </span>
+        ))}
+      </div>
+
+      <div class="rounded-2xl bg-navy-900 text-white p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
+        <div class="max-w-2xl">
+          <h2 class="text-2xl sm:text-3xl font-bold mb-3">Ready to arrange a consultation?</h2>
+          <p class="text-slate-300 leading-relaxed">
+            Appointments are held at Ross Hall Hospital, Glasgow. Contact our clinic team directly by phone, email, or WhatsApp — no GP referral is needed for self-pay consultations.
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-3 shrink-0">
+          <a
+            href={withBase('/appointments')}
+            class="px-6 py-3.5 rounded-lg bg-clinical-500 text-white font-semibold hover:bg-clinical-600 transition-colors"
+          >
+            Book Appointment
+          </a>
+          <a
+            href={CLINIC.contact.phoneHref}
+            class="px-6 py-3.5 rounded-lg bg-white/10 text-white font-semibold border border-white/20 hover:bg-white/20 transition-colors"
+          >
+            {CLINIC.contact.phoneDisplay}
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

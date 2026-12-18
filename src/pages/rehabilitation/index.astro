@@ -1,0 +1,56 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CLINIC } from '../../data/clinic';
+import { withBase } from '../../utils/url';
+
+const protocols = (await getCollection('rehab')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout
+  title={`Rehabilitation Protocols | ${CLINIC.name}`}
+  description="Structured, print-ready post-operative and non-operative shoulder and upper limb rehabilitation protocols for patients and physiotherapists."
+>
+  <section class="bg-navy-50 border-b border-slate-200 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-wider text-clinical-700 mb-2">Recovery &amp; Physiotherapy</p>
+      <h1 class="text-3xl sm:text-4xl font-bold text-navy-900 mb-3">Rehabilitation Protocols</h1>
+      <p class="text-slate-600 max-w-2xl">
+        Evidence-based, phase-by-phase recovery frameworks designed to bridge care between Mr. David Shields, patients, and treating physiotherapists.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {protocols.map((protocol) => (
+          <a
+            href={withBase(`/rehabilitation/${protocol.id}`)}
+            class="group p-6 rounded-xl border border-slate-200 bg-white hover:border-clinical-600 hover:shadow-md transition-all flex flex-col justify-between"
+          >
+            <div>
+              <span class="inline-block px-2.5 py-0.5 rounded bg-clinical-100 text-clinical-700 text-xs font-semibold mb-3">
+                {protocol.data.type}
+              </span>
+              <h2 class="text-xl font-bold text-navy-900 group-hover:text-clinical-700 mb-2">
+                {protocol.data.title}
+              </h2>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                {protocol.data.summary}
+              </p>
+            </div>
+            <div class="pt-4 border-t border-slate-100 text-xs text-slate-500 space-y-1">
+              <div><strong class="text-navy-900">Sling:</strong> {protocol.data.slingDuration}</div>
+              <div><strong class="text-navy-900">Timeline:</strong> {protocol.data.expectedRecovery}</div>
+            </div>
+          </a>
+        ))}
+      </div>
+
+      <div class="p-6 rounded-xl bg-amber-50 border border-amber-200 text-sm text-amber-950">
+        <strong>Clinical Guidance Notice:</strong> These protocols represent standard guidelines for patients under the care of Mr. David Shields. Always follow any patient-specific modifications recorded on your operative discharge summary or advised by your treating physiotherapist.
+      </div>
+    </div>
+  </section>
+</BaseLayout>

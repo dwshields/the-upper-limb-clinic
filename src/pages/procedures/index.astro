@@ -1,0 +1,50 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { CLINIC } from '../../data/clinic';
+import { withBase } from '../../utils/url';
+
+const procedures = (await getCollection('procedures')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout
+  title={`Surgical & Non-Surgical Procedures | ${CLINIC.name}`}
+  description="Detailed patient guides for arthroscopic shoulder surgery, joint replacement, nerve decompression, and ultrasound-guided injections."
+>
+  <section class="bg-navy-50 border-b border-slate-200 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-wider text-clinical-700 mb-2">Interventions &amp; Surgery</p>
+      <h1 class="text-3xl sm:text-4xl font-bold text-navy-900 mb-3">Surgical &amp; Non-Surgical Procedures</h1>
+      <p class="text-slate-600 max-w-2xl">
+        Transparent information on anaesthetic options, hospital stay, sling requirements, and realistic recovery timelines.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      {procedures.map((proc) => (
+        <a
+          href={withBase(`/procedures/${proc.id}`)}
+          class="group p-6 rounded-xl border border-slate-200 bg-white hover:border-clinical-600 hover:shadow-md transition-all flex flex-col justify-between"
+        >
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded bg-navy-100 text-navy-900 text-xs font-semibold mb-3">
+              {proc.data.category}
+            </span>
+            <h2 class="text-xl font-bold text-navy-900 group-hover:text-clinical-700 mb-2">
+              {proc.data.title}
+            </h2>
+            <p class="text-sm text-slate-600 leading-relaxed mb-4">
+              {proc.data.summary}
+            </p>
+          </div>
+          <div class="pt-4 border-t border-slate-100 space-y-1 text-xs text-slate-500">
+            <div><strong class="text-navy-900">Stay:</strong> {proc.data.hospitalStay}</div>
+            <div><strong class="text-navy-900">Driving:</strong> {proc.data.returnToDriving}</div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+</BaseLayout>

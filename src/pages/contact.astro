@@ -1,0 +1,98 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CLINIC } from '../data/clinic';
+---
+
+<BaseLayout
+  title={`Contact & Referrals | ${CLINIC.name}`}
+  description="Contact Mr. David Shields and medical secretary Catherine Garcia at Ross Hall Hospital, Glasgow."
+>
+  <section class="bg-navy-50 border-b border-slate-200 py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-wider text-clinical-700 mb-2">Get in Touch</p>
+      <h1 class="text-3xl sm:text-4xl font-bold text-navy-900 mb-3">Contact &amp; Clinic Location</h1>
+      <p class="text-slate-600 max-w-2xl">
+        Reach our clinic team for appointment bookings, insurance queries, post-operative questions, or GP &amp; physiotherapy referrals.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 gap-8">
+      <!-- Direct Contact -->
+      <div class="p-7 rounded-xl border border-slate-200 bg-white space-y-5">
+        <h2 class="text-xl font-bold text-navy-900">Clinic Enquiries &amp; Secretary</h2>
+        <dl class="space-y-4 text-sm">
+          <div>
+            <dt class="font-semibold text-navy-900">Phone / WhatsApp</dt>
+            <dd class="mt-1 flex flex-wrap gap-3">
+              <a href={CLINIC.contact.phoneHref} class="text-clinical-700 font-semibold hover:underline">
+                {CLINIC.contact.phoneDisplay}
+              </a>
+              <span class="text-slate-300">|</span>
+              <a href={CLINIC.contact.whatsappHref} target="_blank" rel="noopener" class="text-clinical-700 hover:underline">
+                Message on WhatsApp →
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-navy-900">General Clinic Email</dt>
+            <dd class="mt-1">
+              <a href={`mailto:${CLINIC.contact.email}`} class="text-clinical-700 hover:underline">
+                {CLINIC.contact.email}
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-navy-900">{CLINIC.contact.secretaryRole}</dt>
+            <dd class="mt-1 text-slate-600">
+              {CLINIC.contact.secretaryName} —{' '}
+              <a href={`mailto:${CLINIC.contact.secretaryEmail}`} class="text-clinical-700 hover:underline">
+                {CLINIC.contact.secretaryEmail}
+              </a>
+            </dd>
+          </div>
+        </dl>
+
+        <div class="pt-4 border-t border-slate-100">
+          <h3 class="text-sm font-bold text-navy-900 mb-1.5">For GPs &amp; Physiotherapists</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Referral letters and imaging reports can be emailed directly to{' '}
+            <a href={`mailto:${CLINIC.contact.secretaryEmail}`} class="text-clinical-700 hover:underline">
+              {CLINIC.contact.secretaryEmail}
+            </a>
+            . Urgent trauma or acute tendon injury referrals are prioritised wherever possible.
+          </p>
+        </div>
+      </div>
+
+      <!-- Hospital Location -->
+      <div class="p-7 rounded-xl border border-slate-200 bg-slate-50 flex flex-col justify-between">
+        <div>
+          <h2 class="text-xl font-bold text-navy-900 mb-4">Clinic Location</h2>
+          <address class="not-italic text-sm text-slate-700 space-y-1 mb-6">
+            <p class="font-bold text-navy-900 text-base">{CLINIC.location.hospital}</p>
+            <p>{CLINIC.location.group}</p>
+            <p>{CLINIC.location.addressLine1}</p>
+            <p>{CLINIC.location.city}, {CLINIC.location.postcode}</p>
+            <p>{CLINIC.location.country}</p>
+          </address>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Ross Hall Hospital is located in south-west Glasgow with free on-site patient parking and easy access from the M8 and M77 motorways.
+          </p>
+        </div>
+
+        <div class="mt-6 pt-5 border-t border-slate-200">
+          <a
+            href={CLINIC.location.mapsUrl}
+            target="_blank"
+            rel="noopener"
+            class="inline-flex items-center justify-center px-5 py-2.5 rounded-lg bg-navy-900 text-white text-sm font-semibold hover:bg-clinical-700 transition-colors"
+          >
+            Open in Google Maps →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
