@@ -5,15 +5,23 @@ export const CLINIC = {
   domain: 'www.theupperlimbclinic.co.uk',
   leadClinician: {
     name: 'Mr. David Shields',
-    qualifications: 'MBChB, MSc, FRCS (Tr & Orth)',
+    qualifications: 'MBChB, MSc, PhD, DipMedEd, FRCS (Tr & Orth)',
     title: 'Consultant Trauma & Orthopaedic Surgeon',
     subspecialty: 'Specialist in Shoulder, Elbow, Wrist & Hand Surgery',
     nhsRole: 'Consultant Orthopaedic Surgeon, Queen Elizabeth University Hospital, Glasgow',
     academicRole: 'Honorary Clinical Associate Professor, University of Glasgow',
+    editorialRole: 'Editor, McRae’s Orthopaedic Textbook',
+    degrees: [
+      'MBChB — University of Glasgow',
+      'PhD in Biomedical Engineering — University of Glasgow',
+      'MSc in Trauma Surgery — Swansea University',
+      'Diploma in Medical Education — University of Dundee',
+      'FRCS (Trauma & Orthopaedics)',
+    ],
     fellowships: [
       {
         location: 'Bern, Switzerland',
-        detail: 'International Upper Limb & Shoulder Reconstruction Fellowship',
+        detail: 'AO Trauma International Fellowship',
       },
       {
         location: 'Wrightington, UK',
@@ -21,11 +29,17 @@ export const CLINIC = {
       },
       {
         location: 'Sheffield, UK',
-        detail: 'Shoulder & Elbow Surgery Fellowship',
+        detail: 'Trauma & Limb Reconstruction Fellowship',
       },
     ],
+    memberships: [
+      { abbr: 'BESS', name: 'British Elbow & Shoulder Society' },
+      { abbr: 'OTS', name: 'Orthopaedic Trauma Society' },
+      { abbr: 'BLRS', name: 'British Limb Reconstruction Society' },
+      { abbr: 'BAJIS', name: 'Bone & Joint Infection Society' },
+    ],
     bioSummary:
-      'Mr. David Shields is a triple fellowship-trained Consultant Trauma & Orthopaedic Surgeon specialising exclusively in conditions of the shoulder, elbow, wrist, and hand. Combining evidence-based surgical precision with clear, unhurried patient communication, he provides consultant-led care from initial diagnosis through to full rehabilitation.',
+      'Mr. David Shields is a triple fellowship-trained Consultant Trauma & Orthopaedic Surgeon specialising exclusively in conditions of the shoulder, elbow, wrist, and hand. Holding a PhD in Biomedical Engineering and serving as Editor of McRae’s Orthopaedic Textbook, he combines academic rigour and modern surgical precision with clear, unhurried patient care.',
   },
   location: {
     hospital: 'Ross Hall Hospital',
@@ -54,6 +68,108 @@ export const CLINIC = {
     'Cigna',
     'Healix',
     'Self-Pay Welcome',
+  ],
+  clinicalStats: [
+    { value: '3×', label: 'Specialist Fellowships', detail: 'Bern · Wrightington · Sheffield' },
+    { value: 'PhD', label: 'Biomedical Engineering', detail: 'University of Glasgow' },
+    { value: 'BESS', label: 'Society Member', detail: 'British Elbow & Shoulder Society' },
+    { value: '100%', label: 'Consultant-Led', detail: 'Direct care at Ross Hall Hospital' },
+  ],
+  jointFinder: [
+    {
+      id: 'shoulder',
+      label: 'Shoulder',
+      headline: 'Shoulder Pain, Weakness or Instability',
+      intro: 'Select the symptom closest to what you are experiencing to explore likely causes, scans, and treatment pathways.',
+      symptoms: [
+        {
+          symptom: 'Night pain & weakness lifting the arm',
+          likelyCondition: 'Rotator Cuff Tear / Impingement',
+          href: '/conditions/rotator-cuff-tear',
+          rehabHref: '/rehabilitation/rotator-cuff-repair-protocol',
+          typicalNextStep: 'Clinical exam + Ultrasound or MRI; physiotherapy, injection, or keyhole repair.',
+        },
+        {
+          symptom: 'Progressive stiffness in all directions',
+          likelyCondition: 'Frozen Shoulder (Adhesive Capsulitis)',
+          href: '/conditions/frozen-shoulder',
+          rehabHref: '/rehabilitation',
+          typicalNextStep: 'Plain X-ray + ultrasound-guided steroid injection or hydrodilatation.',
+        },
+        {
+          symptom: 'Dislocation, slipping, or sports injury',
+          likelyCondition: 'Shoulder Instability & Labral Tear',
+          href: '/conditions/shoulder-instability',
+          rehabHref: '/rehabilitation/shoulder-stabilisation-protocol',
+          typicalNextStep: 'MRI arthrogram / 3D CT; specialist rehab, Bankart repair, or Latarjet.',
+        },
+        {
+          symptom: 'Deep grinding ache & loss of rotation',
+          likelyCondition: 'Shoulder Osteoarthritis',
+          href: '/conditions/shoulder-arthritis',
+          rehabHref: '/rehabilitation/shoulder-replacement-protocol',
+          typicalNextStep: 'X-ray & 3D CT planning; injections or Anatomic / Reverse Shoulder Replacement.',
+        },
+      ],
+    },
+    {
+      id: 'elbow',
+      label: 'Elbow',
+      headline: 'Elbow Tendon Pain, Stiffness or Nerve Tingling',
+      intro: 'Most elbow overload injuries settle with targeted loading programmes; nerve entrapment benefits from timely assessment.',
+      symptoms: [
+        {
+          symptom: 'Outer or inner elbow pain when gripping',
+          likelyCondition: 'Tennis / Golfer’s Elbow',
+          href: '/conditions/tennis-golfers-elbow',
+          rehabHref: '/rehabilitation',
+          typicalNextStep: 'Eccentric physiotherapy, bracing, or targeted ultrasound-guided intervention.',
+        },
+        {
+          symptom: 'Pins & needles in ring and little fingers',
+          likelyCondition: 'Cubital Tunnel Syndrome (Ulnar Nerve)',
+          href: '/conditions/cubital-tunnel-syndrome',
+          rehabHref: '/rehabilitation',
+          typicalNextStep: 'Night splinting, nerve conduction studies, or day-case ulnar nerve release.',
+        },
+        {
+          symptom: 'Post-traumatic stiffness or locking',
+          likelyCondition: 'Elbow Arthritis / Fracture Sequelae',
+          href: '/procedures',
+          rehabHref: '/rehabilitation',
+          typicalNextStep: 'CT assessment & keyhole elbow arthroscopy or reconstruction.',
+        },
+      ],
+    },
+    {
+      id: 'wrist-hand',
+      label: 'Wrist & Hand',
+      headline: 'Hand Numbness, Catching Fingers or Cords',
+      intro: 'Many wrist and hand procedures are performed comfortably as wide-awake local anaesthetic day cases.',
+      symptoms: [
+        {
+          symptom: 'Waking at night with numb thumb & index fingers',
+          likelyCondition: 'Carpal Tunnel Syndrome',
+          href: '/conditions/carpal-tunnel-syndrome',
+          rehabHref: '/procedures/carpal-tunnel-release',
+          typicalNextStep: 'Night wrist splint, steroid injection, or 15-minute local anaesthetic release.',
+        },
+        {
+          symptom: 'Palm nodules pulling fingers into a bend',
+          likelyCondition: 'Dupuytren’s Disease',
+          href: '/conditions/dupuytrens-disease',
+          rehabHref: '/conditions/dupuytrens-disease',
+          typicalNextStep: 'Observation when mild; needle fasciotomy or fasciectomy for contracture.',
+        },
+        {
+          symptom: 'Painful clicking or locking of a finger/thumb',
+          likelyCondition: 'Trigger Finger / De Quervain’s',
+          href: '/conditions/dupuytrens-disease',
+          rehabHref: '/procedures/ultrasound-guided-injections',
+          typicalNextStep: 'Targeted steroid injection or simple day-case pulley release.',
+        },
+      ],
+    },
   ],
   symptomPathways: [
     {

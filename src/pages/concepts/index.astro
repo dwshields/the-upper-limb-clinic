@@ -1,0 +1,106 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ConceptBar from '../../components/ConceptBar.astro';
+import { CLINIC } from '../../data/clinic';
+import { withBase } from '../../utils/url';
+
+const concepts = [
+  {
+    id: 'A',
+    name: 'Academic Authority & Clinical Precision',
+    href: '/concepts/a',
+    tag: 'University & Consultant Gravitas',
+    summary:
+      'Deep-navy architectural hero with a subtle biomedical grid, framed consultant portrait slot, 4-metric academic credibility strip (PhD, McRae’s Editor, Triple Fellowship, BESS), clean light-mode Symptom & Joint Finder, and dedicated Physio & Rehab Hub.',
+    bestFor:
+      'Maximising consultant authority, academic trust, and crisp hospital-grade clarity for both complex referrals and private patients.',
+  },
+  {
+    id: 'B',
+    name: 'Sports Performance & Interactive Anatomy',
+    href: '/concepts/b',
+    tag: 'Athletic · Interactive SVG Diagram',
+    summary:
+      'High-contrast dark-navy hero with crisp cyan accents, an acute sports-trauma priority banner, an interactive clickable upper-limb anatomical diagram synced live to the Symptom Finder, and clear return-to-sport milestone cards.',
+    bestFor:
+      'Standing out visually from traditional UK private clinic sites while appealing strongly to active patients, athletes, and physiotherapists.',
+  },
+  {
+    id: 'C',
+    name: 'Modern Consultant Flagship (Modular Bento)',
+    href: '/concepts/c',
+    tag: 'Contemporary · Structured Bento Grid',
+    summary:
+      'Bold dark-navy flagship header transitioning into a modern Apple/clinical Bento grid showcasing Mr. Shields’ portrait, Ross Hall booking, academic credentials, and rehab protocols — paired with the interactive Joint Finder.',
+    bestFor:
+      'A sleek, ultra-contemporary layout that surfaces every key patient action (book, check symptoms, view credentials, open rehab) with minimal scrolling.',
+  },
+];
+---
+
+<BaseLayout title={`Website Design Concepts | ${CLINIC.name}`}>
+  <ConceptBar active="overview" />
+
+  <section class="bg-navy-950 text-white py-16 border-b border-slate-800">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <p class="text-xs font-semibold uppercase tracking-wider text-sky-400 mb-3">
+        Academic &amp; Sports Orthopaedics · Live Interactive Concepts
+      </p>
+      <h1 class="text-3xl sm:text-4xl font-bold mb-4">
+        Compare 3 Homepage Concepts for The Upper Limb Clinic
+      </h1>
+      <p class="text-slate-300 max-w-2xl leading-relaxed">
+        All three concepts are live, responsive, and wired to your real clinical content and interactive Symptom &amp; Joint Finder. Open each on desktop and mobile, then tell Antigravity which direction (or mix of elements) to promote to your main homepage.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-14 bg-slate-50">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-7">
+        {concepts.map((c) => (
+          <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-7 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-4">
+                <span class="w-9 h-9 rounded-lg bg-navy-900 text-white font-display font-bold flex items-center justify-center">
+                  {c.id}
+                </span>
+                <span class="px-2.5 py-1 rounded-full bg-clinical-50 text-clinical-700 text-xs font-semibold">
+                  {c.tag}
+                </span>
+              </div>
+              <h2 class="text-xl font-bold text-navy-900 mb-3">{c.name}</h2>
+              <p class="text-sm text-slate-600 leading-relaxed mb-4">{c.summary}</p>
+              <div class="p-3.5 rounded-lg bg-slate-50 border border-slate-200/80 text-xs text-slate-600">
+                <strong class="text-navy-900 block mb-0.5">Best for:</strong>
+                {c.bestFor}
+              </div>
+            </div>
+            <a
+              href={withBase(c.href)}
+              class="mt-6 block w-full text-center px-5 py-3 rounded-lg bg-navy-900 text-white text-sm font-semibold hover:bg-clinical-600 transition-colors"
+            >
+              Launch Concept {c.id} →
+            </a>
+          </div>
+        ))}
+      </div>
+
+      <!-- Photo Slot Guidance -->
+      <div class="bg-white rounded-2xl border border-slate-200 p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+        <div class="max-w-2xl">
+          <h3 class="text-lg font-bold text-navy-900 mb-1.5">Ready for Your Headshot &amp; Clinic Photos</h3>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Each concept includes a framed consultant portrait slot. Whenever you’re ready, drop your headshot into <code class="px-1.5 py-0.5 rounded bg-slate-100 text-navy-900 text-xs">public/images/david-shields.jpg</code> (or share the photos right in Antigravity) and prompt: <em>“Add my headshot and promote Concept [A/B/C] to the main homepage.”</em>
+          </p>
+        </div>
+        <a
+          href={withBase('/concepts/a')}
+          class="shrink-0 px-5 py-2.5 rounded-lg bg-clinical-600 text-white text-sm font-semibold hover:bg-clinical-700 transition-colors"
+        >
+          Start with Concept A →
+        </a>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

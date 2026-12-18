@@ -1,0 +1,221 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ConceptBar from '../../components/ConceptBar.astro';
+import JointFinder from '../../components/JointFinder.astro';
+import { CLINIC } from '../../data/clinic';
+import { withBase } from '../../utils/url';
+
+const procedures = (await getCollection('procedures')).sort((a, b) => a.data.order - b.data.order);
+---
+
+<BaseLayout title={`Concept B · Sports Orthopaedics & Interactive Anatomy | ${CLINIC.name}`}>
+  <ConceptBar active="b" />
+
+  <!-- High-Contrast Sports Orthopaedics Hero -->
+  <section class="bg-slate-950 text-white relative overflow-hidden">
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-cyan-500/15 blur-3xl pointer-events-none"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 lg:py-22 relative">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded bg-cyan-400/15 text-cyan-300 text-xs font-bold uppercase tracking-wider mb-6 border border-cyan-400/30">
+            Sports Trauma · Arthroscopy · Reconstruction
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-[1.06] tracking-tight mb-6">
+            Restore Strength.<br />
+            <span class="text-cyan-400">Return to Movement.</span>
+          </h1>
+          <p class="text-lg text-slate-300 leading-relaxed mb-8 max-w-xl">
+            Specialist upper limb diagnosis, arthroscopic surgery, and protocol-driven rehabilitation in Glasgow — led by triple fellowship-trained surgeon <strong class="text-white">{CLINIC.leadClinician.name}</strong>.
+          </p>
+          <div class="flex flex-wrap gap-3.5">
+            <a
+              href={withBase('/appointments')}
+              class="px-6 py-3.5 rounded-lg bg-cyan-400 text-slate-950 font-bold hover:bg-cyan-300 transition-colors"
+            >
+              Book Assessment
+            </a>
+            <a
+              href="#anatomy-explorer"
+              class="px-6 py-3.5 rounded-lg bg-slate-900 text-white font-semibold border border-slate-700 hover:border-cyan-400 transition-colors"
+            >
+              Click Joint Diagram ↓
+            </a>
+          </div>
+        </div>
+
+        <!-- Portrait + Rapid Stats -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-slate-900 border border-slate-800 p-6">
+            <div class="flex items-center gap-4 pb-5 border-b border-slate-800">
+              <div class="w-20 h-20 rounded-xl bg-slate-800 border border-cyan-400/30 flex items-center justify-center font-display text-2xl font-bold text-cyan-300 shrink-0">
+                DS
+              </div>
+              <div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Lead Surgeon · Photo Slot</div>
+                <div class="text-xl font-bold text-white">{CLINIC.leadClinician.name}</div>
+                <div class="text-xs text-slate-400 mt-0.5">{CLINIC.leadClinician.qualifications}</div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3 mt-5">
+              {CLINIC.clinicalStats.map((s) => (
+                <div class="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800">
+                  <div class="font-display text-xl font-extrabold text-cyan-400">{s.value}</div>
+                  <div class="text-xs font-semibold text-white mt-0.5">{s.label}</div>
+                  <div class="text-[11px] text-slate-400">{s.detail}</div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Acute Sports Injury Priority Bar -->
+  <section class="bg-cyan-400 text-slate-950">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-wrap items-center justify-between gap-3 text-sm">
+      <div class="font-semibold">
+        <strong>Acute Sports Injury or Recent Dislocation?</strong> Early assessment &amp; rapid MRI / X-ray pathways available at Ross Hall Hospital.
+      </div>
+      <a href={CLINIC.contact.whatsappHref} target="_blank" rel="noopener" class="font-bold underline underline-offset-4 hover:opacity-80">
+        Direct WhatsApp / Call {CLINIC.contact.phoneDisplay} →
+      </a>
+    </div>
+  </section>
+
+  <!-- Interactive Anatomical Diagram + Synced Joint Finder -->
+  <section id="anatomy-explorer" class="py-16 lg:py-22 bg-slate-900 text-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-2xl mb-10">
+        <p class="text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">Interactive Anatomy Explorer</p>
+        <h2 class="text-3xl font-bold mb-2">Click a Joint to Explore Symptoms &amp; Treatments</h2>
+        <p class="text-slate-300 text-sm">
+          Select the Shoulder, Elbow, or Wrist &amp; Hand on the upper limb schematic (or use the tabs) to view evidence-based pathways.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Interactive Upper Limb SVG Hotspot Panel -->
+        <div class="lg:col-span-4 rounded-2xl bg-slate-950 border border-slate-800 p-6 flex flex-col items-center">
+          <div class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-4">
+            Interactive Upper Limb Map
+          </div>
+          <svg viewBox="0 0 260 380" class="w-full max-w-[240px] h-auto" role="img" aria-label="Interactive upper limb anatomy selector">
+            <!-- Subtle schematic torso & arm outline -->
+            <path
+              d="M92 48 C110 42, 148 44, 162 66 C176 88, 178 145, 176 196 C175 236, 170 282, 166 312 L152 356 M166 312 L176 354 M166 312 L188 342"
+              fill="none"
+              stroke="#334155"
+              stroke-width="18"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+            <path
+              d="M92 48 C110 42, 148 44, 162 66 C176 88, 178 145, 176 196 C175 236, 170 282, 166 312"
+              fill="none"
+              stroke="#64748B"
+              stroke-width="3"
+              stroke-dasharray="5 5"
+              stroke-linecap="round"
+            />
+
+            <!-- Shoulder Hotspot -->
+            <g class="cursor-pointer svg-hotspot" data-hotspot="shoulder">
+              <circle cx="152" cy="70" r="24" fill="#22D3EE" fill-opacity="0.18" class="hotspot-ring" />
+              <circle cx="152" cy="70" r="10" fill="#22D3EE" class="hotspot-dot" />
+              <text x="20" y="75" fill="#F8FAFC" font-size="13" font-weight="700">1. Shoulder</text>
+              <line x1="98" y1="70" x2="128" y2="70" stroke="#22D3EE" stroke-width="1.5" />
+            </g>
+
+            <!-- Elbow Hotspot -->
+            <g class="cursor-pointer svg-hotspot" data-hotspot="elbow">
+              <circle cx="176" cy="192" r="22" fill="#22D3EE" fill-opacity="0.12" class="hotspot-ring" />
+              <circle cx="176" cy="192" r="9" fill="#94A3B8" class="hotspot-dot" />
+              <text x="20" y="197" fill="#CBD5E1" font-size="13" font-weight="600">2. Elbow</text>
+              <line x1="88" y1="192" x2="152" y2="192" stroke="#475569" stroke-width="1.5" />
+            </g>
+
+            <!-- Wrist & Hand Hotspot -->
+            <g class="cursor-pointer svg-hotspot" data-hotspot="wrist-hand">
+              <circle cx="166" cy="312" r="22" fill="#22D3EE" fill-opacity="0.12" class="hotspot-ring" />
+              <circle cx="166" cy="312" r="9" fill="#94A3B8" class="hotspot-dot" />
+              <text x="16" y="317" fill="#CBD5E1" font-size="13" font-weight="600">3. Wrist &amp; Hand</text>
+              <line x1="118" y1="312" x2="144" y2="312" stroke="#475569" stroke-width="1.5" />
+            </g>
+          </svg>
+          <p class="text-[11px] text-slate-400 text-center mt-4">
+            Tap any highlighted joint on the schematic to update the symptom pathways.
+          </p>
+        </div>
+
+        <!-- Synced Joint Finder -->
+        <div class="lg:col-span-8">
+          <JointFinder variant="sports" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Return-to-Activity Benchmarks (Procedures Preview) -->
+  <section class="py-16 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-clinical-700 mb-2">Transparent Recovery Data</p>
+          <h2 class="text-3xl font-bold text-navy-900">Typical Return-to-Activity Timelines</h2>
+        </div>
+        <a href={withBase('/procedures')} class="text-sm font-semibold text-clinical-700 hover:text-navy-900">
+          All procedures →
+        </a>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {procedures.slice(0, 3).map((proc) => (
+          <a
+            href={withBase(`/procedures/${proc.id}`)}
+            class="group p-6 rounded-xl border border-slate-200 hover:border-navy-900 hover:shadow-md transition-all flex flex-col justify-between"
+          >
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-clinical-700">{proc.data.category}</span>
+              <h3 class="text-xl font-bold text-navy-900 mt-1.5 mb-2 group-hover:text-clinical-700">{proc.data.title}</h3>
+              <p class="text-sm text-slate-600 mb-5">{proc.data.summary}</p>
+            </div>
+            <div class="space-y-2 pt-4 border-t border-slate-100 text-xs">
+              <div class="flex justify-between gap-2">
+                <span class="text-slate-500">Hospital Stay</span>
+                <span class="font-semibold text-navy-900 text-right">{proc.data.hospitalStay}</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span class="text-slate-500">Driving</span>
+                <span class="font-semibold text-navy-900 text-right">{proc.data.returnToDriving}</span>
+              </div>
+              <div class="flex justify-between gap-2">
+                <span class="text-slate-500">Work / Sport</span>
+                <span class="font-semibold text-navy-900 text-right">{proc.data.returnToDeskWork}</span>
+              </div>
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const hotspots = document.querySelectorAll<SVGGElement>('.svg-hotspot');
+    hotspots.forEach((group) => {
+      group.addEventListener('click', () => {
+        const id = group.dataset.hotspot;
+        if (!id) return;
+        hotspots.forEach((g) => {
+          const active = g.dataset.hotspot === id;
+          const dot = g.querySelector('.hotspot-dot');
+          const ring = g.querySelector('.hotspot-ring');
+          if (dot) dot.setAttribute('fill', active ? '#22D3EE' : '#94A3B8');
+          if (ring) ring.setAttribute('fill-opacity', active ? '0.24' : '0.10');
+        });
+        window.dispatchEvent(new CustomEvent('tulc:select-joint', { detail: id }));
+      });
+    });
+  </script>
+</BaseLayout>

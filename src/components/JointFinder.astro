@@ -1,0 +1,134 @@
+---
+import { CLINIC } from '../data/clinic';
+import { withBase } from '../utils/url';
+
+interface Props {
+  variant?: 'academic' | 'sports' | 'bento';
+}
+
+const { variant = 'academic' } = Astro.props;
+const uid = `jf-${variant}`;
+---
+
+<div class="joint-finder" data-jf-root={uid}>
+  <!-- Region Tabs -->
+  <div class="flex flex-wrap gap-2 mb-6" role="tablist" aria-label="Select upper limb joint">
+    {CLINIC.jointFinder.map((region, idx) => (
+      <button
+        type="button"
+        role="tab"
+        data-jf-tab={region.id}
+        aria-selected={idx === 0 ? 'true' : 'false'}
+        class:list={[
+          'jf-tab px-5 py-2.5 rounded-lg text-sm font-semibold transition-all cursor-pointer',
+          idx === 0
+            ? variant === 'sports'
+              ? 'bg-cyan-400 text-slate-950 shadow-sm'
+              : 'bg-navy-900 text-white shadow-sm'
+            : variant === 'sports'
+              ? 'bg-slate-800/80 text-slate-300 border border-slate-700 hover:border-cyan-400/60 hover:text-white'
+              : 'bg-white text-slate-700 border border-slate-200 hover:border-clinical-600 hover:text-navy-900',
+        ]}
+      >
+        {region.label}
+      </button>
+    ))}
+  </div>
+
+  <!-- Panels -->
+  {CLINIC.jointFinder.map((region, idx) => (
+    <div
+      data-jf-panel={region.id}
+      class:list={['jf-panel', idx !== 0 && 'hidden']}
+    >
+      <div class="mb-5">
+        <h3 class:list={['text-xl font-bold', variant === 'sports' ? 'text-white' : 'text-navy-900']}>
+          {region.headline}
+        </h3>
+        <p class:list={['text-sm mt-1', variant === 'sports' ? 'text-slate-300' : 'text-slate-600']}>
+          {region.intro}
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        {region.symptoms.map((item) => (
+          <div
+            class:list={[
+              'rounded-xl p-5 border transition-all flex flex-col justify-between',
+              variant === 'sports'
+                ? 'bg-slate-900/80 border-slate-700/90 hover:border-cyan-400/70'
+                : 'bg-white border-slate-200 hover:border-clinical-600 hover:shadow-sm',
+            ]}
+          >
+            <div>
+              <div class:list={['text-xs font-semibold uppercase tracking-wider mb-1.5', variant === 'sports' ? 'text-cyan-400' : 'text-clinical-700']}>
+                Likely Pathway · {item.likelyCondition}
+              </div>
+              <h4 class:list={['text-base font-bold mb-2', variant === 'sports' ? 'text-white' : 'text-navy-900']}>
+                “{item.symptom}”
+              </h4>
+              <p class:list={['text-xs leading-relaxed mb-4', variant === 'sports' ? 'text-slate-300' : 'text-slate-600']}>
+                <strong class={variant === 'sports' ? 'text-slate-100' : 'text-navy-900'}>Typical clinical pathway:</strong>{' '}
+                {item.typicalNextStep}
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 pt-3 border-t border-slate-200/20 text-xs font-semibold">
+              <a
+                href={withBase(item.href)}
+                class:list={[variant === 'sports' ? 'text-cyan-300 hover:text-white' : 'text-clinical-700 hover:text-navy-900']}
+              >
+                Read condition guide →
+              </a>
+              <a
+                href={withBase(item.rehabHref)}
+                class:list={[variant === 'sports' ? 'text-slate-400 hover:text-slate-200' : 'text-slate-500 hover:text-navy-900']}
+              >
+                Rehab / treatment →
+              </a>
+            </div>
+          </div>
+        ))}
+      </div>
+    </div>
+  ))}
+</div>
+
+<script define:vars={{ uid, variant }}>
+  const root = document.querySelector(`[data-jf-root="${uid}"]`);
+  if (root) {
+    const tabs = root.querySelectorAll('.jf-tab');
+    const panels = root.querySelectorAll('.jf-panel');
+
+    const activate = (id) => {
+      tabs.forEach((tab) => {
+        const isActive = tab.getAttribute('data-jf-tab') === id;
+        tab.setAttribute('aria-selected', String(isActive));
+        if (variant === 'sports') {
+          tab.className = isActive
+            ? 'jf-tab px-5 py-2.5 rounded-lg text-sm font-semibold transition-all cursor-pointer bg-cyan-400 text-slate-950 shadow-sm'
+            : 'jf-tab px-5 py-2.5 rounded-lg text-sm font-semibold transition-all cursor-pointer bg-slate-800/80 text-slate-300 border border-slate-700 hover:border-cyan-400/60 hover:text-white';
+        } else {
+          tab.className = isActive
+            ? 'jf-tab px-5 py-2.5 rounded-lg text-sm font-semibold transition-all cursor-pointer bg-navy-900 text-white shadow-sm'
+            : 'jf-tab px-5 py-2.5 rounded-lg text-sm font-semibold transition-all cursor-pointer bg-white text-slate-700 border border-slate-200 hover:border-clinical-600 hover:text-navy-900';
+        }
+      });
+      panels.forEach((panel) => {
+        panel.classList.toggle('hidden', panel.getAttribute('data-jf-panel') !== id);
+      });
+    };
+
+    tabs.forEach((tab) => {
+      tab.addEventListener('click', () => {
+        const id = tab.getAttribute('data-jf-tab');
+        if (id) activate(id);
+      });
+    });
+
+    // Listen for external anatomical hotspot selections (e.g., Concept B SVG diagram)
+    window.addEventListener('tulc:select-joint', (e) => {
+      const detail = e.detail;
+      if (detail && typeof detail === 'string') activate(detail);
+    });
+  }
+</script>

@@ -1,0 +1,48 @@
+---
+import { withBase } from '../utils/url';
+
+interface Props {
+  active: 'overview' | 'a' | 'b' | 'c';
+}
+
+const { active } = Astro.props;
+
+const items = [
+  { id: 'overview', label: 'All Concepts', href: withBase('/concepts') },
+  { id: 'a', label: 'Concept A · Academic', href: withBase('/concepts/a') },
+  { id: 'b', label: 'Concept B · Sports Anatomy', href: withBase('/concepts/b') },
+  { id: 'c', label: 'Concept C · Flagship Bento', href: withBase('/concepts/c') },
+];
+---
+
+<div class="sticky top-0 z-50 bg-slate-950/95 backdrop-blur border-b border-slate-800 text-slate-200 no-print">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-3">
+    <div class="flex items-center gap-2.5">
+      <span class="px-2 py-0.5 rounded bg-sky-500/20 text-sky-300 text-[11px] font-bold uppercase tracking-wider border border-sky-400/30">
+        Design Preview
+      </span>
+      <span class="text-xs text-slate-400 hidden sm:inline">Compare concepts before promoting one to the main homepage</span>
+    </div>
+    <nav class="flex flex-wrap items-center gap-1.5" aria-label="Concept switcher">
+      {items.map((item) => (
+        <a
+          href={item.href}
+          class:list={[
+            'px-3 py-1.5 rounded-md text-xs font-semibold transition-colors',
+            active === item.id
+              ? 'bg-white text-slate-950'
+              : 'text-slate-300 hover:bg-slate-800 hover:text-white',
+          ]}
+        >
+          {item.label}
+        </a>
+      ))}
+      <a
+        href={withBase('/')}
+        class="ml-1 px-2.5 py-1.5 rounded-md text-xs text-slate-400 hover:text-white border border-slate-800 hover:border-slate-600"
+      >
+        V1 Live ↗
+      </a>
+    </nav>
+  </div>
+</div>

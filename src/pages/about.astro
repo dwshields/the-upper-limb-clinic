@@ -48,6 +48,31 @@ import { withBase } from '../utils/url';
         </div>
 
         <div>
+          <h2 class="text-2xl font-bold text-navy-900 mb-4">Academic Qualifications &amp; Memberships</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="p-5 rounded-xl border border-slate-200 bg-white">
+              <h3 class="font-bold text-navy-900 mb-2.5 text-sm uppercase tracking-wider">Degrees &amp; Fellowships</h3>
+              <ul class="space-y-1.5 text-sm text-slate-600">
+                {CLINIC.leadClinician.degrees.map((d) => (
+                  <li>• {d}</li>
+                ))}
+              </ul>
+            </div>
+            <div class="p-5 rounded-xl border border-slate-200 bg-white">
+              <h3 class="font-bold text-navy-900 mb-2.5 text-sm uppercase tracking-wider">Professional Societies</h3>
+              <ul class="space-y-1.5 text-sm text-slate-600">
+                {CLINIC.leadClinician.memberships.map((m) => (
+                  <li><strong class="text-navy-900">{m.abbr}</strong> — {m.name}</li>
+                ))}
+              </ul>
+              <p class="text-xs text-slate-500 mt-3 pt-3 border-t border-slate-100">
+                {CLINIC.leadClinician.editorialRole}
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div>
           <h2 class="text-2xl font-bold text-navy-900 mb-4">Clinical Philosophy</h2>
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
             <div class="p-5 rounded-xl border border-slate-200">
