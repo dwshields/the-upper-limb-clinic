@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ConceptBar from '../../components/ConceptBar.astro';
 import JointFinder from '../../components/JointFinder.astro';
+import DoctifyWidget from '../../components/DoctifyWidget.astro';
 import { CLINIC } from '../../data/clinic';
 import { withBase } from '../../utils/url';
 
@@ -30,10 +31,12 @@ const procedures = (await getCollection('procedures')).sort((a, b) => a.data.ord
           </p>
           <div class="flex flex-wrap gap-3.5">
             <a
-              href={withBase('/appointments')}
+              href={CLINIC.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               class="px-6 py-3.5 rounded-lg bg-cyan-400 text-slate-950 font-bold hover:bg-cyan-300 transition-colors"
             >
-              Book Assessment
+              Book Online (Ross Hall) ↗
             </a>
             <a
               href="#anatomy-explorer"
@@ -48,11 +51,13 @@ const procedures = (await getCollection('procedures')).sort((a, b) => a.data.ord
         <div class="lg:col-span-5">
           <div class="rounded-2xl bg-slate-900 border border-slate-800 p-6">
             <div class="flex items-center gap-4 pb-5 border-b border-slate-800">
-              <div class="w-20 h-20 rounded-xl bg-slate-800 border border-cyan-400/30 flex items-center justify-center font-display text-2xl font-bold text-cyan-300 shrink-0">
-                DS
-              </div>
+              <img
+                src={withBase(CLINIC.images.headshot)}
+                alt="Mr. David Shields"
+                class="w-20 h-20 rounded-xl object-cover object-top border border-cyan-400/40 shrink-0"
+              />
               <div>
-                <div class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Lead Surgeon · Photo Slot</div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-cyan-400">Lead Consultant</div>
                 <div class="text-xl font-bold text-white">{CLINIC.leadClinician.name}</div>
                 <div class="text-xs text-slate-400 mt-0.5">{CLINIC.leadClinician.qualifications}</div>
               </div>
@@ -197,6 +202,9 @@ const procedures = (await getCollection('procedures')).sort((a, b) => a.data.ord
             </div>
           </a>
         ))}
+      </div>
+      <div class="mt-12">
+        <DoctifyWidget theme="light" />
       </div>
     </div>
   </section>

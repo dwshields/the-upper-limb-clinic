@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import DoctifyWidget from '../components/DoctifyWidget.astro';
 import { CLINIC } from '../data/clinic';
 import { withBase } from '../utils/url';
 ---
@@ -93,6 +94,18 @@ import { withBase } from '../utils/url';
 
       <!-- Sidebar -->
       <aside class="space-y-6">
+        <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-xs">
+          <img
+            src={withBase(CLINIC.images.headshot)}
+            alt="Mr. David Shields, Consultant Trauma & Orthopaedic Surgeon"
+            class="w-full aspect-square object-cover object-top"
+          />
+          <div class="p-5">
+            <div class="font-bold text-navy-900">{CLINIC.leadClinician.name}</div>
+            <div class="text-xs text-clinical-700 font-semibold mt-0.5">{CLINIC.leadClinician.qualifications}</div>
+          </div>
+        </div>
+
         <div class="p-6 rounded-xl bg-white border border-slate-200 shadow-xs">
           <h3 class="font-bold text-navy-900 mb-4">Appointments &amp; Affiliations</h3>
           <ul class="space-y-3 text-sm text-slate-600">
@@ -110,13 +123,30 @@ import { withBase } from '../utils/url';
             </li>
           </ul>
           <a
-            href={withBase('/appointments')}
+            href={CLINIC.bookingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             class="mt-6 block w-full text-center px-4 py-2.5 rounded-lg bg-clinical-600 text-white text-sm font-semibold hover:bg-clinical-700 transition-colors"
           >
-            Book a Consultation
+            Book Online (Ross Hall) ↗
           </a>
         </div>
+
+        <div class="rounded-2xl overflow-hidden border border-slate-200 bg-white shadow-xs">
+          <img
+            src={withBase(CLINIC.images.qeuh)}
+            alt="Mr. David Shields at Queen Elizabeth University Hospital Glasgow Orthopaedics"
+            class="w-full aspect-[4/3] object-cover object-top"
+          />
+          <div class="p-4 text-xs text-slate-500">
+            NHS Consultant Practice — QEUH Glasgow Orthopaedics
+          </div>
+        </div>
       </aside>
+    </div>
+
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 mt-12">
+      <DoctifyWidget theme="light" />
     </div>
   </section>
 </BaseLayout>

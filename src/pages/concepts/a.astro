@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ConceptBar from '../../components/ConceptBar.astro';
 import JointFinder from '../../components/JointFinder.astro';
+import DoctifyWidget from '../../components/DoctifyWidget.astro';
 import { CLINIC } from '../../data/clinic';
 import { withBase } from '../../utils/url';
 
@@ -37,10 +38,12 @@ const rehabProtocols = (await getCollection('rehab')).sort((a, b) => a.data.orde
 
           <div class="flex flex-wrap gap-3.5 mb-8">
             <a
-              href={withBase('/appointments')}
+              href={CLINIC.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               class="px-6 py-3.5 rounded-lg bg-clinical-500 text-white font-semibold hover:bg-clinical-600 transition-colors shadow-lg shadow-navy-950/40"
             >
-              Book a Consultation
+              Book Online (Ross Hall) ↗
             </a>
             <a
               href="#joint-finder-a"
@@ -59,17 +62,13 @@ const rehabProtocols = (await getCollection('rehab')).sort((a, b) => a.data.orde
 
         <!-- Consultant Portrait Frame -->
         <div class="lg:col-span-5">
-          <div class="rounded-2xl bg-white/5 border border-white/15 p-5 backdrop-blur-xs">
-            <div class="aspect-[4/4.3] rounded-xl bg-gradient-to-b from-navy-800 to-navy-950 border border-white/10 flex flex-col items-center justify-center text-center p-8 relative overflow-hidden">
-              <div class="w-24 h-24 rounded-full bg-white/10 border border-sky-400/40 flex items-center justify-center font-display text-3xl font-bold text-sky-300 mb-4">
-                DS
-              </div>
-              <div class="text-xs font-semibold uppercase tracking-widest text-sky-300 mb-1">
-                Consultant Portrait Slot
-              </div>
-              <p class="text-xs text-slate-400 max-w-xs">
-                Drop your headshot at <code class="text-slate-200">public/images/david-shields.jpg</code> to display here.
-              </p>
+          <div class="rounded-2xl bg-white/5 border border-white/15 p-4 backdrop-blur-xs shadow-2xl">
+            <div class="aspect-[4/4.2] rounded-xl overflow-hidden border border-white/10 bg-navy-900">
+              <img
+                src={withBase(CLINIC.images.headshot)}
+                alt="Mr. David Shields, Consultant Trauma & Orthopaedic Surgeon"
+                class="w-full h-full object-cover object-top"
+              />
             </div>
             <div class="mt-4 pt-4 border-t border-white/10 flex items-center justify-between gap-4">
               <div>
@@ -151,6 +150,9 @@ const rehabProtocols = (await getCollection('rehab')).sort((a, b) => a.data.orde
           </a>
         ))}
       </div>
+      <div class="mt-12">
+        <DoctifyWidget theme="light" />
+      </div>
     </div>
   </section>
 
@@ -164,27 +166,33 @@ const rehabProtocols = (await getCollection('rehab')).sort((a, b) => a.data.orde
             Combining Academic Research with Consultant-Led Care
           </h2>
           <p class="text-sm text-slate-300 leading-relaxed mb-5">
-            Alongside private practice at Ross Hall Hospital, Mr. Shields is a Consultant at Queen Elizabeth University Hospital, Honorary Clinical Associate Professor at the University of Glasgow, and Editor of <em>McRae’s Orthopaedic Textbook</em>.
+            Alongside private practice at Ross Hall Hospital, Mr. Shields is a Consultant at Queen Elizabeth University Hospital, Honorary Clinical Associate Professor at the University of Glasgow, Founder of BISS, and Editor of <em>McRae’s Orthopaedic Textbook</em>.
           </p>
-          <div class="flex flex-wrap gap-2">
+          <div class="flex flex-wrap gap-2 mb-5">
             {CLINIC.leadClinician.memberships.map((m) => (
               <span class="px-3 py-1.5 rounded-lg bg-white/10 border border-white/15 text-xs font-semibold text-slate-100">
                 {m.abbr} · <span class="font-normal text-slate-300">{m.name}</span>
               </span>
             ))}
           </div>
+          <a href={withBase('/research')} class="text-sm font-semibold text-sky-300 hover:text-white">
+            Explore research &amp; BISS leadership →
+          </a>
         </div>
-        <div class="lg:col-span-5 bg-white/5 border border-white/15 rounded-2xl p-6">
-          <h3 class="font-bold text-lg mb-2">Arrange a Consultation</h3>
-          <p class="text-xs text-slate-300 mb-5">
-            Ross Hall Hospital, 221 Crookston Road, Glasgow. Recognised by Bupa, AXA, Aviva, Vitality, WPA, and Cigna.
-          </p>
+        <div class="lg:col-span-5 space-y-4">
+          <img
+            src={withBase(CLINIC.images.bissLecture)}
+            alt="Mr. David Shields presenting at the British International Shoulder Summit (BISS 2026)"
+            class="rounded-2xl border border-white/15 shadow-lg w-full object-cover aspect-[16/10]"
+          />
           <div class="flex flex-col sm:flex-row gap-3">
             <a
-              href={withBase('/appointments')}
+              href={CLINIC.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               class="flex-1 text-center px-5 py-3 rounded-lg bg-clinical-500 text-white text-sm font-semibold hover:bg-clinical-600 transition-colors"
             >
-              Book Online / Details
+              Book Online (Ross Hall) ↗
             </a>
             <a
               href={CLINIC.contact.phoneHref}

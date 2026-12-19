@@ -3,16 +3,27 @@ export const CLINIC = {
   shortName: 'TULC',
   tagline: 'Consultant-led Shoulder, Elbow, Wrist & Hand Care in Glasgow',
   domain: 'www.theupperlimbclinic.co.uk',
+  bookingUrl: 'https://www.circlehealthgroup.co.uk/online-booking?consultant=C7036933',
+  doctifyProfileUrl: 'https://www.doctify.com/uk/specialist/david-shields',
+  images: {
+    headshot: '/images/david-shields-headshot.jpg',
+    qeuh: '/images/david-shields-qeuh.jpg',
+    bissLecture: '/images/biss-2026-lecture.jpg',
+    bissPodium: '/images/biss-2026-podium.jpg',
+    bissFounder: '/images/biss-2026-founder.jpg',
+    bissSpeaking: '/images/biss-2026-speaking.jpg',
+  },
   leadClinician: {
     name: 'Mr. David Shields',
-    qualifications: 'MBChB, MSc, PhD, DipMedEd, FRCS (Tr & Orth)',
+    qualifications: 'MBChB, DipMedEd, MSc, PhD, FRCS (Tr & Orth)',
     title: 'Consultant Trauma & Orthopaedic Surgeon',
     subspecialty: 'Specialist in Shoulder, Elbow, Wrist & Hand Surgery',
     nhsRole: 'Consultant Orthopaedic Surgeon, Queen Elizabeth University Hospital, Glasgow',
     academicRole: 'Honorary Clinical Associate Professor, University of Glasgow',
     editorialRole: 'Editor, McRae’s Orthopaedic Textbook',
+    summitRole: 'Founder, British International Shoulder Summit (BISS)',
     degrees: [
-      'MBChB — University of Glasgow',
+      'MBChB — University of Glasgow (2009)',
       'PhD in Biomedical Engineering — University of Glasgow',
       'MSc in Trauma Surgery — Swansea University',
       'Diploma in Medical Education — University of Dundee',
@@ -35,11 +46,60 @@ export const CLINIC = {
     memberships: [
       { abbr: 'BESS', name: 'British Elbow & Shoulder Society' },
       { abbr: 'OTS', name: 'Orthopaedic Trauma Society' },
+      { abbr: 'BAJIS', name: 'Bone & Joint Infection Society (Executive Committee)' },
       { abbr: 'BLRS', name: 'British Limb Reconstruction Society' },
-      { abbr: 'BAJIS', name: 'Bone & Joint Infection Society' },
     ],
     bioSummary:
-      'Mr. David Shields is a triple fellowship-trained Consultant Trauma & Orthopaedic Surgeon specialising exclusively in conditions of the shoulder, elbow, wrist, and hand. Holding a PhD in Biomedical Engineering and serving as Editor of McRae’s Orthopaedic Textbook, he combines academic rigour and modern surgical precision with clear, unhurried patient care.',
+      'Mr. David Shields is a triple fellowship-trained Consultant Trauma & Orthopaedic Surgeon specialising exclusively in conditions of the shoulder, elbow, wrist, and hand. Holding a PhD in Biomedical Engineering, serving as Editor of McRae’s Orthopaedic Textbook, and Founder of the British International Shoulder Summit (BISS), he combines academic rigour and modern surgical precision with clear, unhurried patient care.',
+  },
+  fees: [
+    {
+      item: 'New Patient Consultation',
+      price: '£220',
+      notes: 'Comprehensive consultant assessment, clinical examination, and personalised management plan.',
+    },
+    {
+      item: 'Follow-Up Consultation',
+      price: '£150',
+      notes: 'Review of diagnostic imaging (MRI, ultrasound, X-ray), treatment progress, or post-operative recovery.',
+    },
+    {
+      item: 'In-Clinic Injection',
+      price: '£100',
+      notes: 'Consultant fee for in-clinic injection (plus applicable Ross Hall Hospital facility/drug fees).',
+    },
+  ],
+  research: {
+    overview:
+      'Mr. David Shields leads an active translational research programme as Honorary Clinical Associate Professor at the University of Glasgow, supervising PhD and Master’s researchers across upper limb surgery, orthopaedic biomaterials, and bone & joint infection prevention.',
+    themes: [
+      {
+        title: 'Shoulder Arthroplasty & Complex Reconstruction',
+        detail:
+          'Clinical outcomes, bone defect reconstruction, and national arthroplasty trends in primary and revision shoulder surgery.',
+      },
+      {
+        title: 'Orthopaedic Biomaterials & Infection Prevention',
+        detail:
+          'Biomedical engineering collaborations targeting antimicrobial implant surfaces and evidence-based management of bone and joint infections.',
+      },
+      {
+        title: 'Upper Limb Trauma & Sports Injuries',
+        detail:
+          'Improving return-to-sport and functional recovery following proximal humeral fractures, complex elbow trauma, and shoulder instability.',
+      },
+    ],
+    funders: [
+      'Medical Research Council (MRC)',
+      'Engineering and Physical Sciences Research Council (EPSRC)',
+      'Medical Research Scotland',
+    ],
+    leadership: [
+      'Founder — British International Shoulder Summit (BISS)',
+      'Editor — McRae’s Orthopaedic Textbook',
+      'Honorary Clinical Associate Professor — University of Glasgow',
+      'Executive Committee Member — Bone & Joint Infection Society (BAJIS)',
+    ],
   },
   location: {
     hospital: 'Ross Hall Hospital',
@@ -72,7 +132,7 @@ export const CLINIC = {
   clinicalStats: [
     { value: '3×', label: 'Specialist Fellowships', detail: 'Bern · Wrightington · Sheffield' },
     { value: 'PhD', label: 'Biomedical Engineering', detail: 'University of Glasgow' },
-    { value: 'BESS', label: 'Society Member', detail: 'British Elbow & Shoulder Society' },
+    { value: 'BISS', label: 'Summit Founder', detail: 'British Int. Shoulder Summit' },
     { value: '100%', label: 'Consultant-Led', detail: 'Direct care at Ross Hall Hospital' },
   ],
   jointFinder: [
@@ -231,12 +291,17 @@ export const CLINIC = {
     {
       question: 'Do I need a GP referral to book an appointment?',
       answer:
-        'Self-paying patients do not require a GP referral and can book directly via our clinic contact details. If you are using private medical insurance, most insurers ask for a GP or physiotherapist referral and a pre-authorisation code prior to your consultation.',
+        'Self-paying patients do not require a GP referral and can book directly online via Ross Hall Hospital or by contacting our clinic team. If you are using private medical insurance, most insurers ask for a GP or physiotherapist referral and a pre-authorisation code prior to your consultation.',
     },
     {
       question: 'Which private medical insurers are recognised?',
       answer:
         'Mr. David Shields is recognised by all major UK private medical insurers, including Bupa, AXA Health, Aviva, Vitality, WPA, and Cigna. Please confirm your policy coverage and obtain an authorisation code before attending.',
+    },
+    {
+      question: 'What are the consultation fees for self-paying patients?',
+      answer:
+        'A New Patient Consultation is £220, a Follow-Up Consultation is £150, and an in-clinic injection consultant fee is £100 (plus applicable hospital fees). Fixed-price surgical packages are provided transparently through Ross Hall Hospital prior to any procedure.',
     },
     {
       question: 'What should I bring to my first consultation?',

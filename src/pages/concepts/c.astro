@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ConceptBar from '../../components/ConceptBar.astro';
 import JointFinder from '../../components/JointFinder.astro';
+import DoctifyWidget from '../../components/DoctifyWidget.astro';
 import { CLINIC } from '../../data/clinic';
 import { withBase } from '../../utils/url';
 
@@ -37,12 +38,12 @@ const rehabProtocols = (await getCollection('rehab')).sort((a, b) => a.data.orde
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
         <!-- Bento 1: Consultant Portrait & Bio (7 cols) -->
         <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 shadow-lg shadow-slate-200/60 p-7 grid grid-cols-1 sm:grid-cols-12 gap-6 items-center">
-          <div class="sm:col-span-5 aspect-[4/4.6] rounded-xl bg-navy-950 text-white flex flex-col items-center justify-center text-center p-5">
-            <div class="w-16 h-16 rounded-full bg-white/10 border border-sky-400/40 flex items-center justify-center font-display text-2xl font-bold text-sky-300 mb-3">
-              DS
-            </div>
-            <div class="text-[11px] font-semibold uppercase tracking-wider text-sky-300">Headshot Slot</div>
-            <div class="text-[11px] text-slate-400 mt-1">david-shields.jpg</div>
+          <div class="sm:col-span-5 aspect-[4/4.6] rounded-xl overflow-hidden border border-slate-200 bg-navy-950">
+            <img
+              src={withBase(CLINIC.images.headshot)}
+              alt="Mr. David Shields, Consultant Trauma & Orthopaedic Surgeon"
+              class="w-full h-full object-cover object-top"
+            />
           </div>
           <div class="sm:col-span-7">
             <div class="text-xs font-semibold uppercase tracking-wider text-clinical-700 mb-1">Lead Consultant</div>
@@ -70,10 +71,12 @@ const rehabProtocols = (await getCollection('rehab')).sort((a, b) => a.data.orde
           </div>
           <div class="space-y-2.5">
             <a
-              href={withBase('/appointments')}
+              href={CLINIC.bookingUrl}
+              target="_blank"
+              rel="noopener noreferrer"
               class="block w-full text-center px-5 py-3 rounded-lg bg-clinical-500 text-white text-sm font-semibold hover:bg-clinical-600 transition-colors"
             >
-              Arrange Consultation
+              Book Online (Ross Hall) ↗
             </a>
             <div class="grid grid-cols-2 gap-2.5 text-xs">
               <a
@@ -137,6 +140,9 @@ const rehabProtocols = (await getCollection('rehab')).sort((a, b) => a.data.orde
             <strong class="text-navy-900">Academic Roles:</strong> {CLINIC.leadClinician.academicRole} · {CLINIC.leadClinician.editorialRole}
           </div>
         </div>
+      </div>
+      <div class="mt-8">
+        <DoctifyWidget theme="light" />
       </div>
     </div>
   </section>
