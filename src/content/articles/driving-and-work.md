@@ -1,7 +1,7 @@
 ---
 title: Driving & Returning to Work After Upper Limb Surgery
-category: "Surgical & Recovery Guides"
-regionSlug: "recovery-guides"
+category: "General Information"
+regionSlug: "general-information"
 summary: Clear UK guidance on when it is safe and legal to resume driving, desk work, and manual duties following shoulder, elbow, or hand surgery.
 readTime: 3 min read
 order: 3

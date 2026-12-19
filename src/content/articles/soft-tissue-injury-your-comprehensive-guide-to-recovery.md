@@ -1,7 +1,7 @@
 ---
 title: "Soft Tissue Injury: Your Comprehensive Guide to Recovery"
-category: "Shoulder Conditions"
-regionSlug: "shoulder-conditions"
+category: "General Information"
+regionSlug: "general-information"
 summary: "Soft tissue injuries are common, affecting millions of people each year. Whether it's a sports-related mishap, an accident, or simply overuse, understanding these injuries and how…"
 readTime: "5 min read"
 order: 90

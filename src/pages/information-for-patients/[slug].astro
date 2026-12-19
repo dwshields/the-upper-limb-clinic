@@ -21,10 +21,7 @@ const related = allArticles
   .sort((a, b) => a.data.order - b.data.order)
   .slice(0, 3);
 
-const categoryHref =
-  entry.data.regionSlug === 'recovery-guides'
-    ? withBase('/information-for-patients')
-    : withBase(`/information-for-patients/${entry.data.regionSlug}`);
+const categoryHref = withBase(`/information-for-patients/${entry.data.regionSlug}`);
 ---
 
 <BaseLayout

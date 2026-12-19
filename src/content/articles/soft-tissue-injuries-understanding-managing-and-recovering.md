@@ -1,7 +1,7 @@
 ---
 title: "Soft tissue injuries: Understanding, Managing, and Recovering"
-category: "Shoulder Conditions"
-regionSlug: "shoulder-conditions"
+category: "General Information"
+regionSlug: "general-information"
 summary: "Soft tissue injuries are among the most common physical complaints, affecting muscles , ligaments , and tendons throughout the body. Whether you're an athlete, enjoy regular…"
 readTime: "10 min read"
 order: 57

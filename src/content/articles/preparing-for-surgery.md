@@ -1,7 +1,7 @@
 ---
 title: Preparing for Upper Limb Surgery
-category: "Surgical & Recovery Guides"
-regionSlug: "recovery-guides"
+category: "General Information"
+regionSlug: "general-information"
 summary: Practical checklist covering pre-assessment, fasting, medications, nerve blocks, and arranging support at home before your operation at Ross Hall Hospital.
 readTime: 4 min read
 order: 1

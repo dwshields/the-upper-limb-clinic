@@ -1,7 +1,7 @@
 ---
 title: Wearing a Sling, Sleeping & Daily Life After Shoulder Surgery
-category: "Surgical & Recovery Guides"
-regionSlug: "recovery-guides"
+category: "General Information"
+regionSlug: "general-information"
 summary: Practical tips on fitting your polysling comfortably, sleeping propped up, washing safely, and protecting your healing shoulder in the first 6 weeks.
 readTime: 4 min read
 order: 2

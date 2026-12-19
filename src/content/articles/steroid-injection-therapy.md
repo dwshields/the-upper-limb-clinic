@@ -1,7 +1,7 @@
 ---
 title: "Steroid injection therapy"
-category: "Shoulder Conditions"
-regionSlug: "shoulder-conditions"
+category: "General Information"
+regionSlug: "general-information"
 summary: "Dealing with persistent pain and inflammation can significantly impact your quality of life. If you're searching for effective relief, steroid injection therapy might be a treatment…"
 readTime: "9 min read"
 order: 58

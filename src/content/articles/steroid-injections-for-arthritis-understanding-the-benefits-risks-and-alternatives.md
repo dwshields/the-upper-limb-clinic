@@ -1,7 +1,7 @@
 ---
 title: "Steroid Injections for Arthritis: Understanding the Benefits, Risks, and Alternatives"
-category: "Elbow Conditions"
-regionSlug: "elbow-conditions"
+category: "General Information"
+regionSlug: "general-information"
 summary: "Arthritis, a prevalent condition causing joint pain and inflammation, significantly impacts the quality of life for millions. While various treatments exist, steroid injections have…"
 readTime: "5 min read"
 order: 75

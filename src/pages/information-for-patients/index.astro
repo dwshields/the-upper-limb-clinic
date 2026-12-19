@@ -9,131 +9,166 @@ const articles = (await getCollection('articles')).sort(
 );
 const rehabProtocols = (await getCollection('rehab')).sort((a, b) => a.data.order - b.data.order);
 
-const shoulderCount = articles.filter((a) => a.data.regionSlug === 'shoulder-conditions').length;
-const elbowCount = articles.filter((a) => a.data.regionSlug === 'elbow-conditions').length;
-const handCount = articles.filter((a) => a.data.regionSlug === 'hand-and-wrist-conditions').length;
-const recoveryCount = articles.filter((a) => a.data.regionSlug === 'recovery-guides').length;
+const groups = [
+  {
+    slug: 'shoulder-conditions',
+    label: 'Shoulder',
+    fullTitle: 'Shoulder Conditions & Treatments',
+    subtitle: 'Rotator cuff tears, instability, Latarjet, frozen shoulder, AC joint injuries & shoulder replacement',
+    href: withBase('/information-for-patients/shoulder-conditions'),
+    items: articles.filter((a) => a.data.regionSlug === 'shoulder-conditions'),
+    defaultOpen: true,
+  },
+  {
+    slug: 'elbow-conditions',
+    label: 'Elbow',
+    fullTitle: 'Elbow Conditions & Treatments',
+    subtitle: 'Cubital tunnel, distal biceps injuries, tennis & golfer’s elbow, stiffness, instability & trauma',
+    href: withBase('/information-for-patients/elbow-conditions'),
+    items: articles.filter((a) => a.data.regionSlug === 'elbow-conditions'),
+    defaultOpen: false,
+  },
+  {
+    slug: 'hand-and-wrist-conditions',
+    label: 'Wrist & Hand',
+    fullTitle: 'Wrist & Hand Conditions & Treatments',
+    subtitle: 'Carpal tunnel release, Dupuytren’s contracture, trigger finger, De Quervain’s & ganglion cysts',
+    href: withBase('/information-for-patients/hand-and-wrist-conditions'),
+    items: articles.filter((a) => a.data.regionSlug === 'hand-and-wrist-conditions'),
+    defaultOpen: false,
+  },
+  {
+    slug: 'general-information',
+    label: 'General Information',
+    fullTitle: 'General Information, Surgery Prep & Aftercare',
+    subtitle: 'Consultation & scans, preparing for surgery, sling & sleeping advice, driving timelines & injections',
+    href: withBase('/information-for-patients/general-information'),
+    items: articles.filter((a) => a.data.regionSlug === 'general-information'),
+    defaultOpen: true,
+  },
+];
 ---
 
 <BaseLayout
-  title={`Information for Patients (${articles.length} Articles) | ${CLINIC.name}`}
-  description="Complete library of shoulder, elbow, and hand & wrist patient information articles, surgical preparation guides, and printable rehabilitation protocols."
+  title={`Information for Patients (${articles.length} Guides) | ${CLINIC.name}`}
+  description="Grouped library of Shoulder, Elbow, Wrist & Hand, and General Information patient articles and printable rehabilitation protocols."
 >
   <section class="bg-navy-50 border-b border-slate-200 py-14">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <p class="text-xs font-semibold uppercase tracking-wider text-clinical-700 mb-2">Patient Education Library</p>
-      <h1 class="text-3xl sm:text-4xl font-bold text-navy-900 mb-3">Information for Patients</h1>
-      <p class="text-slate-600 max-w-2xl">
-        Explore {articles.length} detailed clinical guides across Shoulder, Elbow, and Hand &amp; Wrist conditions, along with practical recovery advice and printable physiotherapy protocols.
-      </p>
-
-      <!-- 3 Regional Subpage Cards -->
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-5 mt-8">
-        <a
-          href={withBase('/information-for-patients/shoulder-conditions')}
-          class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-clinical-600 hover:shadow-md transition-all flex items-center justify-between"
-        >
-          <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-clinical-700 mb-1">
-              {shoulderCount} Articles
-            </div>
-            <h2 class="text-lg font-bold text-navy-900 group-hover:text-clinical-700">Shoulder Conditions</h2>
-            <p class="text-xs text-slate-500 mt-1">Rotator cuff, instability, frozen shoulder, ACJ &amp; arthroplasty</p>
-          </div>
-          <span class="text-clinical-700 font-bold text-lg">→</span>
-        </a>
-
-        <a
-          href={withBase('/information-for-patients/elbow-conditions')}
-          class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-clinical-600 hover:shadow-md transition-all flex items-center justify-between"
-        >
-          <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-clinical-700 mb-1">
-              {elbowCount} Articles
-            </div>
-            <h2 class="text-lg font-bold text-navy-900 group-hover:text-clinical-700">Elbow Conditions</h2>
-            <p class="text-xs text-slate-500 mt-1">Cubital tunnel, distal biceps, stiffness, instability &amp; trauma</p>
-          </div>
-          <span class="text-clinical-700 font-bold text-lg">→</span>
-        </a>
-
-        <a
-          href={withBase('/information-for-patients/hand-and-wrist-conditions')}
-          class="group p-6 rounded-2xl bg-white border border-slate-200 hover:border-clinical-600 hover:shadow-md transition-all flex items-center justify-between"
-        >
-          <div>
-            <div class="text-xs font-bold uppercase tracking-wider text-clinical-700 mb-1">
-              {handCount} Articles
-            </div>
-            <h2 class="text-lg font-bold text-navy-900 group-hover:text-clinical-700">Hand &amp; Wrist Conditions</h2>
-            <p class="text-xs text-slate-500 mt-1">Carpal tunnel, Dupuytren’s, trigger finger, De Quervain’s &amp; cysts</p>
-          </div>
-          <span class="text-clinical-700 font-bold text-lg">→</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Filterable & Searchable All-Articles Library -->
-  <section id="articles" class="py-14">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-12">
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter patient articles">
-          <button data-cat="all" class="art-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-navy-900 text-white cursor-pointer">
-            All ({articles.length})
-          </button>
-          <button data-cat="shoulder-conditions" class="art-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-clinical-600 cursor-pointer">
-            Shoulder ({shoulderCount})
-          </button>
-          <button data-cat="elbow-conditions" class="art-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-clinical-600 cursor-pointer">
-            Elbow ({elbowCount})
-          </button>
-          <button data-cat="hand-and-wrist-conditions" class="art-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-clinical-600 cursor-pointer">
-            Hand &amp; Wrist ({handCount})
-          </button>
-          <button data-cat="recovery-guides" class="art-tab px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-clinical-600 cursor-pointer">
-            Recovery &amp; Surgery Prep ({recoveryCount})
-          </button>
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8">
+        <div>
+          <h1 class="text-3xl sm:text-4xl font-bold text-navy-900 mb-3">Information for Patients</h1>
+          <p class="text-slate-600 max-w-2xl">
+            Select a topic from the grouped dropdown menus below, search across all {articles.length} patient guides, or browse each expandable section.
+          </p>
         </div>
-
         <div class="w-full lg:w-80">
           <input
             id="article-search"
             type="search"
-            placeholder="Search all patient articles..."
-            class="w-full px-3.5 py-2 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:border-clinical-600"
+            placeholder={`Search all ${articles.length} articles...`}
+            class="w-full px-4 py-2.5 rounded-xl border border-slate-300 bg-white text-sm shadow-2xs focus:outline-none focus:border-clinical-600"
           />
         </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-        {articles.map((article) => (
-          <a
-            href={withBase(`/information-for-patients/${article.id}`)}
-            data-region={article.data.regionSlug}
-            class="article-card group p-6 rounded-xl border border-slate-200 bg-white hover:border-clinical-600 hover:shadow-md transition-all flex flex-col justify-between"
-          >
-            <div>
-              <div class="flex items-center justify-between gap-2 text-xs font-semibold mb-3">
-                <span class="px-2.5 py-0.5 rounded bg-clinical-50 text-clinical-700">{article.data.category}</span>
-                <span class="text-slate-400">{article.data.readTime}</span>
-              </div>
-              <h3 class="text-lg font-bold text-navy-900 group-hover:text-clinical-700 mb-2 leading-snug">
-                {article.data.title}
-              </h3>
-              <p class="text-sm text-slate-600 leading-relaxed">
-                {article.data.summary}
-              </p>
+      <!-- 4 Grouped Quick-Jump Dropdown Menus -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {groups.map((g) => (
+          <div class="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs">
+            <div class="flex items-center justify-between mb-2">
+              <a href={g.href} class="text-sm font-bold text-navy-900 hover:text-clinical-700">
+                {g.label}
+              </a>
+              <span class="text-[11px] font-semibold px-2 py-0.5 rounded bg-clinical-50 text-clinical-700">
+                {g.items.length} guides
+              </span>
             </div>
-            <div class="mt-5 pt-4 border-t border-slate-100 text-sm font-semibold text-clinical-700">
-              Read article →
-            </div>
-          </a>
+            <select
+              aria-label={`Select a ${g.label} article`}
+              class="topic-jump-select w-full px-3 py-2 rounded-lg border border-slate-300 bg-slate-50 text-xs font-medium text-navy-900 focus:outline-none focus:border-clinical-600 focus:bg-white cursor-pointer"
+            >
+              <option value="">Select {g.label} topic...</option>
+              {[...g.items]
+                .sort((a, b) => a.data.title.localeCompare(b.data.title))
+                .map((item) => (
+                  <option value={withBase(`/information-for-patients/${item.id}`)}>
+                    {item.data.title}
+                  </option>
+                ))}
+            </select>
+            <a href={g.href} class="mt-2.5 inline-block text-xs font-semibold text-clinical-700 hover:underline">
+              View {g.label} page →
+            </a>
+          </div>
         ))}
       </div>
+    </div>
+  </section>
+
+  <!-- Collapsible Grouped Sections -->
+  <section class="py-12">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
+      {groups.map((g) => (
+        <details
+          open={g.defaultOpen}
+          data-group-section={g.slug}
+          class="article-group group rounded-2xl border border-slate-200 bg-white overflow-hidden shadow-2xs"
+        >
+          <summary class="flex flex-wrap items-center justify-between gap-4 px-6 py-5 bg-slate-50/80 hover:bg-slate-100/70 cursor-pointer list-none select-none border-b border-transparent group-open:border-slate-200">
+            <div>
+              <div class="flex items-center gap-2.5">
+                <h2 class="text-xl font-bold text-navy-900">{g.fullTitle}</h2>
+                <span class="px-2.5 py-0.5 rounded-full bg-clinical-100 text-clinical-700 text-xs font-bold">
+                  {g.items.length}
+                </span>
+              </div>
+              <p class="text-xs sm:text-sm text-slate-600 mt-0.5">{g.subtitle}</p>
+            </div>
+            <div class="flex items-center gap-4">
+              <a
+                href={g.href}
+                onclick="event.stopPropagation()"
+                class="hidden sm:inline-block text-xs font-semibold text-clinical-700 hover:underline"
+              >
+                Open dedicated page →
+              </a>
+              <span class="w-8 h-8 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-navy-900 font-bold group-open:rotate-180 transition-transform">
+                ▾
+              </span>
+            </div>
+          </summary>
+
+          <div class="p-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {g.items.map((article) => (
+              <a
+                href={withBase(`/information-for-patients/${article.id}`)}
+                class="article-card p-5 rounded-xl border border-slate-200 bg-white hover:border-clinical-600 hover:shadow-sm transition-all flex flex-col justify-between"
+              >
+                <div>
+                  <div class="flex items-center justify-between gap-2 text-[11px] font-semibold text-slate-400 mb-2">
+                    <span class="text-clinical-700">{g.label}</span>
+                    <span>{article.data.readTime}</span>
+                  </div>
+                  <h3 class="text-base font-bold text-navy-900 hover:text-clinical-700 mb-1.5 leading-snug">
+                    {article.data.title}
+                  </h3>
+                  <p class="text-xs text-slate-600 leading-relaxed">
+                    {article.data.summary}
+                  </p>
+                </div>
+                <div class="mt-4 pt-3 border-t border-slate-100 text-xs font-semibold text-clinical-700">
+                  Read guide →
+                </div>
+              </a>
+            ))}
+          </div>
+        </details>
+      ))}
 
       <!-- Linked Rehab Protocols -->
-      <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200">
+      <div class="p-8 rounded-2xl bg-slate-50 border border-slate-200 mt-10">
         <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6">
           <div>
             <h2 class="text-2xl font-bold text-navy-900">Printable Rehabilitation Protocols</h2>
@@ -161,34 +196,34 @@ const recoveryCount = articles.filter((a) => a.data.regionSlug === 'recovery-gui
   </section>
 
   <script>
-    const tabs = document.querySelectorAll<HTMLButtonElement>('.art-tab');
-    const searchInput = document.getElementById('article-search') as HTMLInputElement | null;
-    const cards = document.querySelectorAll<HTMLElement>('.article-card');
-    let activeCat = 'all';
-
-    function updateVisibility() {
-      const q = (searchInput?.value || '').trim().toLowerCase();
-      cards.forEach((c) => {
-        const catOk = activeCat === 'all' || c.dataset.region === activeCat;
-        const qOk = !q || (c.textContent || '').toLowerCase().includes(q);
-        c.classList.toggle('hidden', !(catOk && qOk));
-      });
-    }
-
-    tabs.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        activeCat = btn.dataset.cat || 'all';
-        tabs.forEach((b) => {
-          const isAct = b === btn;
-          b.classList.toggle('bg-navy-900', isAct);
-          b.classList.toggle('text-white', isAct);
-          b.classList.toggle('bg-white', !isAct);
-          b.classList.toggle('text-slate-700', !isAct);
-        });
-        updateVisibility();
+    // Quick-jump dropdown selects
+    document.querySelectorAll<HTMLSelectElement>('.topic-jump-select').forEach((sel) => {
+      sel.addEventListener('change', () => {
+        if (sel.value) window.location.href = sel.value;
       });
     });
 
-    searchInput?.addEventListener('input', updateVisibility);
+    // Live keyword search across all grouped accordions
+    const searchInput = document.getElementById('article-search') as HTMLInputElement | null;
+    const groups = document.querySelectorAll<HTMLDetailsElement>('.article-group');
+
+    searchInput?.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      groups.forEach((group) => {
+        const cards = group.querySelectorAll<HTMLElement>('.article-card');
+        let visibleCount = 0;
+        cards.forEach((c) => {
+          const match = !q || (c.textContent || '').toLowerCase().includes(q);
+          c.classList.toggle('hidden', !match);
+          if (match) visibleCount++;
+        });
+        if (q) {
+          group.open = visibleCount > 0;
+          group.classList.toggle('hidden', visibleCount === 0);
+        } else {
+          group.classList.remove('hidden');
+        }
+      });
+    });
   </script>
 </BaseLayout>
