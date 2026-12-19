@@ -16,11 +16,12 @@ const {
 const currentPath = Astro.url.pathname;
 
 const patientInfoLinks = [
-  { label: 'Information for Patients (Articles)', href: withBase('/information-for-patients') },
-  { label: 'Surgical & Non-Surgical Procedures', href: withBase('/procedures') },
+  { label: 'All Patient Articles', href: withBase('/information-for-patients') },
+  { label: 'Shoulder Conditions', href: withBase('/information-for-patients/shoulder-conditions') },
+  { label: 'Elbow Conditions', href: withBase('/information-for-patients/elbow-conditions') },
+  { label: 'Hand & Wrist Conditions', href: withBase('/information-for-patients/hand-and-wrist-conditions') },
   { label: 'Rehabilitation Protocols', href: withBase('/rehabilitation') },
-  { label: 'Fees & Insurance', href: withBase('/fees-and-insurance') },
-  { label: 'FAQs', href: withBase('/faqs') },
+  { label: 'Surgical Procedures', href: withBase('/procedures') },
 ];
 
 function isActive(href: string): boolean {

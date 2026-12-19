@@ -59,10 +59,21 @@ const articles = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
   schema: z.object({
     title: z.string(),
-    category: z.enum(['Before Surgery', 'After Surgery', 'Recovery & Daily Life', 'Diagnostics & Care']),
+    category: z.enum([
+      'Shoulder Conditions',
+      'Elbow Conditions',
+      'Hand and Wrist Conditions',
+      'Surgical & Recovery Guides',
+    ]),
+    regionSlug: z.enum([
+      'shoulder-conditions',
+      'elbow-conditions',
+      'hand-and-wrist-conditions',
+      'recovery-guides',
+    ]),
     summary: z.string(),
-    readTime: z.string().default('3 min read'),
-    order: z.number().default(10),
+    readTime: z.string().default('4 min read'),
+    order: z.number().default(50),
   }),
 });
 

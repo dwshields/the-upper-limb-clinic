@@ -47,7 +47,7 @@ export const CLINIC = {
       { abbr: 'BESS', name: 'British Elbow & Shoulder Society' },
       { abbr: 'OTS', name: 'Orthopaedic Trauma Society' },
       { abbr: 'BAJIS', name: 'Bone & Joint Infection Society (Executive Committee)' },
-      { abbr: 'BLRS', name: 'British Limb Reconstruction Society' },
+      { abbr: 'BLRS', name: 'British Limb Reconstruction Society (Research Sub-Committee)' },
     ],
     bioSummary:
       'Mr. David Shields is a triple fellowship-trained Consultant Trauma & Orthopaedic Surgeon specialising exclusively in conditions of the shoulder, elbow, wrist, and hand. Holding a PhD in Biomedical Engineering, serving as Editor of McRae’s Orthopaedic Textbook, and Founder of the British International Shoulder Summit (BISS), he combines academic rigour and modern surgical precision with clear, unhurried patient care.',
@@ -71,7 +71,7 @@ export const CLINIC = {
   ],
   research: {
     overview:
-      'Mr. David Shields leads an active translational research programme as Honorary Clinical Associate Professor at the University of Glasgow, supervising PhD and Master’s researchers across upper limb surgery, orthopaedic biomaterials, and bone & joint infection prevention.',
+      'As Honorary Clinical Associate Professor at the University of Glasgow, Mr. David Shields leads an active research group supervising PhD and Master’s students, research associates, and clinical research fellows across upper limb surgery, orthopaedic biomaterials, and bone & joint infection prevention.',
     themes: [
       {
         title: 'Shoulder Arthroplasty & Complex Reconstruction',
@@ -289,34 +289,34 @@ export const CLINIC = {
   ],
   faqs: [
     {
+      question: 'How do I make an appointment?',
+      answer:
+        'Face-to-face appointments at Ross Hall Hospital can be booked directly online via the Circle Health Group booking portal, or by emailing info@theupperlimbclinic.co.uk or Medical Secretary Catherine Garcia at catherine@theupperlimbclinic.co.uk.',
+    },
+    {
+      question: 'What happens at a face-to-face vs. virtual (telemedicine) appointment?',
+      answer:
+        'Face-to-face appointments at Ross Hall Hospital allow you to share how your symptoms impact daily life, undergo a full physical examination, and access same-day imaging such as X-ray (or occasionally ultrasound). Virtual / telemedicine consultations offer timely, convenient video assessment; while physical examination nuances and same-day scans require an in-person follow-up, telemedicine is ideal for initial discussions or remote reviews.',
+    },
+    {
+      question: 'What further investigations might I need?',
+      answer:
+        'Commonly patients require an X-ray, ultrasound, or MRI scan. If a recent X-ray is not already available, one can usually be accommodated on the day of your Ross Hall clinic visit. MRI and ultrasound scans are scheduled promptly and reviewed together at a follow-up consultation.',
+    },
+    {
       question: 'Do I need a GP referral to book an appointment?',
       answer:
         'Self-paying patients do not require a GP referral and can book directly online via Ross Hall Hospital or by contacting our clinic team. If you are using private medical insurance, most insurers ask for a GP or physiotherapist referral and a pre-authorisation code prior to your consultation.',
     },
     {
-      question: 'Which private medical insurers are recognised?',
+      question: 'Which private medical insurers are recognised, and what are self-pay fees?',
       answer:
-        'Mr. David Shields is recognised by all major UK private medical insurers, including Bupa, AXA Health, Aviva, Vitality, WPA, and Cigna. Please confirm your policy coverage and obtain an authorisation code before attending.',
-    },
-    {
-      question: 'What are the consultation fees for self-paying patients?',
-      answer:
-        'A New Patient Consultation is £220, a Follow-Up Consultation is £150, and an in-clinic injection consultant fee is £100 (plus applicable hospital fees). Fixed-price surgical packages are provided transparently through Ross Hall Hospital prior to any procedure.',
-    },
-    {
-      question: 'What should I bring to my first consultation?',
-      answer:
-        'Please bring any relevant clinic letters, a list of current medications, your insurance pre-authorisation details (if insured), and comfortable loose-fitting clothing so the shoulder, elbow, or hand can be examined easily. If you have had previous X-rays or MRI scans at another hospital, let our secretary know in advance so we can request the images.',
+        'Mr. Shields is recognised by major UK private health insurers including Bupa, AXA Health, Aviva, Vitality, WPA, and Cigna (please obtain pre-authorisation in advance). For self-pay outpatient consultations: New Patient Consultation £220, Follow-Up Consultation £150, and In-Clinic Injection £100 (plus hospital fee).',
     },
     {
       question: 'Will I automatically need surgery?',
       answer:
         'No. The majority of upper limb conditions can be managed effectively without surgery using targeted physiotherapy, activity modification, or image-guided injections. Surgery is only recommended when non-operative options are unlikely to resolve your symptoms or when early repair offers the best functional outcome.',
-    },
-    {
-      question: 'Can my physiotherapist access my post-operative rehabilitation protocol?',
-      answer:
-        'Yes. All of our standard post-operative and non-operative rehabilitation protocols are freely available in the Rehabilitation section of this website and are print-ready for you and your physiotherapist.',
     },
   ],
 };

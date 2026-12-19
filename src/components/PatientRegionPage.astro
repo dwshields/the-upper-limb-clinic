@@ -1,0 +1,113 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { CLINIC } from '../data/clinic';
+import { withBase } from '../utils/url';
+
+interface Props {
+  regionSlug: 'shoulder-conditions' | 'elbow-conditions' | 'hand-and-wrist-conditions';
+  heading: string;
+  description: string;
+}
+
+const { regionSlug, heading, description } = Astro.props;
+
+const allArticles = await getCollection('articles');
+const articles = allArticles
+  .filter((a) => a.data.regionSlug === regionSlug)
+  .sort((a, b) => a.data.order - b.data.order || a.data.title.localeCompare(b.data.title));
+
+const regionNav = [
+  { slug: 'shoulder-conditions', label: 'Shoulder Conditions' },
+  { slug: 'elbow-conditions', label: 'Elbow Conditions' },
+  { slug: 'hand-and-wrist-conditions', label: 'Hand & Wrist Conditions' },
+];
+---
+
+<BaseLayout title={`${heading} | Information for Patients | ${CLINIC.name}`} description={description}>
+  <section class="bg-navy-50 border-b border-slate-200 py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav class="text-xs font-medium text-slate-500 mb-3">
+        <a href={withBase('/information-for-patients')} class="hover:text-clinical-700">Information for Patients</a>
+        <span class="mx-2">/</span>
+        <span class="text-navy-900">{heading}</span>
+      </nav>
+      <h1 class="text-3xl sm:text-4xl font-bold text-navy-900 mb-3">{heading}</h1>
+      <p class="text-slate-600 max-w-2xl mb-7">{description}</p>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex flex-wrap gap-2">
+          <a
+            href={withBase('/information-for-patients')}
+            class="px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-700 border border-slate-200 hover:border-clinical-600"
+          >
+            All Articles ({allArticles.length})
+          </a>
+          {regionNav.map((r) => (
+            <a
+              href={withBase(`/information-for-patients/${r.slug}`)}
+              class:list={[
+                'px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-colors',
+                r.slug === regionSlug
+                  ? 'bg-navy-900 text-white'
+                  : 'bg-white text-slate-700 border border-slate-200 hover:border-clinical-600',
+              ]}
+            >
+              {r.label}
+            </a>
+          ))}
+        </div>
+
+        <div class="w-full sm:w-72">
+          <input
+            id="region-article-search"
+            type="search"
+            placeholder={`Search ${articles.length} articles...`}
+            class="w-full px-3.5 py-2 rounded-lg border border-slate-300 bg-white text-sm focus:outline-none focus:border-clinical-600"
+          />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {articles.map((article) => (
+          <a
+            href={withBase(`/information-for-patients/${article.id}`)}
+            class="region-article-card group p-6 rounded-xl border border-slate-200 bg-white hover:border-clinical-600 hover:shadow-md transition-all flex flex-col justify-between"
+          >
+            <div>
+              <div class="flex items-center justify-between gap-2 text-xs font-semibold mb-3">
+                <span class="px-2.5 py-0.5 rounded bg-clinical-50 text-clinical-700">{article.data.category}</span>
+                <span class="text-slate-400">{article.data.readTime}</span>
+              </div>
+              <h2 class="text-lg font-bold text-navy-900 group-hover:text-clinical-700 mb-2 leading-snug">
+                {article.data.title}
+              </h2>
+              <p class="text-sm text-slate-600 leading-relaxed">
+                {article.data.summary}
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-slate-100 text-sm font-semibold text-clinical-700">
+              Read patient guide →
+            </div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const searchInput = document.getElementById('region-article-search') as HTMLInputElement | null;
+    const cards = document.querySelectorAll<HTMLElement>('.region-article-card');
+    searchInput?.addEventListener('input', () => {
+      const q = searchInput.value.trim().toLowerCase();
+      cards.forEach((c) => {
+        const match = !q || (c.textContent || '').toLowerCase().includes(q);
+        c.classList.toggle('hidden', !match);
+      });
+    });
+  </script>
+</BaseLayout>

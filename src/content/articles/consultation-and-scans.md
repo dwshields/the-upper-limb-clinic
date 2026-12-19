@@ -1,6 +1,7 @@
 ---
 title: What to Expect at Your Consultation & Diagnostic Scans
-category: Diagnostics & Care
+category: "Surgical & Recovery Guides"
+regionSlug: "recovery-guides"
 summary: How your Ross Hall Hospital appointment runs, what imaging (X-ray, ultrasound, MRI, CT, or nerve studies) may be arranged, and how results are reviewed.
 readTime: 3 min read
 order: 4
