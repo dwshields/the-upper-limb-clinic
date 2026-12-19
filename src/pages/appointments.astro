@@ -61,16 +61,24 @@ import { withBase } from '../utils/url';
         </div>
         <div class="flex flex-col gap-2.5">
           <a
-            href={CLINIC.contact.phoneHref}
+            href={CLINIC.bookingUrl}
+            target="_blank"
+            rel="noopener noreferrer"
             class="text-center px-5 py-3 rounded-lg bg-clinical-500 text-white font-semibold hover:bg-clinical-600 transition-colors"
           >
-            Call {CLINIC.contact.phoneDisplay}
+            Book Online (Ross Hall) ↗
           </a>
           <a
             href={`mailto:${CLINIC.contact.email}?subject=Consultation%20Enquiry`}
-            class="text-center px-5 py-3 rounded-lg bg-white/10 text-white text-sm font-semibold border border-white/20 hover:bg-white/20 transition-colors"
+            class="text-center px-5 py-2.5 rounded-lg bg-white/10 text-white text-xs font-semibold border border-white/20 hover:bg-white/20 transition-colors"
           >
-            Email {CLINIC.contact.email}
+            {CLINIC.contact.email}
+          </a>
+          <a
+            href={`mailto:${CLINIC.contact.secretaryEmail}?subject=Consultation%20Enquiry`}
+            class="text-center px-5 py-2.5 rounded-lg bg-white/10 text-white text-xs font-semibold border border-white/20 hover:bg-white/20 transition-colors"
+          >
+            {CLINIC.contact.secretaryEmail}
           </a>
         </div>
       </div>

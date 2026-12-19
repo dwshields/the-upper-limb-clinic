@@ -55,4 +55,15 @@ const rehab = defineCollection({
   }),
 });
 
-export const collections = { conditions, procedures, rehab };
+const articles = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/articles' }),
+  schema: z.object({
+    title: z.string(),
+    category: z.enum(['Before Surgery', 'After Surgery', 'Recovery & Daily Life', 'Diagnostics & Care']),
+    summary: z.string(),
+    readTime: z.string().default('3 min read'),
+    order: z.number().default(10),
+  }),
+});
+
+export const collections = { conditions, procedures, rehab, articles };

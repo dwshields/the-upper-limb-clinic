@@ -24,31 +24,26 @@ import { CLINIC } from '../data/clinic';
         <h2 class="text-xl font-bold text-navy-900">Clinic Enquiries &amp; Secretary</h2>
         <dl class="space-y-4 text-sm">
           <div>
-            <dt class="font-semibold text-navy-900">Phone / WhatsApp</dt>
-            <dd class="mt-1 flex flex-wrap gap-3">
-              <a href={CLINIC.contact.phoneHref} class="text-clinical-700 font-semibold hover:underline">
-                {CLINIC.contact.phoneDisplay}
-              </a>
-              <span class="text-slate-300">|</span>
-              <a href={CLINIC.contact.whatsappHref} target="_blank" rel="noopener" class="text-clinical-700 hover:underline">
-                Message on WhatsApp →
-              </a>
-            </dd>
-          </div>
-          <div>
             <dt class="font-semibold text-navy-900">General Clinic Email</dt>
             <dd class="mt-1">
-              <a href={`mailto:${CLINIC.contact.email}`} class="text-clinical-700 hover:underline">
+              <a href={`mailto:${CLINIC.contact.email}`} class="text-clinical-700 font-semibold hover:underline">
                 {CLINIC.contact.email}
               </a>
             </dd>
           </div>
           <div>
-            <dt class="font-semibold text-navy-900">{CLINIC.contact.secretaryRole}</dt>
-            <dd class="mt-1 text-slate-600">
-              {CLINIC.contact.secretaryName} —{' '}
-              <a href={`mailto:${CLINIC.contact.secretaryEmail}`} class="text-clinical-700 hover:underline">
+            <dt class="font-semibold text-navy-900">{CLINIC.contact.secretaryRole} ({CLINIC.contact.secretaryName})</dt>
+            <dd class="mt-1">
+              <a href={`mailto:${CLINIC.contact.secretaryEmail}`} class="text-clinical-700 font-semibold hover:underline">
                 {CLINIC.contact.secretaryEmail}
+              </a>
+            </dd>
+          </div>
+          <div>
+            <dt class="font-semibold text-navy-900">Online Appointment Booking</dt>
+            <dd class="mt-1">
+              <a href={CLINIC.bookingUrl} target="_blank" rel="noopener noreferrer" class="text-clinical-700 font-semibold hover:underline">
+                Book online via Circle Health Group (Ross Hall Hospital) ↗
               </a>
             </dd>
           </div>

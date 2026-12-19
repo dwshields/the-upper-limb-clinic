@@ -16,11 +16,11 @@ const {
 const currentPath = Astro.url.pathname;
 
 const patientInfoLinks = [
+  { label: 'Information for Patients (Articles)', href: withBase('/information-for-patients') },
   { label: 'Surgical & Non-Surgical Procedures', href: withBase('/procedures') },
   { label: 'Rehabilitation Protocols', href: withBase('/rehabilitation') },
   { label: 'Fees & Insurance', href: withBase('/fees-and-insurance') },
   { label: 'FAQs', href: withBase('/faqs') },
-  { label: 'Appointments & Diagnostics', href: withBase('/appointments') },
 ];
 
 function isActive(href: string): boolean {
@@ -56,12 +56,12 @@ function isActive(href: string): boolean {
           <span class="hidden md:inline text-slate-300">Insured &amp; Self-Pay Patients Welcome</span>
         </div>
         <div class="flex items-center gap-4">
-          <a href={CLINIC.contact.phoneHref} class="hover:text-white transition-colors font-medium">
-            {CLINIC.contact.phoneDisplay}
-          </a>
-          <span class="text-slate-500">|</span>
-          <a href={`mailto:${CLINIC.contact.email}`} class="hover:text-white transition-colors hidden sm:inline">
+          <a href={`mailto:${CLINIC.contact.email}`} class="hover:text-white transition-colors font-medium">
             {CLINIC.contact.email}
+          </a>
+          <span class="text-slate-500 hidden sm:inline">|</span>
+          <a href={`mailto:${CLINIC.contact.secretaryEmail}`} class="hover:text-white transition-colors hidden sm:inline">
+            {CLINIC.contact.secretaryEmail}
           </a>
         </div>
       </div>
@@ -108,15 +108,18 @@ function isActive(href: string): boolean {
 
             <!-- Information for Patients Dropdown -->
             <div class="relative group">
-              <button
-                type="button"
-                class="inline-flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium text-slate-600 hover:text-navy-900 hover:bg-slate-50 transition-colors cursor-pointer"
+              <a
+                href={withBase('/information-for-patients')}
+                class:list={[
+                  'inline-flex items-center gap-1 px-3 py-2 rounded-lg text-sm font-medium transition-colors',
+                  isActive(withBase('/information-for-patients')) ? 'bg-clinical-50 text-clinical-700' : 'text-slate-600 hover:text-navy-900 hover:bg-slate-50',
+                ]}
               >
-                <span>Patient Info</span>
+                <span>Info for Patients</span>
                 <svg class="w-3.5 h-3.5 text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
                 </svg>
-              </button>
+              </a>
               <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 transition-all absolute left-0 top-full pt-2 w-64 z-50">
                 <div class="rounded-xl bg-white border border-slate-200 shadow-lg py-2">
                   {patientInfoLinks.map((item) => (
@@ -201,6 +204,7 @@ function isActive(href: string): boolean {
         <div class="px-4 pt-3 pb-5 space-y-1">
           <a href={withBase('/about')} class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">About</a>
           <a href={withBase('/conditions')} class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Conditions</a>
+          <a href={withBase('/information-for-patients')} class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Information for Patients</a>
           <a href={withBase('/procedures')} class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Procedures</a>
           <a href={withBase('/rehabilitation')} class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Rehabilitation Protocols</a>
           <a href={withBase('/fees-and-insurance')} class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50">Fees &amp; Insurance</a>
@@ -269,13 +273,13 @@ function isActive(href: string): boolean {
               <p>{CLINIC.location.addressLine1}</p>
               <p>{CLINIC.location.city}, {CLINIC.location.postcode}</p>
               <p class="pt-2">
-                <a href={CLINIC.contact.phoneHref} class="text-slate-200 hover:text-white font-medium">
-                  {CLINIC.contact.phoneDisplay}
+                <a href={`mailto:${CLINIC.contact.email}`} class="text-slate-200 hover:text-white font-medium">
+                  {CLINIC.contact.email}
                 </a>
               </p>
               <p>
-                <a href={`mailto:${CLINIC.contact.email}`} class="text-slate-200 hover:text-white">
-                  {CLINIC.contact.email}
+                <a href={`mailto:${CLINIC.contact.secretaryEmail}`} class="text-slate-200 hover:text-white">
+                  {CLINIC.contact.secretaryEmail}
                 </a>
               </p>
             </address>
