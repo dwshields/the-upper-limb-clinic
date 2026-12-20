@@ -362,5 +362,65 @@ function isActive(href: string): boolean {
         btn.setAttribute('aria-expanded', String(!isHidden));
       });
     </script>
+
+    <!-- First-party, cookie-free anonymous activity telemetry (UK GDPR / PECR compliant) -->
+    <script is:inline>
+      (function () {
+        var ENDPOINT = 'https://tulc-epr-staff-589565744212.europe-west2.run.app/api/analytics/collect';
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') return;
+
+        function getRefHost() {
+          try {
+            return document.referrer ? new URL(document.referrer).hostname : '';
+          } catch (e) {
+            return '';
+          }
+        }
+
+        function send(eventType, target) {
+          try {
+            var payload = JSON.stringify({
+              eventType: eventType,
+              path: window.location.pathname || '/',
+              pageTitle: (document.title || '').slice(0, 140),
+              target: (target || '').slice(0, 140),
+              referrerHost: getRefHost(),
+              deviceType: window.innerWidth < 768 ? 'mobile' : 'desktop',
+            });
+            if (navigator.sendBeacon) {
+              var blob = new Blob([payload], { type: 'text/plain;charset=UTF-8' });
+              navigator.sendBeacon(ENDPOINT, blob);
+            } else {
+              fetch(ENDPOINT, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: payload,
+                keepalive: true,
+                mode: 'cors',
+              }).catch(function () {});
+            }
+          } catch (e) {}
+        }
+
+        // Record anonymous page view
+        send('pageview', '');
+
+        // Record high-intent clinical actions (Ross Hall booking, email, Doctify, print guide)
+        document.addEventListener('click', function (ev) {
+          var el = ev.target && ev.target.closest ? ev.target.closest('a, button') : null;
+          if (!el) return;
+          var href = el.getAttribute('href') || '';
+          if (href.indexOf('circlehealthgroup.co.uk/online-booking') !== -1) {
+            send('book_online', 'circle-health-ross-hall');
+          } else if (href.indexOf('mailto:') === 0) {
+            send('email_click', href.replace('mailto:', '').split('?')[0]);
+          } else if (href.indexOf('doctify.com') !== -1) {
+            send('doctify_click', 'doctify-profile');
+          } else if ((el.getAttribute('onclick') || '').indexOf('window.print') !== -1) {
+            send('print_guide', window.location.pathname || '/');
+          }
+        });
+      })();
+    </script>
   </body>
 </html>
