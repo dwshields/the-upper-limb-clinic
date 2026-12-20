@@ -13,7 +13,7 @@ order: 69
 
 <p>### Understanding Elbow Ligament Injuries</p>
 
-<p>The elbow joint is stabilized by several ligaments, with the **ulnar collateral ligament (UCL)** being the most commonly injured. UCL injuries often occur due to repetitive overhead motions, such as throwing a baseball or softball. This is why it’s frequently seen in athletes. Other ligaments, like the radial collateral ligament (RCL) and lateral ulnar collateral ligament (LUCL), can also be injured, although less frequently. These injuries can result from dislocations or direct trauma.</p>
+<p>The elbow joint is stabilised by several ligaments, with the **ulnar collateral ligament (UCL)** being the most commonly injured. UCL injuries often occur due to repetitive overhead motions, such as throwing a baseball or softball. This is why it’s frequently seen in athletes. Other ligaments, like the radial collateral ligament (RCL) and lateral ulnar collateral ligament (LUCL), can also be injured, although less frequently. These injuries can result from dislocations or direct trauma.</p>
 
 <p>Symptoms of an elbow ligament injury include:</p>
 
@@ -23,7 +23,7 @@ order: 69
 *   Limited range of motion
 *   Numbness or tingling in the fingers (ulnar nerve involvement)</p>
 
-<p>A thorough examination by a qualified orthopedic surgeon is crucial for accurate diagnosis. This often involves a physical assessment, stress tests, and imaging studies such as X-rays and MRI scans. The severity of the injury will determine the best course of treatment.</p>
+<p>A thorough examination by a qualified orthopaedic surgeon is crucial for accurate diagnosis. This often involves a physical assessment, stress tests, and imaging studies such as X-rays and MRI scans. The severity of the injury will determine the best course of treatment.</p>
 
 <p>### Elbow Ligament Repair vs. Reconstruction</p>
 
@@ -39,7 +39,7 @@ order: 69
 
 <p>Regardless of whether you undergo **elbow ligament repair** or **reconstruction**, the surgical procedure generally follows these steps:</p>
 
-<p>1.  **Anesthesia:** You'll receive either general anesthesia or regional anesthesia to ensure you're comfortable during the surgery.
+<p>1.  **Anaesthesia:** You'll receive either general anaesthesia or regional anaesthesia to ensure you're comfortable during the surgery.
 2.  **Incision:** The surgeon will make an incision over the elbow joint to access the damaged ligament. The location and size of the incision depend on the specific ligament being addressed and the surgical technique used.
 3.  **Repair or Reconstruction:**
     *   For a **repair**, the torn ligament ends are carefully sutured together. The ligament may also be reinforced with additional sutures or anchors.
@@ -48,12 +48,12 @@ order: 69
 
 <p>**Post-operative recovery** is a crucial part of the process. It typically involves:</p>
 
-<p>*   **Immobilization:** Wearing a splint or cast for several weeks to protect the healing ligament.
-*   **Physical Therapy:** Starting with gentle range-of-motion exercises and gradually progressing to strengthening exercises. Physical therapy is essential for regaining full function of the elbow.
+<p>*   **Immobilisation:** Wearing a splint or cast for several weeks to protect the healing ligament.
+*   **Physiotherapy:** Starting with gentle range-of-motion exercises and gradually progressing to strengthening exercises. Physiotherapy is essential for regaining full function of the elbow.
 *   **Pain Management:** Taking pain medication as prescribed to manage discomfort.
 *   **Activity Restrictions:** Avoiding strenuous activities and heavy lifting for several months.</p>
 
-<p>Full recovery can take several months, and the timeline varies depending on the individual and the extent of the surgery. Athletes can typically return to sports within 9-12 months after **UCL reconstruction**, following a structured rehabilitation program.</p>
+<p>Full recovery can take several months, and the timeline varies depending on the individual and the extent of the surgery. Athletes can typically return to sports within 9-12 months after **UCL reconstruction**, following a structured rehabilitation programme.</p>
 
 <p>### Potential Risks and Complications</p>
 
@@ -66,17 +66,17 @@ order: 69
 *   Graft failure (in reconstruction)
 *   Pain</p>
 
-<p>These complications are relatively rare, and the benefits of surgery generally outweigh the risks. Choosing an experienced surgeon and following post-operative instructions carefully can help minimize the risk of complications. Open communication with your surgeon and physical therapist is essential throughout the recovery process.</p>
+<p>These complications are relatively rare, and the benefits of surgery generally outweigh the risks. Choosing an experienced surgeon and following post-operative instructions carefully can help minimise the risk of complications. Open communication with your surgeon and physiotherapist is essential throughout the recovery process.</p>
 
 <p>### Key Takeaways</p>
 
 <p>*   Elbow ligament injuries can cause pain, instability, and limited function.
 *   **Elbow ligament repair** and **reconstruction** are surgical options for treating severe ligament damage.
 *   The choice between repair and reconstruction depends on the individual case.
-*   Recovery involves immobilization, physical therapy, and activity restrictions.
+*   Recovery involves immobilisation, physiotherapy, and activity restrictions.
 *   Full recovery can take several months.</p>
 
-<p>If you're experiencing elbow pain or suspect a ligament injury, seeking prompt medical attention is crucial. A qualified orthopedic surgeon can diagnose your condition and recommend the best treatment plan for you.</p>
+<p>If you're experiencing elbow pain or suspect a ligament injury, seeking prompt medical attention is crucial. A qualified orthopaedic surgeon can diagnose your condition and recommend the best treatment plan for you.</p>
 
 <p>Ready to take the next step? Schedule a consultation today to discuss your options for **elbow ligament repair or reconstruction**.</p>
 

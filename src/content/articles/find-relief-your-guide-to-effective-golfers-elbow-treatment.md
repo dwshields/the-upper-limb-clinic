@@ -13,7 +13,7 @@ order: 39
 <h3 id="understandinggolferselbowmedialepicondylitis">Understanding Golfer's Elbow (Medial Epicondylitis)</h3>
 <p>Before diving into treatment, let's understand what's happening inside your arm.</p>
 <ul>
-<li><strong>What is it?</strong> Golfer's elbow is characterized by pain and inflammation, or sometimes degeneration, in the tendons that connect your <strong>forearm muscles</strong> to the bony bump on the inside of your elbow (the medial epicondyle). These muscles are responsible for flexing your wrist and fingers.</li>
+<li><strong>What is it?</strong> Golfer's elbow is characterised by pain and inflammation, or sometimes degeneration, in the tendons that connect your <strong>forearm muscles</strong> to the bony bump on the inside of your elbow (the medial epicondyle). These muscles are responsible for flexing your wrist and fingers.</li>
 <li><strong>Common Causes:</strong> The primary cause is overuse or <strong>repetitive strain</strong> on these forearm tendons. This often stems from activities involving forceful or repeated wrist and finger flexion (bending towards the palm) or gripping. Think about:<ul>
 <li>Sports: Golf (hence the name!), baseball (pitching), tennis (certain strokes), throwing sports, weightlifting.</li>
 <li>Occupational Tasks: Carpentry, plumbing, typing, painting, cooking – anything involving repetitive hand, wrist, or forearm movements.</li>
@@ -31,17 +31,17 @@ order: 39
 <ul>
 <li><strong>Rest and Activity Modification:</strong> This is paramount. You need to give the aggravated tendons a break.<ul>
 <li><strong>Stop or significantly reduce activities</strong> that cause pain. This might mean taking time off from a sport or modifying tasks at work.</li>
-<li>Analyze your movements. Can you change your grip, technique, or equipment (e.g., lighter tools, ergonomic keyboard, different golf club size)? <strong>Activity modification</strong> is key to preventing recurrence.</li></ul></li>
+<li>Analyse your movements. Can you change your grip, technique, or equipment (e.g., lighter tools, ergonomic keyboard, different golf club size)? <strong>Activity modification</strong> is key to preventing recurrence.</li></ul></li>
 <li><strong>Ice Therapy:</strong> Applying cold can effectively reduce <strong>inner elbow pain</strong> and inflammation.<ul>
 <li><strong>Apply ice packs</strong> (or a bag of frozen peas wrapped in a thin towel) to the <strong>affected area</strong>. Never apply ice directly to the skin.</li>
 <li>Keep the ice on for 15-20 minutes at a time.</li>
 <li>Repeat this 3-4 times a day, especially after activity or when pain flares up.</li></ul></li>
-<li><strong>Pain Relief:</strong> <strong>Over-the-counter</strong> nonsteroidal anti-inflammatory drugs (NSAIDs) like ibuprofen or naproxen can help manage pain and reduce inflammation. Acetaminophen can help with pain but doesn't have the same anti-inflammatory effect. Always use medications as directed and consult your doctor or pharmacist if you have underlying health conditions or are unsure.</li>
+<li><strong>Pain Relief:</strong> <strong>Over-the-counter</strong> nonsteroidal anti-inflammatory drugs (NSAIDs) like ibuprofen or naproxen can help manage pain and reduce inflammation. Paracetamol can help with pain but doesn't have the same anti-inflammatory effect. Always use medications as directed and consult your doctor or pharmacist if you have underlying health conditions or are unsure.</li>
 <li><strong>Bracing:</strong> Wearing a counterforce brace (a strap worn around the upper forearm, just below the elbow) can help reduce tension on the affected tendons during activity. Some people also find a wrist splint, particularly worn at night, helpful to prevent positions that aggravate the elbow.</li>
 </ul>
-<h3 id="gettingactiveexercisesandphysicaltherapyforgolferselbow">Getting Active: Exercises and Physical Therapy for Golfer's Elbow</h3>
-<p>While rest is crucial initially, prolonged inactivity can lead to stiffness and weakness. Once the acute pain subsides, incorporating specific <strong>exercises for golfer's elbow</strong> is vital for recovery and preventing future problems. <strong>Physical therapy</strong> plays a significant role here.</p>
-<p>A physical therapist can provide a thorough assessment, confirm the diagnosis, and create a tailored rehabilitation program. They guide you through <strong>golfer's elbow exercises</strong> safely and effectively. Key components often include:</p>
+<h3 id="gettingactiveexercisesandphysicaltherapyforgolferselbow">Getting Active: Exercises and Physiotherapy for Golfer's Elbow</h3>
+<p>While rest is crucial initially, prolonged inactivity can lead to stiffness and weakness. Once the acute pain subsides, incorporating specific <strong>exercises for golfer's elbow</strong> is vital for recovery and preventing future problems. <strong>Physiotherapy</strong> plays a significant role here.</p>
+<p>A physiotherapist can provide a thorough assessment, confirm the diagnosis, and create a tailored rehabilitation programme. They guide you through <strong>golfer's elbow exercises</strong> safely and effectively. Key components often include:</p>
 <ul>
 <li><strong>Stretching:</strong> Gentle stretches help improve flexibility and reduce tension in the forearm muscles.<ul>
 <li><strong>Wrist Extension Stretch:</strong> Extend your affected arm straight out, palm facing down. Gently bend your wrist downwards using your other hand until you feel a stretch along the top of your forearm. Hold for 15-30 seconds. Repeat 2-4 times.</li>
@@ -51,7 +51,7 @@ order: 39
 <li><strong>Eccentric Wrist Strengthening:</strong> This is often considered highly effective. Using a light weight (e.g., a soup can), sit with your forearm resting on your thigh, palm facing down. Use your good hand to lift the weight up (wrist extension). Then, <em>slowly</em> lower the weight down using only the affected arm (this is the eccentric phase). Start with low repetitions (e.g., 10-15) and gradually increase.</li>
 <li><strong>Grip Strengthening:</strong> Squeezing a soft ball or stress ball can help rebuild grip strength, but introduce this gradually.</li></ul></li>
 </ul>
-<p>Consistency is key with <strong>physical therapy practices</strong>. It often takes several weeks or months of regular exercise to see significant improvement.</p>
+<p>Consistency is key with <strong>physiotherapy practices</strong>. It often takes several weeks or months of regular exercise to see significant improvement.</p>
 <h3 id="whenhometreatmentisntenoughadvancedgolferselbowtreatmentoptions">When Home Treatment Isn't Enough: Advanced Golfer's Elbow Treatment Options</h3>
 <p>What happens if conservative measures and <strong>exercises for medial epicondylitis</strong> don't provide enough relief after several months? If your <strong>signs and symptoms don't respond</strong>, your doctor might discuss more advanced <strong>golfer's elbow treatment</strong> options:</p>
 <ul>
@@ -64,12 +64,12 @@ order: 39
 <p><strong>Key Takeaways:</strong></p>
 <ul>
 <li>Identify and modify activities that trigger your <strong>elbow pain</strong>.</li>
-<li>Utilize rest and ice therapy, especially during flare-ups.</li>
+<li>Utilise rest and ice therapy, especially during flare-ups.</li>
 <li>Incorporate specific stretching and strengthening <strong>exercises</strong> consistently.</li>
 <li>Consider <strong>over-the-counter</strong> pain relief as needed.</li>
 <li>Be patient – <strong>golfer's elbow recovery time</strong> varies, and healing takes time.</li>
 </ul>
-<p>If <strong>home remedies</strong> aren't resolving your pain or you're unsure about your diagnosis, don't hesitate to seek professional help. An accurate diagnosis and personalized treatment plan are essential for effective recovery.</p>
+<p>If <strong>home remedies</strong> aren't resolving your pain or you're unsure about your diagnosis, don't hesitate to seek professional help. An accurate diagnosis and personalised treatment plan are essential for effective recovery.</p>
 <p><strong>Ready to address your elbow pain?</strong> For an expert consultation and tailored treatment plan, consider booking an appointment with Mr. David Shields:
 <strong><a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">Book Online Here</a></strong></p>
 <p>Alternatively, you can inquire about an appointment by contacting: <strong>info@theupperlimbclinic.co.uk</strong></p>

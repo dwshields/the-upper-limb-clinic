@@ -46,7 +46,7 @@ order: 5
 
 <ul>
  	<li><strong>Degenerative Tear (Wear and Tear):</strong> Most rotator cuff tears develop gradually over time due to the wear and tear
-of the tendons. This degeneration is a natural process associated with aging.</li>
+of the tendons. This degeneration is a natural process associated with ageing.</li>
 </ul>
 
 <p><strong>Several factors </strong>can contribute to &gt;<strong>degenerative rotator</strong> cuff tears:
@@ -118,7 +118,7 @@ muscles.</li>
  	<li>Nonsteroidal Anti-inflammatory Drugs (NSAIDs): Prescription NSAIDs may be recommended for more significant pain and inflammation.</li>
 </ul>
 </li>
- 	<li><strong>Physical Therapy:</strong> This plays a vital role in rotator cuff tear rehabilitation. A physical therapist will guide you through exercises designed to:
+ 	<li><strong>Physiotherapy:</strong> This plays a vital role in rotator cuff tear rehabilitation. A physiotherapist will guide you through exercises designed to:
 <ul>
  	<li>Strengthen: Exercises target the muscles surrounding the shoulder to <strong>improve stability and support.</strong></li>
  	<li>Improve Flexibility: <strong>Stretching exercises</strong> help restore range of motion and prevent stiffness.</li>
@@ -140,7 +140,7 @@ muscles.</li>
  	<li>You are very active or <strong>need full shoulder function</strong> for overhead work or sports.</li>
 </ul>
 
-<p>Surgical repair usually involves re-attaching the torn tendon to the humerus (upper arm bone). Different surgical techniques can be used, and your <strong>orthopaedic surgeon</strong> will discuss the best option for your individual needs. Surgery can be performed <strong>arthroscopically</strong> (using small incisions and a camera) or through a <strong>traditional open incision. Rehabilitation </strong>after surgery is essential and involves <strong>physical therapy</strong> to regain <strong>strength</strong>,<strong> flexibility</strong>, and <strong>range of motion.</strong></p>
+<p>Surgical repair usually involves re-attaching the torn tendon to the humerus (upper arm bone). Different surgical techniques can be used, and your <strong>orthopaedic surgeon</strong> will discuss the best option for your individual needs. Surgery can be performed <strong>arthroscopically</strong> (using small incisions and a camera) or through a <strong>traditional open incision. Rehabilitation </strong>after surgery is essential and involves <strong>physiotherapy</strong> to regain <strong>strength</strong>,<strong> flexibility</strong>, and <strong>range of motion.</strong></p>
 
 <h4>FAQs About Rotator Cuff Tears</h4>
 
@@ -150,7 +150,7 @@ muscles.</li>
 
 <ul>
  	<li><strong>Non-surgical treatment:</strong> It can take <strong>several weeks to months </strong>for symptoms to improve and for the shoulder to regain strength and mobility. Full recovery might take 4 to 6 months.</li>
- 	<li><strong>Surgical treatment: </strong>Healing after surgery also takes <strong>several months</strong>. It's important to protect the repaired tissues while gradually increasing activity and range of motion as guided by your surgeon and physical therapist. Full recovery might take <strong>6 to 12 months.</strong></li>
+ 	<li><strong>Surgical treatment: </strong>Healing after surgery also takes <strong>several months</strong>. It's important to protect the repaired tissues while gradually increasing activity and range of motion as guided by your surgeon and physiotherapist. Full recovery might take <strong>6 to 12 months.</strong></li>
 </ul>
 
 <h4>What does a rotator cuff tear feel like?</h4>

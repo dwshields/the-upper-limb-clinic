@@ -13,7 +13,7 @@ order: 67
 
 <p>### What is Elbow Arthroscopy?</p>
 
-<p>Elbow arthroscopy involves inserting a small camera, called an arthroscope, into the elbow joint through tiny incisions. This allows the surgeon to visualize the inside of the joint on a monitor and perform necessary repairs using specialized instruments. Because it's minimally invasive, **elbow arthroscopy** typically results in less pain, smaller scars, and a faster recovery compared to traditional open surgery.</p>
+<p>Elbow arthroscopy involves inserting a small camera, called an arthroscope, into the elbow joint through tiny incisions. This allows the surgeon to visualise the inside of the joint on a monitor and perform necessary repairs using specialised instruments. Because it's minimally invasive, **elbow arthroscopy** typically results in less pain, smaller scars, and a faster recovery compared to traditional open surgery.</p>
 
 <p>**Common conditions treated with elbow arthroscopy include:**</p>
 
@@ -30,17 +30,17 @@ order: 67
 
 <p>*   **Minimally invasive:** Smaller incisions lead to less pain and scarring.
 *   **Faster recovery:** Patients typically return to their normal activities sooner.
-*   **Improved visualization:** The arthroscope provides a clear view of the joint, allowing for precise diagnosis and treatment.
+*   **Improved visualisation:** The arthroscope provides a clear view of the joint, allowing for precise diagnosis and treatment.
 *   **Reduced risk of complications:** Compared to open surgery, there's a lower risk of infection and other complications.</p>
 
 <p>### The Elbow Arthroscopy Procedure: What to Expect</p>
 
 <p>The **elbow arthroscopy** procedure typically involves these steps:</p>
 
-<p>1.  **Anesthesia:** You'll receive either general anesthesia (you'll be asleep) or regional anesthesia (your arm will be numbed).
+<p>1.  **Anaesthesia:** You'll receive either general anaesthesia (you'll be asleep) or regional anaesthesia (your arm will be numbed).
 2.  **Incision:** The surgeon makes several small incisions (typically less than half an inch) around the elbow joint.
 3.  **Arthroscopic Insertion:** The arthroscope is inserted through one of the incisions, and the surgeon views the inside of the joint on a monitor.
-4.  **Diagnosis and Treatment:** Using specialized instruments inserted through the other incisions, the surgeon can diagnose the problem and perform necessary repairs, such as removing loose bodies, smoothing damaged cartilage, or repairing torn ligaments.
+4.  **Diagnosis and Treatment:** Using specialised instruments inserted through the other incisions, the surgeon can diagnose the problem and perform necessary repairs, such as removing loose bodies, smoothing damaged cartilage, or repairing torn ligaments.
 5.  **Closure:** Once the procedure is complete, the incisions are closed with sutures or surgical tape.
 6.  **Dressing:** A sterile dressing is applied to the elbow.</p>
 
@@ -54,7 +54,7 @@ order: 67
 
 <p>*   **Pain Management:** Take pain medication as prescribed.
 *   **Wound Care:** Keep the incisions clean and dry. Follow your surgeon's instructions for dressing changes.
-*   **Physical Therapy:** Start physical therapy soon after surgery to regain strength and range of motion. This is a crucial part of your recovery. Your physical therapist will guide you through exercises to improve flexibility, strength, and function.
+*   **Physiotherapy:** Start physiotherapy soon after surgery to regain strength and range of motion. This is a crucial part of your recovery. Your physiotherapist will guide you through exercises to improve flexibility, strength, and function.
 *   **Activity Restrictions:** Avoid strenuous activities and heavy lifting until your doctor gives you the okay. Gradually increase your activity level as your elbow heals.
 *   **Follow-up Appointments:** Attend all scheduled follow-up appointments with your surgeon to monitor your progress.</p>
 
@@ -62,7 +62,7 @@ order: 67
 
 <p>### Is Elbow Arthroscopy Right for You?</p>
 
-<p>If you're experiencing persistent elbow pain, stiffness, or limited range of motion that hasn't responded to conservative treatments, **elbow arthroscopy** may be an option to consider. Conservative treatments include pain medications, physical therapy, injections, and activity modifications.</p>
+<p>If you're experiencing persistent elbow pain, stiffness, or limited range of motion that hasn't responded to conservative treatments, **elbow arthroscopy** may be an option to consider. Conservative treatments include pain medications, physiotherapy, injections, and activity modifications.</p>
 
 <p>**Consider elbow arthroscopy if:**</p>
 
@@ -70,15 +70,15 @@ order: 67
 *   Your elbow pain is interfering with your daily activities.
 *   You have a specific diagnosis, such as loose bodies, osteoarthritis, or tennis elbow, that can be treated with arthroscopy.</p>
 
-<p>The best way to determine if **elbow arthroscopy** is right for you is to consult with an orthopedic surgeon who specializes in elbow conditions. They can evaluate your condition, discuss your treatment options, and help you make an informed decision.</p>
+<p>The best way to determine if **elbow arthroscopy** is right for you is to consult with an orthopaedic surgeon who specialises in elbow conditions. They can evaluate your condition, discuss your treatment options, and help you make an informed decision.</p>
 
 <p>### Key Takeaways</p>
 
 <p>*   Elbow arthroscopy is a minimally invasive surgical procedure to diagnose and treat elbow conditions.
 *   It offers benefits like smaller scars, less pain, and faster recovery.
 *   Common conditions treated include loose bodies, osteoarthritis, and tennis elbow.
-*   Recovery involves pain management, wound care, and physical therapy.
-*   Consult with an orthopedic surgeon to determine if elbow arthroscopy is right for you.</p>
+*   Recovery involves pain management, wound care, and physiotherapy.
+*   Consult with an orthopaedic surgeon to determine if elbow arthroscopy is right for you.</p>
 
-<p>For personalized advice and to explore treatment options, please book a consultation with David Shields through this link: https://www.circlehealthgroup.co.uk/consultants/david-shields or contact us via email for an appointment: info@theupperlimbclinic.co.uk.
+<p>For personalised advice and to explore treatment options, please book a consultation with David Shields through this link: https://www.circlehealthgroup.co.uk/consultants/david-shields or contact us via email for an appointment: info@theupperlimbclinic.co.uk.
 </code></pre></p>

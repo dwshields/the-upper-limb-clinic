@@ -51,7 +51,7 @@ minutes, 2-3 times a day.</li>
  	<li><strong>Elbow support:</strong> An elbow support can be useful in the short term to manage pain.</li>
  	<li><strong>Corticosteroid injections:</strong> If other treatments don’t help, your doctor might discuss a corticosteroid
 injection, although current evidence shows limited benefit.</li>
- 	<li><strong>Physical therapy:</strong> Physical therapy is often a key part of the treatment, focusing on full and painless
+ 	<li><strong>Physiotherapy:</strong> Physiotherapy is often a key part of the treatment, focusing on full and painless
 movement.</li>
  	<li><strong>Other treatments:</strong> Other options like platelet-rich plasma (PRP) injections, prolotherapy or even botox
 injections may be used for persistent cases.</li>

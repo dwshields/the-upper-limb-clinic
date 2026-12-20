@@ -30,7 +30,7 @@ order: 65
 <ul>
 <li><strong>Rest and Activity Modification:</strong> Avoiding activities that aggravate the condition is crucial. This may involve taking breaks during repetitive tasks, modifying your grip, or using assistive devices to reduce strain on your hand.</li>
 <li><strong>Splinting:</strong> Wearing a splint can help keep the affected finger in an extended position, preventing it from bending and reducing inflammation. Splints are often worn at night for several weeks.</li>
-<li><strong>Stretching Exercises:</strong> Gentle stretching exercises can help improve tendon mobility and reduce stiffness. Your doctor or physical therapist can recommend specific exercises tailored to your needs.</li>
+<li><strong>Stretching Exercises:</strong> Gentle stretching exercises can help improve tendon mobility and reduce stiffness. Your doctor or physiotherapist can recommend specific exercises tailored to your needs.</li>
 <li><strong>Corticosteroid Injections:</strong> Injecting a corticosteroid medication into the tendon sheath can help reduce inflammation and relieve pain. This is often an effective short-term solution, but the effects may wear off over time.</li>
 <li><strong>Over-the-counter pain relievers:</strong> Medications like ibuprofen or naproxen can help manage pain and reduce inflammation.</li>
 </ul>
@@ -48,10 +48,10 @@ order: 65
 <li><strong>Regular Breaks:</strong> Taking frequent breaks during repetitive tasks can help prevent overuse injuries.</li>
 <li><strong>Warm-up Exercises:</strong> Performing gentle hand and finger exercises before engaging in activities that involve repetitive movements can help prepare your tendons and muscles.</li>
 <li><strong>Proper Posture:</strong> Maintaining good posture can help reduce strain on your upper extremities.</li>
-<li><strong>Moisturize Your Hands:</strong> Keeping your hands moisturized can help prevent dryness and cracking, which can exacerbate symptoms.</li>
+<li><strong>Moisturise Your Hands:</strong> Keeping your hands moisturised can help prevent dryness and cracking, which can exacerbate symptoms.</li>
 </ul>
 <p><strong>Example:</strong> A musician experiencing trigger finger might benefit from adjusting their playing technique, taking frequent breaks during practice sessions, and using a splint at night to rest the affected finger. An assembly line worker could benefit from ergonomic modifications to their workstation, such as adjusting the height of their work surface and using tools with ergonomic grips.</p>
-<p>By understanding the causes, symptoms, and treatment options for trigger finger, you can take proactive steps to manage this condition and improve your quality of life. Remember to consult with a healthcare professional for an accurate diagnosis and personalized treatment plan.</p>
+<p>By understanding the causes, symptoms, and treatment options for trigger finger, you can take proactive steps to manage this condition and improve your quality of life. Remember to consult with a healthcare professional for an accurate diagnosis and personalised treatment plan.</p>
 <p><strong>Key Takeaways:</strong></p>
 <ul>
 <li>Trigger finger is caused by inflammation of the tendons in the hand.</li>
@@ -59,4 +59,4 @@ order: 65
 <li>Treatment options range from rest and splinting to corticosteroid injections and surgery.</li>
 <li>Self-care strategies, such as ergonomic modifications and regular breaks, can help manage symptoms and prevent recurrence.</li>
 </ul>
-<p>For expert diagnosis and personalized treatment for trigger finger, please book a consultation with Mr. David Shields through this booking link: https://www.circlehealthgroup.co.uk/consultants/david-shields or contact via mail for an appointment: info@theupperlimbclinic.co.uk.</p>
+<p>For expert diagnosis and personalised treatment for trigger finger, please book a consultation with Mr. David Shields through this booking link: https://www.circlehealthgroup.co.uk/consultants/david-shields or contact via mail for an appointment: info@theupperlimbclinic.co.uk.</p>

@@ -42,7 +42,7 @@ Before considering surgery, your doctor will likely recommend one or more of the
 <li><strong>Wrist splinting:</strong> Wearing a <strong>wrist splint</strong>, especially at night, helps to keep the wrist in a neutral position, reducing pressure on the <strong>median nerve</strong>.</li>
 <li><strong>Activity modification:</strong> Identifying and avoiding or modifying activities that worsen your symptoms is important. This might involve changing your workstation ergonomics or taking frequent breaks during repetitive tasks.</li>
 <li><strong>Painkillers:</strong> Over-the-counter pain relievers like ibuprofen or naproxen can help manage pain and inflammation.</li>
-<li><strong>Hand exercises:</strong> Specific <strong>carpal tunnel syndrome exercises</strong> may be recommended by a doctor or physical therapist to help the <strong>median nerve</strong> glide more freely within the carpal tunnel.</li>
+<li><strong>Hand exercises:</strong> Specific <strong>carpal tunnel syndrome exercises</strong> may be recommended by a doctor or physiotherapist to help the <strong>median nerve</strong> glide more freely within the carpal tunnel.</li>
 <li><strong>Steroid injections:</strong> A <strong>steroid injection</strong> (corticosteroid) directly into the carpal tunnel can help reduce inflammation and relieve pressure on the nerve, providing temporary (and sometimes long-lasting) relief. This is often administered under <strong>local anaesthetic</strong>.</li>
 </ul>
 <p><strong>When Surgery is Considered:</strong>
@@ -67,13 +67,13 @@ There are two main surgical techniques used for <strong>carpal tunnel release</s
 <li><p><strong>Endoscopic Carpal Tunnel Release (Keyhole Surgery):</strong></p>
 <ul>
 <li>This technique involves one or two much smaller incisions (about half an inch each), typically one at the wrist and sometimes one in the palm.</li>
-<li>A thin tube with a tiny camera attached (an endoscope) is inserted through one incision, allowing the surgeon to visualize the ligament on a monitor.</li>
-<li>Specialized cutting instruments are inserted through the other incision (or the same one) to divide the <strong>transverse carpal ligament</strong>.</li>
+<li>A thin tube with a tiny camera attached (an endoscope) is inserted through one incision, allowing the surgeon to visualise the ligament on a monitor.</li>
+<li>Specialised cutting instruments are inserted through the other incision (or the same one) to divide the <strong>transverse carpal ligament</strong>.</li>
 <li><strong>Endoscopic carpal tunnel</strong> release may lead to slightly faster initial recovery and less scar tenderness for some <strong>patients</strong>, though both methods have high success rates. The choice between <strong>endoscopic carpal tunnel release vs open</strong> surgery often depends on the surgeon's preference and experience, as well as the patient's specific anatomy.</li></ul></li>
 </ol>
 <p><strong>The Procedure Itself:</strong></p>
 <ul>
-<li><strong>Anesthesia:</strong> Most <strong>carpal tunnel release</strong> surgeries are performed under <strong>local anaesthetic</strong>, meaning only your hand and wrist area will be numbed, and you'll be awake during the procedure. Sometimes, a mild sedative might also be given to help you relax. General anesthesia is less common for this type of surgery.</li>
+<li><strong>Anaesthesia:</strong> Most <strong>carpal tunnel release</strong> surgeries are performed under <strong>local anaesthetic</strong>, meaning only your hand and wrist area will be numbed, and you'll be awake during the procedure. Sometimes, a mild sedative might also be given to help you relax. General anaesthesia is less common for this type of surgery.</li>
 <li><strong>Duration:</strong> The surgery itself is relatively quick, often taking less than 30 minutes. It's usually performed as an outpatient procedure, meaning you can go home the same day.</li>
 <li><strong>Stitches:</strong> After the ligament is cut, the incision(s) will be closed with stitches.</li>
 </ul>
@@ -91,13 +91,13 @@ There are two main surgical techniques used for <strong>carpal tunnel release</s
 <li><strong>Wound Care:</strong> Keep the surgical site clean and dry. Your surgeon will provide instructions on when you can remove the bandage and how to care for the incision. Stitches are typically removed 10-14 days after surgery.</li>
 <li><strong>Scar Sensitivity:</strong> It is normal for the <strong>scar</strong> to be sensitive, tender, or even slightly lumpy at first. This sensitivity will normally settle down within four to six weeks, and the scar will usually fade over time. Gentle massage of the scar area (once healed) can sometimes help.</li>
 <li><strong>Pain and Swelling:</strong> Some pain, swelling, and stiffness are expected. These symptoms should gradually decrease.</li>
-<li><strong>Movement and Exercises:</strong> Your surgeon or a physical therapist will likely recommend gentle <strong>carpal tunnel release exercises</strong> or <strong>hand exercises</strong> early on to prevent stiffness and promote healing. These might include finger, wrist, and thumb movements. It’s important to perform these as instructed.</li>
+<li><strong>Movement and Exercises:</strong> Your surgeon or a physiotherapist will likely recommend gentle <strong>carpal tunnel release exercises</strong> or <strong>hand exercises</strong> early on to prevent stiffness and promote healing. These might include finger, wrist, and thumb movements. It’s important to perform these as instructed.</li>
 <li><strong>Light Activities:</strong> You'll be encouraged to use your hand for light activities of daily living, but avoid forceful gripping, heavy lifting, or repetitive motions.</li>
 </ul>
 <p><strong>Longer-Term Recovery (Regaining Strength and Function):</strong></p>
 <ul>
 <li><strong>Driving:</strong> Your ability for <strong>driving after carpal tunnel surgery</strong> will depend on your comfort, grip strength, and your surgeon's advice. This typically ranges from a few days to a few weeks.</li>
-<li><strong>Returning to Work:</strong> The timeframe for <strong>returning to work after carpal tunnel surgery</strong> varies greatly depending on the nature of your job. If you have a desk job, you might return within a week or two. If your job involves heavy manual labor or repetitive wrist movements, you may need several weeks or even a couple of months off, or require modified duties.</li>
+<li><strong>Returning to Work:</strong> The timeframe for <strong>returning to work after carpal tunnel surgery</strong> varies greatly depending on the nature of your job. If you have a desk job, you might return within a week or two. If your job involves heavy manual labour or repetitive wrist movements, you may need several weeks or even a couple of months off, or require modified duties.</li>
 <li><strong>Strength and Sensation:</strong> While relief from pain and tingling often occurs quickly, regaining full strength and normal sensation can take longer, sometimes several months. Some residual numbness or weakness may persist if the nerve was severely compressed before surgery.</li>
 <li><strong>Physiotherapy:</strong> Formal physical or occupational therapy may be recommended to help you regain range of motion, strength, and function in your hand and wrist.</li>
 </ul>
@@ -117,7 +117,7 @@ The <strong>carpal tunnel surgery success rate</strong> is generally very high, 
 While <strong>carpal tunnel release</strong> is considered a safe procedure, potential <strong>carpal tunnel surgery risks</strong> and complications can include:</p>
 <ul>
 <li><strong>Infection:</strong> As with any surgery, there's a small risk of infection at the incision site.</li>
-<li><strong>Bleeding or Hematoma:</strong> Collection of blood under the skin.</li>
+<li><strong>Bleeding or Haematoma:</strong> Collection of blood under the skin.</li>
 <li><strong>Nerve Injury:</strong> Though rare, there's a slight risk of injury to the <strong>median nerve</strong> or its branches, or other nerves in the area, which could lead to persistent numbness, weakness, or pain. (<strong>nerve damage</strong>)</li>
 <li><strong>Scar Tenderness or Hypersensitivity:</strong> The surgical scar might remain tender or overly sensitive for a period.</li>
 <li><strong>Pillar Pain:</strong> Pain on either side of the incision, at the base of the palm, can occur and usually resolves over time.</li>
@@ -130,6 +130,6 @@ The outlook after <strong>carpal tunnel release</strong> is generally excellent.
 <p><strong>Surgery on Both Hands:</strong>
 If you have CTS in both hands (<strong>carpal tunnel surgery both hands</strong>), your surgeon will typically recommend operating on one hand at a time. This allows you to have one functional hand for daily activities during the recovery period of the other. The second surgery is usually scheduled after the first hand has sufficiently recovered.</p>
 <h3 id="conclusionandnextsteps">Conclusion and Next Steps</h3>
-<p><strong>Carpal tunnel release</strong> is a well-established and effective surgical procedure for relieving the often debilitating symptoms of Carpal Tunnel Syndrome. By <strong>releasing pressure median nerve</strong> within the wrist, this surgery can significantly reduce pain, restore sensation, and improve hand function, allowing individuals to return to their daily activities with greater comfort and ease. While conservative treatments like <strong>wrist splints</strong> and <strong>hand exercises</strong> are often the first line of defense, surgery offers a reliable solution when these measures are no longer sufficient or when symptoms are severe.</p>
+<p><strong>Carpal tunnel release</strong> is a well-established and effective surgical procedure for relieving the often debilitating symptoms of Carpal Tunnel Syndrome. By <strong>releasing pressure median nerve</strong> within the wrist, this surgery can significantly reduce pain, restore sensation, and improve hand function, allowing individuals to return to their daily activities with greater comfort and ease. While conservative treatments like <strong>wrist splints</strong> and <strong>hand exercises</strong> are often the first line of defence, surgery offers a reliable solution when these measures are no longer sufficient or when symptoms are severe.</p>
 <p>Understanding the procedure, the recovery process (including the average <strong>carpal tunnel release surgery recovery time</strong>), and the potential risks is crucial for anyone considering this option. Discussing your specific symptoms, the results of any <strong>nerve conduction studies</strong>, and your lifestyle needs with a qualified hand specialist will help determine if <strong>carpal tunnel release</strong> is the right choice for you.</p>
 <p>If you're experiencing symptoms of Carpal Tunnel Syndrome and considering <strong>carpal tunnel release</strong>, we encourage you to seek expert advice. For a consultation with Mr. David Shields, you can book an appointment through this link: <a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">https://www.circlehealthgroup.co.uk/consultants/david-shields</a> or contact us for an appointment via email at info@theupperlimbclinic.co.uk. Taking the next step towards diagnosis and appropriate treatment can make a significant difference in your hand health and overall well-being.</p>

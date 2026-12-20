@@ -16,11 +16,11 @@ order: 63
 <p>Lumps and bumps are irregularities that can appear on or under the skin. They vary in size, shape, and texture. Common causes include:</p>
 
 <p>*   **Cysts:** Fluid-filled sacs that can develop under the skin.
-*   **Lipomas:** Benign fatty tumors that are usually soft and movable.
+*   **Lipomas:** Benign fatty tumours that are usually soft and movable.
 *   **Skin tags:** Small, fleshy growths that often appear in areas where skin rubs together.
 *   **Infections:** Bacterial or viral infections can cause swollen lymph nodes or abscesses.
 *   **Allergic reactions:** Hives or other skin reactions can present as bumps.
-*   **Trauma:** Bruises or hematomas can feel like lumps.</p>
+*   **Trauma:** Bruises or haematomas can feel like lumps.</p>
 
 <p>It's important to note that most lumps and bumps are not cancerous. However, any new or changing lump should be evaluated by a healthcare professional to rule out serious conditions like sarcoma. **Early detection** is key when dealing with potential health concerns.</p>
 
@@ -58,7 +58,7 @@ order: 63
 *   Treatment options vary depending on the cause and characteristics of the lump.
 *   Don't hesitate to seek professional help if you have concerns about a lump or bump.</p>
 
-<p>If you're concerned about a lump or bump, don't hesitate to seek expert advice. David Shields is a highly experienced consultant who can provide accurate diagnosis and personalized treatment plans.</p>
+<p>If you're concerned about a lump or bump, don't hesitate to seek expert advice. David Shields is a highly experienced consultant who can provide accurate diagnosis and personalised treatment plans.</p>
 
 <p>**For consultations and lump &amp; bump removal options, book here:** [https://www.circlehealthgroup.co.uk/consultants/david-shields](https://www.circlehealthgroup.co.uk/consultants/david-shields)</p>
 

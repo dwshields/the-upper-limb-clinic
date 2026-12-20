@@ -21,26 +21,26 @@ order: 62
 <ul>
 <li><strong>Observation:</strong> If the cyst isn't causing any problems, simply monitoring it may be the best course of action. Many cysts disappear on their own.</li>
 <li><strong>Aspiration:</strong> This involves draining the fluid from the cyst using a needle. Aspiration provides temporary relief, but the cyst often returns, as the underlying stalk connecting it to the joint or tendon remains. It's a quick procedure often performed in a doctor's office. A relevant search term here might be <strong>ganglion cyst aspiration</strong>.</li>
-<li><strong>Splinting or Activity Modification:</strong> Immobilizing the affected joint with a splint can reduce pain and allow the cyst to shrink. Avoiding activities that aggravate the cyst can also be beneficial.</li>
+<li><strong>Splinting or Activity Modification:</strong> Immobilising the affected joint with a splint can reduce pain and allow the cyst to shrink. Avoiding activities that aggravate the cyst can also be beneficial.</li>
 </ul>
 <h3 id="surgicalremovalofganglioncysts">Surgical Removal of Ganglion Cysts</h3>
 <p>When non-surgical methods fail, surgical removal, also known as excision, is a more permanent solution. The procedure involves removing the cyst and its stalk from the joint capsule or tendon sheath.</p>
 <ul>
-<li><strong>Procedure:</strong> Surgery is typically performed as an outpatient procedure, often under local or regional anesthesia. The surgeon makes an incision over the cyst and carefully dissects it away from surrounding tissues. The stalk connecting the cyst to the joint or tendon is then removed.</li>
-<li><strong>Recovery:</strong> Recovery time varies, but most people can return to normal activities within a few weeks. Physical therapy may be recommended to improve strength and range of motion.</li>
+<li><strong>Procedure:</strong> Surgery is typically performed as an outpatient procedure, often under local or regional anaesthesia. The surgeon makes an incision over the cyst and carefully dissects it away from surrounding tissues. The stalk connecting the cyst to the joint or tendon is then removed.</li>
+<li><strong>Recovery:</strong> Recovery time varies, but most people can return to normal activities within a few weeks. Physiotherapy may be recommended to improve strength and range of motion.</li>
 <li><strong>Risks:</strong> As with any surgery, there are potential risks, including infection, nerve damage, stiffness, and recurrence of the cyst. However, the risk of serious complications is low.</li>
 <li><strong>Keywords:</strong> When researching this, you might encounter terms like <strong>ganglion cyst excision</strong>, <strong>surgical ganglion cyst removal</strong>, or <strong>ganglion cyst surgery recovery</strong>.</li>
 </ul>
 <h3 id="postoperativecareandpotentialrecurrence">Post-operative Care and Potential Recurrence</h3>
-<p>Following ganglion cyst removal surgery, proper post-operative care is crucial for optimal healing and to minimize the risk of recurrence.</p>
+<p>Following ganglion cyst removal surgery, proper post-operative care is crucial for optimal healing and to minimise the risk of recurrence.</p>
 <ul>
 <li><strong>Wound Care:</strong> Keep the incision clean and dry. Follow your surgeon's instructions for dressing changes and wound care.</li>
 <li><strong>Pain Management:</strong> Pain medication may be prescribed to manage discomfort. Over-the-counter pain relievers can also be helpful.</li>
-<li><strong>Physical Therapy:</strong> Gentle exercises and physical therapy can help restore strength, flexibility, and range of motion in the affected joint.</li>
+<li><strong>Physiotherapy:</strong> Gentle exercises and physiotherapy can help restore strength, flexibility, and range of motion in the affected joint.</li>
 <li><strong>Recurrence:</strong> While surgery significantly reduces the risk of the cyst returning, it's not a guarantee. Recurrence rates vary depending on the location and size of the cyst, as well as the surgical technique used.</li>
 </ul>
-<p><strong>Minimizing Recurrence:</strong> Adhering to post-operative instructions, avoiding repetitive motions that aggravate the joint, and seeking early treatment for any new symptoms can help reduce the risk of the cyst returning.</p>
+<p><strong>Minimising Recurrence:</strong> Adhering to post-operative instructions, avoiding repetitive motions that aggravate the joint, and seeking early treatment for any new symptoms can help reduce the risk of the cyst returning.</p>
 <h3 id="keytakeaways">Key Takeaways</h3>
-<p>Ganglion cysts are common, often benign, but can cause discomfort and functional limitations. Non-surgical treatments like observation and aspiration are often the first line of defense. Surgical removal is a viable option when non-surgical methods fail. Proper post-operative care is essential for optimal recovery and minimizing the risk of recurrence.</p>
+<p>Ganglion cysts are common, often benign, but can cause discomfort and functional limitations. Non-surgical treatments like observation and aspiration are often the first line of defence. Surgical removal is a viable option when non-surgical methods fail. Proper post-operative care is essential for optimal recovery and minimising the risk of recurrence.</p>
 <p>If you're experiencing pain or discomfort from a ganglion cyst, it's important to consult with a healthcare professional to discuss your treatment options. Early diagnosis and treatment can help alleviate symptoms and improve your quality of life.</p>
 <p>For consultation and appointment, visit: <a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">https://www.circlehealthgroup.co.uk/consultants/david-shields</a> or contact via mail: info@theupperlimbclinic.co.uk.</p>

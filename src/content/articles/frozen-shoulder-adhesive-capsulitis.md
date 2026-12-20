@@ -34,12 +34,12 @@ order: 48
 <p>While these stages provide a typical timeline, the duration and severity can vary significantly from person to person. Patience and consistent management are key throughout the process.</p>
 <h3 id="whatcausesfrozenshoulderandwhoisatrisk">What Causes Frozen Shoulder and Who is at Risk?</h3>
 <p>The exact reason why some people develop <strong>adhesive capsulitis</strong> is often unclear, leading to the term "primary" or "idiopathic" frozen shoulder. However, we know that the condition involves the <strong>shoulder capsule</strong> becoming inflamed, thick, and contracted.</p>
-<p>There are also instances of "secondary" frozen shoulder, which can develop after a shoulder injury, surgery, or period of immobilization. Keeping the shoulder still for prolonged periods, perhaps due to pain from another condition like a <strong>rotator cuff</strong> tear, fracture, or post-operative recovery, can increase the risk.</p>
+<p>There are also instances of "secondary" frozen shoulder, which can develop after a shoulder injury, surgery, or period of immobilisation. Keeping the shoulder still for prolonged periods, perhaps due to pain from another condition like a <strong>rotator cuff</strong> tear, fracture, or post-operative recovery, can increase the risk.</p>
 <p>Several <strong>risk factors</strong> are known to increase the likelihood of developing frozen shoulder:</p>
 <ul>
 <li><strong>Age:</strong> It most commonly affects people between the ages of 40 and 60.</li>
 <li><strong>Sex:</strong> Women are more likely to develop frozen shoulder than men.</li>
-<li><strong>Immobility or Reduced Mobility:</strong> As mentioned, prolonged immobilization after surgery, fracture, or injury is a significant risk factor.</li>
+<li><strong>Immobility or Reduced Mobility:</strong> As mentioned, prolonged immobilisation after surgery, fracture, or injury is a significant risk factor.</li>
 <li><strong>Systemic Diseases:</strong> Certain medical conditions significantly increase the risk, including:<ul>
 <li><strong>Diabetes:</strong> People with diabetes are much more likely to develop frozen shoulder, and it may be more severe and harder to treat. The connection is strong, though the exact reason is still being researched.</li>
 <li><strong>Thyroid Disease:</strong> Both overactive (hyperthyroidism) and underactive (hypothyroidism) thyroid conditions are associated with an increased risk.</li>
@@ -67,17 +67,17 @@ order: 48
 <li><strong>Pain Relief:</strong><ul>
 <li><strong>Nonsteroidal Anti-Inflammatory Drugs (NSAIDs):</strong> Medications like ibuprofen or naproxen can help reduce <strong>pain</strong> and inflammation. Paracetamol may also be recommended.</li>
 <li><strong>Heat/Ice Packs:</strong> Applying heat or ice can help manage <strong>pain</strong> and discomfort.</li></ul></li>
-<li><strong>Physical Therapy and Exercises:</strong> This is a cornerstone of treatment. A <strong>physiotherapist</strong> will guide you through specific <strong>shoulder exercises</strong> designed to:<ul>
+<li><strong>Physiotherapy and Exercises:</strong> This is a cornerstone of treatment. A <strong>physiotherapist</strong> will guide you through specific <strong>shoulder exercises</strong> designed to:<ul>
 <li>Stretch the <strong>joint capsule</strong>.</li>
 <li>Improve <strong>range of motion</strong>.</li>
 <li>Maintain muscle strength.
 Consistency is key, and exercises should be done regularly as prescribed, often multiple times a day. Gentle stretching is crucial, pushing slightly into the discomfort but avoiding severe <strong>pain</strong>.</li></ul></li>
-<li><strong>Corticosteroid Injections:</strong> An injection of <strong>steroids</strong> (corticosteroids) directly into the <strong>shoulder joint</strong> can significantly reduce inflammation and <strong>pain</strong>, particularly effective in the early 'freezing' stage. This <strong>pain relief</strong> can make <strong>physical therapy</strong> more effective.</li>
+<li><strong>Corticosteroid Injections:</strong> An injection of <strong>steroids</strong> (corticosteroids) directly into the <strong>shoulder joint</strong> can significantly reduce inflammation and <strong>pain</strong>, particularly effective in the early 'freezing' stage. This <strong>pain relief</strong> can make <strong>physiotherapy</strong> more effective.</li>
 <li><strong>Hydrodilatation (Distension Arthrography):</strong> This involves injecting a large volume of sterile fluid (saline, sometimes with steroid and local anaesthetic) into the <strong>shoulder joint</strong> under imaging guidance. The aim is to stretch and expand the tight <strong>joint capsule</strong> to improve <strong>range of motion</strong>.</li>
 </ul>
 <p><strong>Surgical Treatments:</strong> If conservative treatments fail to provide adequate relief after several months (typically 6 months or more), more invasive options might be considered:</p>
 <ul>
-<li><strong>Manipulation Under Anesthesia (MUA):</strong> While you are asleep under general anaesthesia, the surgeon carefully moves your shoulder through its full <strong>range of motion</strong>. This forces the tight <strong>capsule</strong> to stretch or tear, freeing up the joint. MUA is usually followed by intensive <strong>physical therapy</strong>.</li>
+<li><strong>Manipulation Under Anaesthesia (MUA):</strong> While you are asleep under general anaesthesia, the surgeon carefully moves your shoulder through its full <strong>range of motion</strong>. This forces the tight <strong>capsule</strong> to stretch or tear, freeing up the joint. MUA is usually followed by intensive <strong>physiotherapy</strong>.</li>
 <li><strong>Shoulder Arthroscopy (Capsular Release):</strong> This is a keyhole <strong>surgery</strong>. The surgeon inserts tiny instruments through small incisions to view the inside of the joint and cut through (release) the tightened portions of the <strong>joint capsule</strong> (<strong>arthroscopic capsular release</strong>). This procedure allows for more controlled stretching of the capsule. It's often combined with MUA and followed by physiotherapy.</li>
 </ul>
 <p>The best <strong>treatment</strong> approach depends on the stage of your frozen shoulder, the severity of symptoms, and your individual health status. Early intervention often leads to better outcomes.</p>
@@ -86,10 +86,10 @@ Consistency is key, and exercises should be done regularly as prescribed, often 
 <ul>
 <li>It involves the thickening and tightening of the <strong>shoulder capsule</strong>.</li>
 <li>It typically progresses through three stages: <strong>freezing</strong> (painful), <strong>frozen</strong> (stiff), and <strong>thawing</strong> (recovery).</li>
-<li>While the exact cause is often unknown, <strong>risk factors</strong> include age (40-60), female gender, <strong>diabetes</strong>, <strong>thyroid disease</strong>, and prolonged <strong>immobilization</strong>.</li>
+<li>While the exact cause is often unknown, <strong>risk factors</strong> include age (40-60), female gender, <strong>diabetes</strong>, <strong>thyroid disease</strong>, and prolonged <strong>immobilisation</strong>.</li>
 <li>Diagnosis is mainly clinical, based on assessing <strong>range of motion</strong> limitations.</li>
-<li><strong>Treatment</strong> focuses on <strong>pain relief</strong> and restoring <strong>movement</strong>, primarily through <strong>physical therapy</strong>, <strong>shoulder exercises</strong>, and sometimes <strong>steroid injections</strong> or <strong>hydrodilatation</strong>.</li>
-<li>Surgery (<strong>manipulation under anesthesia</strong> or <strong>arthroscopic capsular release</strong>) may be considered if conservative methods fail after several months.</li>
+<li><strong>Treatment</strong> focuses on <strong>pain relief</strong> and restoring <strong>movement</strong>, primarily through <strong>physiotherapy</strong>, <strong>shoulder exercises</strong>, and sometimes <strong>steroid injections</strong> or <strong>hydrodilatation</strong>.</li>
+<li>Surgery (<strong>manipulation under anaesthesia</strong> or <strong>arthroscopic capsular release</strong>) may be considered if conservative methods fail after several months.</li>
 </ul>
 <p>Recovery takes time and patience, often lasting months or even years, but most people eventually regain good shoulder function. If you are experiencing persistent <strong>shoulder pain</strong> and stiffness, don't delay seeking medical advice. Early diagnosis and appropriate management are crucial for a better outcome.</p>
 <p><strong>Ready to address your shoulder pain?</strong></p>

@@ -11,11 +11,11 @@ order: 34
 <p>Dealing with persistent elbow pain, stiffness, or reduced function can significantly impact your daily life, making simple tasks feel challenging. If conservative treatments haven't brought relief, your consultant might recommend <strong>elbow arthroscopy</strong>, also known as <strong>keyhole surgery</strong>. This <strong>minimally invasive elbow surgery</strong> offers a way to diagnose and treat various elbow problems with smaller incisions, potentially leading to quicker recovery times compared to traditional open surgery.</p>
 <p>But what exactly is <strong>elbow arthroscopy</strong>, and could it be the right option for you? This article explores the ins and outs of this advanced surgical technique, covering what it involves, the conditions it can address, what to expect during the <strong>procedure</strong>, and the crucial <strong>recovery</strong> phase afterwards.</p>
 <h3 id="whatiselbowarthroscopykeyholesurgery">What is Elbow Arthroscopy (Keyhole) Surgery?</h3>
-<p><strong>Elbow arthroscopy</strong> is a modern <strong>surgical procedure</strong> that allows orthopaedic surgeons to look inside your <strong>elbow joint</strong>, diagnose issues, and perform repairs using specialized tools through very <strong>small incisions</strong> (typically less than 1cm each).</p>
+<p><strong>Elbow arthroscopy</strong> is a modern <strong>surgical procedure</strong> that allows orthopaedic surgeons to look inside your <strong>elbow joint</strong>, diagnose issues, and perform repairs using specialised tools through very <strong>small incisions</strong> (typically less than 1cm each).</p>
 <p>Here's how it works:</p>
 <ol>
 <li><strong>Tiny Camera (Arthroscope):</strong> A small, pencil-sized instrument called an arthroscope, equipped with a light source and a tiny camera, is inserted into the elbow joint through one small cut.</li>
-<li><strong>Visualization:</strong> The camera transmits high-definition images to a monitor, giving the <strong>surgeon</strong> a clear, magnified view of the inside of your elbow – including bones (<strong>humerus</strong>, <strong>ulna</strong>, <strong>radius</strong>), <strong>cartilage</strong>, ligaments, and tendons.</li>
+<li><strong>Visualisation:</strong> The camera transmits high-definition images to a monitor, giving the <strong>surgeon</strong> a clear, magnified view of the inside of your elbow – including bones (<strong>humerus</strong>, <strong>ulna</strong>, <strong>radius</strong>), <strong>cartilage</strong>, ligaments, and tendons.</li>
 <li><strong>Diagnosis & Treatment:</strong> Through other small incisions, the surgeon inserts miniature <strong>surgical instruments</strong> to probe, remove, or repair damaged tissues. This might involve trimming torn cartilage, removing <strong>loose bodies</strong> (fragments of bone or cartilage), smoothing <strong>bone spurs</strong>, or releasing <strong>scar tissue</strong>.</li>
 </ol>
 <p>The primary advantage of this <strong>keyhole surgery</strong> technique is its <strong>minimally invasive</strong> nature. Compared to traditional open surgery which requires a larger incision, arthroscopy typically results in:</p>
@@ -44,7 +44,7 @@ order: 34
 <ul>
 <li><strong>Before Surgery:</strong><ul>
 <li><strong>Consultation:</strong> You'll have a thorough discussion with your <strong>orthopaedic surgeon</strong> about your symptoms, medical history, and the specifics of the <strong>elbow arthroscopy procedure</strong>.</li>
-<li><strong>Pre-operative Assessment:</strong> You may need routine blood tests, an ECG, or other checks to ensure you're fit for surgery and anesthesia.</li>
+<li><strong>Pre-operative Assessment:</strong> You may need routine blood tests, an ECG, or other checks to ensure you're fit for surgery and anaesthesia.</li>
 <li><strong>Anaesthesia:</strong> <strong>Elbow arthroscopy</strong> is typically performed under <strong>general anaesthetic</strong> (you'll be asleep), often supplemented with a <strong>nerve block</strong>. The nerve block numbs the arm, providing excellent <strong>pain relief</strong> immediately <strong>after surgery</strong>. Your anaesthetist will discuss the best option for you.</li>
 <li><strong>Preparation:</strong> You'll receive instructions on fasting before the procedure and managing medications.</li></ul></li>
 <li><strong>During Surgery:</strong><ul>
@@ -67,7 +67,7 @@ order: 34
 <li><strong>Strengthening Phase (6-12 weeks):</strong> Focus shifts to <strong>strengthening exercises</strong> for the muscles around the elbow and forearm. Activities involving lifting or strenuous arm use are gradually introduced based on your progress.</li>
 <li><strong>Return to Full Activity (3-6 months+):</strong> Most patients can <strong>return to daily activities</strong> relatively quickly, but returning to demanding work or sports can take several months. Full recovery, especially regaining strength, can take up to 6 months or longer. Following your <strong>elbow arthroscopy rehabilitation protocol</strong> diligently is key.</li>
 </ul>
-<p><strong>Physiotherapy is crucial</strong> for a successful outcome. An <strong>elbow arthroscopy physiotherapy</strong> program will be tailored to your needs, guiding you through specific <strong>exercises</strong> to:</p>
+<p><strong>Physiotherapy is crucial</strong> for a successful outcome. An <strong>elbow arthroscopy physiotherapy</strong> programme will be tailored to your needs, guiding you through specific <strong>exercises</strong> to:</p>
 <ul>
 <li>Regain full <strong>range of motion</strong></li>
 <li>Reduce pain and swelling</li>

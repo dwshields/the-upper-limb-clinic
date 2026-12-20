@@ -31,7 +31,7 @@ order: 72
 <p>*   **Rest and Activity Modification:** The first step is often to rest the affected arm and avoid activities that worsen the pain. This might mean temporarily modifying your work or sports activities to reduce strain on the elbow.
 *   **Ice and Heat Therapy:** Applying ice packs to the elbow for 15-20 minutes several times a day can help reduce pain and inflammation. After the initial acute phase, heat therapy may be beneficial to loosen stiff muscles and improve blood flow.
 *   **Pain Medication:** Over-the-counter pain relievers like ibuprofen or naproxen can help manage pain and inflammation. In some cases, a doctor may prescribe stronger pain medications or corticosteroid injections. However, injections should be used judiciously, as they can have potential side effects.
-*   **Physical Therapy:** A physical therapist can guide you through exercises to strengthen the muscles of your forearm and improve flexibility. These exercises may include stretching, strengthening, and range-of-motion exercises. Eccentric exercises, which involve lengthening the muscle while contracting it, are often particularly effective.
+*   **Physiotherapy:** A physiotherapist can guide you through exercises to strengthen the muscles of your forearm and improve flexibility. These exercises may include stretching, strengthening, and range-of-motion exercises. Eccentric exercises, which involve lengthening the muscle while contracting it, are often particularly effective.
 *   **Bracing:** Wearing an elbow brace or support can help reduce stress on the affected tendons, providing pain relief and promoting healing.</p>
 
 <p>### Long-Term Management and Prevention</p>
@@ -39,7 +39,7 @@ order: 72
 <p>Preventing recurrence of golfer's elbow involves addressing the underlying causes and adopting strategies to protect your elbow.</p>
 
 <p>*   **Proper Technique:** Ensure you're using proper technique when performing activities that involve repetitive wrist and finger movements. This might involve seeking guidance from a coach or instructor.
-*   **Ergonomics:** Optimize your workstation to minimize strain on your arms and wrists. Ensure your chair, desk, and keyboard are properly positioned.
+*   **Ergonomics:** Optimise your workstation to minimise strain on your arms and wrists. Ensure your chair, desk, and keyboard are properly positioned.
 *   **Stretching and Strengthening:** Regularly perform stretching and strengthening exercises to maintain the flexibility and strength of your forearm muscles.
 *   **Warm-up Properly:** Before engaging in activities that could strain your elbow, warm up your muscles with light stretching and range-of-motion exercises.
 *   **Gradual Progression:** Avoid increasing the intensity or duration of your activities too quickly. Gradually increase the load on your elbow over time.</p>
@@ -58,9 +58,9 @@ order: 72
 <p>**Key Takeaways:**</p>
 
 <p>*   Golfer's elbow is a painful condition caused by overuse of the tendons on the inside of your elbow.
-*   Treatment involves rest, ice, pain medication, physical therapy, and bracing.
+*   Treatment involves rest, ice, pain medication, physiotherapy, and bracing.
 *   Prevention strategies include proper technique, ergonomics, stretching, and gradual progression.
 *   Seek professional help if your pain is severe or doesn't improve with home treatment.</p>
 
-<p>For expert diagnosis and personalized golfer's elbow treatment, book a consultation with David Shields at [https://www.circlehealthgroup.co.uk/consultants/david-shields](https://www.circlehealthgroup.co.uk/consultants/david-shields) or contact info@theupperlimbclinic.co.uk for an appointment.
+<p>For expert diagnosis and personalised golfer's elbow treatment, book a consultation with David Shields at [https://www.circlehealthgroup.co.uk/consultants/david-shields](https://www.circlehealthgroup.co.uk/consultants/david-shields) or contact info@theupperlimbclinic.co.uk for an appointment.
 </code></pre></p>

@@ -55,7 +55,7 @@ fracture or dislocation.</li>
 <ul>
  	<li><strong>Lifestyle changes:</strong> Avoiding activities that worsen your symptoms, resting your elbow and maintaining a healthy weight can all help.</li>
  	<li><strong>Medications:</strong> Painkillers, such as paracetamol and ibuprofen can help to relieve pain and inflammation. In some cases, your doctor may prescribe stronger medications, such as corticosteroids.</li>
- 	<li><strong>Physical therapy:</strong> A physiotherapist can teach you exercises to strengthen the muscles around your elbow and improve your range of motion.</li>
+ 	<li><strong>Physiotherapy:</strong> A physiotherapist can teach you exercises to strengthen the muscles around your elbow and improve your range of motion.</li>
  	<li>A <strong>Injections:</strong> Corticosteroid injections can help to reduce pain and inflammation.</li>
 </ul>
 

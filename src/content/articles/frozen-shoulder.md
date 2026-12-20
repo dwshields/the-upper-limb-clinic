@@ -85,7 +85,7 @@ It is important to have regular check-ups for diabetes and to move your shoulder
 
 <ul>
 	<li>Hydrodilatation: This procedure involves injecting sterile fluid into the shoulder joint to stretch the capsule. This is most effective in the thawing phase, and less effective in diabetics or those with frozen shoulder after an injury.</li>
-	<li>Manipulation under anesthesia: Your shoulder is moved to stretch or tear the tight tissue.</li>
+	<li>Manipulation under anaesthesia: Your shoulder is moved to stretch or tear the tight tissue.</li>
 	<li>Shoulder arthroscopy: This keyhole surgery to target and release the tight parts of the joint capsule. Usually reserved for shoulders which don't respond to the above treatments</li>
 </ul>
 

@@ -15,7 +15,7 @@ order: 64
 <li><strong>Injuries:</strong> Trauma to the area can lead to swelling and pressure on the nerve.</li>
 <li><strong>Arthritis:</strong> The inflammation associated with arthritis can narrow the spaces where nerves travel.</li>
 <li><strong>Bone spurs:</strong> These bony growths can press on nearby nerves.</li>
-<li><strong>Tumors:</strong> Although less common, tumors can also compress nerves.</li>
+<li><strong>Tumours:</strong> Although less common, tumours can also compress nerves.</li>
 </ul>
 <p>Symptoms of nerve compression vary depending on the location and severity of the compression. Common symptoms include:</p>
 <ul>
@@ -29,7 +29,7 @@ order: 64
 <p>Nerve decompression surgery aims to alleviate pressure on the affected nerve by removing or modifying the surrounding tissues. The specific technique used will depend on the location and cause of the nerve compression.</p>
 <p>Here's a general overview of the procedure:</p>
 <ol>
-<li><p><strong>Anesthesia:</strong> The patient is typically given either general anesthesia or local anesthesia with sedation.</p></li>
+<li><p><strong>Anaesthesia:</strong> The patient is typically given either general anaesthesia or local anaesthesia with sedation.</p></li>
 <li><p><strong>Incision:</strong> The surgeon makes an incision over the affected area. The size and location of the incision will vary depending on the nerve being decompressed.</p></li>
 <li><p><strong>Nerve Identification:</strong> The surgeon carefully identifies the compressed nerve.</p></li>
 <li><p><strong>Decompression:</strong> The surgeon removes or modifies the tissues that are compressing the nerve. This may involve:</p>
@@ -51,7 +51,7 @@ order: 64
 <ul>
 <li><strong>Pain management:</strong> Taking pain medication as prescribed.</li>
 <li><strong>Wound care:</strong> Keeping the incision clean and dry.</li>
-<li><strong>Physical therapy:</strong> Performing exercises to regain strength and range of motion.</li>
+<li><strong>Physiotherapy:</strong> Performing exercises to regain strength and range of motion.</li>
 <li><strong>Activity restrictions:</strong> Avoiding activities that could put stress on the healing tissues.</li>
 </ul>
 <p><strong>Example:</strong> Carpal tunnel release is a common type of nerve decompression surgery. It involves cutting the carpal ligament in the wrist to relieve pressure on the median nerve. This can alleviate the pain, numbness, and tingling associated with carpal tunnel syndrome. Another example includes ulnar nerve decompression at the elbow to treat cubital tunnel syndrome.</p>
@@ -73,4 +73,4 @@ It's important to consult with a qualified surgeon to determine if nerve decompr
 <li>Recovery from nerve decompression surgery varies depending on the individual and the procedure performed.</li>
 <li>Consult with a qualified surgeon to determine if nerve decompression is the right treatment option for you.</li>
 </ul>
-<p>For personalized consultation and treatment options, please visit: <a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">https://www.circlehealthgroup.co.uk/consultants/david-shields</a> or contact via email: info@theupperlimbclinic.co.uk for an appointment.</p>
+<p>For personalised consultation and treatment options, please visit: <a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">https://www.circlehealthgroup.co.uk/consultants/david-shields</a> or contact via email: info@theupperlimbclinic.co.uk for an appointment.</p>

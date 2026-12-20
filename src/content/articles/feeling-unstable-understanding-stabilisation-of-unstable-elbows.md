@@ -39,7 +39,7 @@ order: 41
 <p>Accurate diagnosis is crucial for effective treatment. If you suspect <strong>elbow instability</strong>, a specialist will likely perform:</p>
 <ol>
 <li><strong>Medical History Review:</strong> Discussing your symptoms, how the injury occurred (if applicable), and any previous elbow problems.</li>
-<li><strong>Physical Examination:</strong> Your surgeon will assess your elbow's <strong>range of motion</strong>, check for tenderness, and perform specific <strong>elbow instability physical exam</strong> tests. These maneuvers gently stress the ligaments (like the <strong>valgus stress test</strong> for the MCL/UCL or tests for PLRI) to check for laxity or apprehension (the feeling the elbow might dislocate).</li>
+<li><strong>Physical Examination:</strong> Your surgeon will assess your elbow's <strong>range of motion</strong>, check for tenderness, and perform specific <strong>elbow instability physical exam</strong> tests. These manoeuvres gently stress the ligaments (like the <strong>valgus stress test</strong> for the MCL/UCL or tests for PLRI) to check for laxity or apprehension (the feeling the elbow might dislocate).</li>
 <li><strong>Imaging Studies:</strong><ul>
 <li><strong>X-rays:</strong> Essential for checking bone alignment, detecting fractures (<strong>radial head fracture</strong>, <strong>coronoid process fracture</strong>), and looking for signs of arthritis or loose bodies. Stress X-rays (taken while applying gentle force) may be used to visualise instability.</li>
 <li><strong>MRI (Magnetic Resonance Imaging):</strong> Provides detailed images of soft tissues, making it excellent for evaluating <strong>ligament injury</strong> (MCL/UCL or LCL tears).</li>
@@ -53,7 +53,7 @@ order: 41
 <p>For milder or certain types of instability, especially after a first-time simple dislocation that was properly reduced (put back in place), non-surgical options may be tried first:</p>
 <ul>
 <li><strong>Immobilisation/Bracing:</strong> A splint or specialised elbow brace may be used initially to protect the joint and allow ligaments to heal. Hinged braces can allow controlled movement while preventing unstable positions.</li>
-<li><strong>Physical Therapy:</strong> Crucial for regaining <strong>range of motion</strong>, strengthening the muscles around the elbow (dynamic stabilisers), and improving joint sense (proprioception). <strong>Elbow instability physical therapy</strong> is a cornerstone of both non-surgical and post-surgical recovery.</li>
+<li><strong>Physiotherapy:</strong> Crucial for regaining <strong>range of motion</strong>, strengthening the muscles around the elbow (dynamic stabilisers), and improving joint sense (proprioception). <strong>Elbow instability physiotherapy</strong> is a cornerstone of both non-surgical and post-surgical recovery.</li>
 <li><strong>Activity Modification:</strong> Avoiding activities that provoke symptoms or put stress on the injured ligaments.</li>
 <li><strong>Pain Relief:</strong> Nonsteroidal anti-inflammatory drugs (NSAIDs) like ibuprofen can help manage pain and swelling.</li>
 </ul>
@@ -67,7 +67,7 @@ order: 41
 </ul>
 <p><strong>Elbow stabilisation surgery</strong> aims to create a stable joint that allows for early, safe <strong>range of motion</strong> and rehabilitation.</p>
 <h3 id="theroadtorecoveryrehabilitationafterstabilisationsurgery">The Road to Recovery: Rehabilitation After Stabilisation Surgery</h3>
-<p>Recovery after <strong>elbow stabilisation surgery</strong> is just as important as the operation itself. A structured rehabilitation program, usually guided by a physical or occupational therapist, is essential.</p>
+<p>Recovery after <strong>elbow stabilisation surgery</strong> is just as important as the operation itself. A structured rehabilitation programme, usually guided by a physical or occupational therapist, is essential.</p>
 <ul>
 <li><strong>Initial Phase (Protection):</strong> Immediately after surgery, your arm will likely be protected in a splint or brace. The focus is on controlling pain and swelling. Gentle motion, within safe limits prescribed by your surgeon, may begin early.</li>
 <li><strong>Intermediate Phase (Regaining Motion):</strong> As healing progresses, therapy focuses on gradually restoring your elbow's <strong>range of motion</strong> through specific exercises. The brace may be adjusted or discontinued during this phase.</li>
@@ -75,7 +75,7 @@ order: 41
 </ul>
 <p><strong>Elbow stabilisation surgery recovery</strong> takes time and dedication. Full recovery can take several months, depending on the complexity of the surgery and individual factors. Adhering to your surgeon's and therapist's guidelines is key to achieving the best possible outcome.</p>
 <h3 id="takingthenextsteptowardsstability">Taking the Next Step Towards Stability</h3>
-<p>Living with an unstable elbow can be challenging, limiting your activities and causing persistent discomfort or anxiety about dislocation. Understanding that effective treatments exist, ranging from targeted <strong>physical therapy</strong> to advanced <strong>elbow stabilisation surgery</strong>, is the first step toward recovery.</p>
+<p>Living with an unstable elbow can be challenging, limiting your activities and causing persistent discomfort or anxiety about dislocation. Understanding that effective treatments exist, ranging from targeted <strong>physiotherapy</strong> to advanced <strong>elbow stabilisation surgery</strong>, is the first step towards recovery.</p>
 <p><strong>Stabilisation of unstable elbows</strong> aims to restore the joint's integrity, allowing you to regain function and confidence. If you're experiencing symptoms like looseness, clicking, or pain, seeking an evaluation from an upper limb specialist is crucial.</p>
 <p><strong>Key Takeaways:</strong></p>
 <ul>
@@ -83,7 +83,7 @@ order: 41
 <li>Causes include traumatic dislocations, fractures, and repetitive stress.</li>
 <li>Symptoms include feelings of looseness, popping, pain, and recurrent dislocations.</li>
 <li>Diagnosis involves a thorough history, physical exam, and imaging (X-rays, MRI).</li>
-<li>Treatment ranges from non-surgical options (<strong>physical therapy</strong>, bracing) to <strong>elbow instability surgery</strong> (<strong>ligament repair/reconstruction</strong>, <strong>fracture fixation</strong>).</li>
+<li>Treatment ranges from non-surgical options (<strong>physiotherapy</strong>, bracing) to <strong>elbow instability surgery</strong> (<strong>ligament repair/reconstruction</strong>, <strong>fracture fixation</strong>).</li>
 <li><strong>Stabilisation of unstable elbows</strong> surgically aims to restore joint integrity.</li>
 <li>Rehabilitation is critical for a successful outcome after surgery.</li>
 </ul>

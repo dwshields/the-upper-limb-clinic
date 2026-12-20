@@ -29,7 +29,7 @@ order: 92
 <p>A doctor will typically diagnose a distal clavicle fracture through a physical examination and imaging tests. The physical exam will involve assessing the range of motion, checking for deformities, and palpating the area for tenderness.</p>
 <p>Imaging tests may include:</p>
 <ul>
-<li><strong>X-rays:</strong> Standard shoulder radiographs are usually sufficient to identify a clavicle fracture. A <strong>distal clavicle fracture zanca view</strong> is sometimes used to better visualize the AC joint.</li>
+<li><strong>X-rays:</strong> Standard shoulder radiographs are usually sufficient to identify a clavicle fracture. A <strong>distal clavicle fracture zanca view</strong> is sometimes used to better visualise the AC joint.</li>
 <li><strong>CT scan:</strong> In some cases, a CT scan may be necessary to provide more detailed images of the fracture and surrounding structures, especially if there are concerns about the involvement of the AC joint or other associated injuries.</li>
 </ul>
 <h3 id="classifyingdistalclaviclefracturestheneerclassification">Classifying Distal Clavicle Fractures: The Neer Classification</h3>
@@ -50,15 +50,15 @@ order: 92
 <p><strong>Distal clavicle fracture nonoperative treatment</strong> is typically recommended for minimally displaced fractures (Neer type I) and some stable fractures (Neer type III and IV). Non-operative management involves:</p>
 <ul>
 <li><strong>Pain management:</strong> Pain relievers, such as over-the-counter or prescription medications, are used to manage pain.</li>
-<li><strong>Immobilization:</strong> A sling is used to immobilize the arm and shoulder, typically for 4-6 weeks.</li>
-<li><strong>Physical therapy:</strong> Once the initial pain and swelling subside, physical therapy is initiated to restore range of motion, strength, and function. <strong>Clavicle fracture rehabilitation exercises</strong> are essential for a full recovery.</li>
+<li><strong>Immobilisation:</strong> A sling is used to immobilise the arm and shoulder, typically for 4-6 weeks.</li>
+<li><strong>Physiotherapy:</strong> Once the initial pain and swelling subside, physiotherapy is initiated to restore range of motion, strength, and function. <strong>Clavicle fracture rehabilitation exercises</strong> are essential for a full recovery.</li>
 </ul>
 <h4 id="surgicaltreatment">Surgical Treatment</h4>
 <p><strong>Distal clavicle fracture surgery</strong> is often necessary for displaced fractures (Neer type IIA, IIB, and V) and fractures that involve disruption of the coracoclavicular ligaments or AC joint. Surgical options include:</p>
 <ul>
 <li><strong>Open Reduction and Internal Fixation (ORIF):</strong> This involves making an incision to access the fracture site, realigning the bone fragments, and securing them with hardware such as plates, screws, or pins.</li>
 <li><strong>Coracoclavicular (CC) Ligament Fixation:</strong> For fractures with coracoclavicular ligament disruption, the ligaments may need to be repaired or reconstructed. This can be done using sutures, grafts, or other fixation devices.</li>
-<li><strong>Hook Plate Fixation:</strong> A hook plate is a specialized plate that is used to stabilize the clavicle by hooking under the acromion. This technique is often used for unstable distal clavicle fractures.</li>
+<li><strong>Hook Plate Fixation:</strong> A hook plate is a specialised plate that is used to stabilise the clavicle by hooking under the acromion. This technique is often used for unstable distal clavicle fractures.</li>
 <li><strong>Arthroscopic Distal Clavicle Fracture Repair:</strong> In some cases, minimally invasive <strong>arthroscopic distal clavicle fracture repair</strong> techniques may be used to reduce the fracture and repair the ligaments.</li>
 </ul>
 <p>The choice of surgical technique depends on the specific fracture pattern, the surgeon's preference, and the patient's individual needs. In the case of <strong>unstable distal clavicle fracture surgery</strong> , surgeons often opt for techniques that provide robust fixation and restore the integrity of the coracoclavicular ligaments.</p>
@@ -73,7 +73,7 @@ order: 92
 <li><strong>Nerve Injury:</strong> Although rare, nerves around the shoulder can be injured during surgery.</li>
 </ul>
 <h3 id="recoveryandrehabilitationafteradistalclaviclefracture">Recovery and Rehabilitation After a Distal Clavicle Fracture</h3>
-<p><strong>Clavicle fracture surgery recovery</strong> typically involves a period of immobilization followed by physical therapy. The specific recovery timeline varies depending on the type of fracture, the treatment method, and the patient's overall health.</p>
+<p><strong>Clavicle fracture surgery recovery</strong> typically involves a period of immobilisation followed by physiotherapy. The specific recovery timeline varies depending on the type of fracture, the treatment method, and the patient's overall health.</p>
 <p>Rehabilitation typically includes:</p>
 <ul>
 <li><strong>Early Range of Motion Exercises:</strong> Gentle exercises to restore range of motion in the shoulder and elbow.</li>
@@ -91,4 +91,4 @@ order: 92
 <li>Treatment options include non-operative management and surgery.</li>
 <li>Rehabilitation is crucial for restoring shoulder function.</li>
 </ul>
-<p>For expert care and personalized treatment for distal clavicle fractures, please visit: <a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">https://www.circlehealthgroup.co.uk/consultants/david-shields</a> or contact us via email for an appointment: info@theupperlimbclinic.co.uk.</p>
+<p>For expert care and personalised treatment for distal clavicle fractures, please visit: <a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">https://www.circlehealthgroup.co.uk/consultants/david-shields</a> or contact us via email for an appointment: info@theupperlimbclinic.co.uk.</p>

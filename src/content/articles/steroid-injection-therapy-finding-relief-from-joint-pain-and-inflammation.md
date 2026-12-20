@@ -25,11 +25,11 @@ order: 42
 2.  **Suppressing Immune Activity:** In some conditions, the immune system mistakenly attacks healthy tissues, contributing to inflammation. Corticosteroids can help calm this immune response locally.
 3.  **Pain Relief:** By reducing inflammation and swelling, the pressure on surrounding nerves is lessened, leading to substantial **pain relief**.</p>
 
-<p>It's important to note that these injections provide **symptomatic relief**; they manage the inflammation and pain but don't cure the underlying condition causing them. The goal is often to reduce pain enough to allow for physical therapy or other rehabilitative exercises, which can address the root cause more effectively in the long run. The **effects of steroid injections** can last from several weeks to many months, varying significantly between individuals and the condition being treated.</p>
+<p>It's important to note that these injections provide **symptomatic relief**; they manage the inflammation and pain but don't cure the underlying condition causing them. The goal is often to reduce pain enough to allow for physiotherapy or other rehabilitative exercises, which can address the root cause more effectively in the long run. The **effects of steroid injections** can last from several weeks to many months, varying significantly between individuals and the condition being treated.</p>
 
 <p>### Common Conditions Treated with Steroid Injection Therapy</p>
 
-<p>Steroid injection therapy is a versatile treatment used for a wide range of musculoskeletal conditions characterized by inflammation and pain. Your doctor might recommend it if conservative treatments like rest, ice, and oral medications haven't provided sufficient relief.</p>
+<p>Steroid injection therapy is a versatile treatment used for a wide range of musculoskeletal conditions characterised by inflammation and pain. Your doctor might recommend it if conservative treatments like rest, ice, and oral medications haven't provided sufficient relief.</p>
 
 <p>Some common conditions include:</p>
 
@@ -40,7 +40,7 @@ order: 42
 *   **Gout:** During acute gout flares, injections can rapidly reduce severe joint inflammation and pain.
 *   **Trigger Finger:** Injecting the tendon sheath in the affected finger can reduce inflammation and allow the tendon to glide more smoothly.
 *   **Carpal Tunnel Syndrome:** In some cases, injecting corticosteroids into the carpal tunnel can reduce swelling and pressure on the median nerve.
-*   **Lower Back Pain:** Epidural steroid injections deliver medication near inflamed nerve roots in the spine to alleviate conditions like sciatica or spinal stenosis (though this is a more specialized procedure).</p>
+*   **Lower Back Pain:** Epidural steroid injections deliver medication near inflamed nerve roots in the spine to alleviate conditions like sciatica or spinal stenosis (though this is a more specialised procedure).</p>
 
 <p>Discussing your specific **health conditions** and symptoms with a qualified healthcare provider, like Mr. David Shields at The Upper Limb Clinic, is essential to determine if **steroid injection therapy** is an appropriate part of your **treatment plan**.</p>
 
@@ -48,8 +48,8 @@ order: 42
 
 <p>Receiving a steroid injection is typically a quick outpatient procedure performed in your doctor's office or clinic. Understanding the process can help ease any anxiety you might have.</p>
 
-<p>1.  **Preparation:** You'll be positioned comfortably, allowing easy access to the injection site. The skin over the area will be thoroughly cleaned with an antiseptic solution to minimize the risk of infection.
-2.  **Local Anesthetic:** Often, the corticosteroid medication is mixed with a local anesthetic (like lidocaine). This provides immediate, short-term **pain relief** within minutes, helping to confirm the injection was placed correctly and making the procedure more comfortable. The anesthetic effect wears off within a few hours.
+<p>1.  **Preparation:** You'll be positioned comfortably, allowing easy access to the injection site. The skin over the area will be thoroughly cleaned with an antiseptic solution to minimise the risk of infection.
+2.  **Local Anaesthetic:** Often, the corticosteroid medication is mixed with a local anaesthetic (like lidocaine). This provides immediate, short-term **pain relief** within minutes, helping to confirm the injection was placed correctly and making the procedure more comfortable. The anaesthetic effect wears off within a few hours.
 3.  **The Injection:** Using a thin needle, the doctor will precisely inject the mixture into the targeted joint space, bursa, or tendon sheath. You might feel some pressure or brief discomfort during the injection itself. Ultrasound guidance is sometimes used, especially for deeper joints like the hip or specific shoulder structures, to ensure accurate placement.
 4.  **After the Injection:** A small bandage will be applied to the **injection site**. You'll usually be observed for a short period before being allowed to go home.</p>
 
@@ -60,7 +60,7 @@ order: 42
 *   Watching for signs of infection (increasing redness, warmth, swelling, fever), though this is rare.
 *   Being aware of a potential "cortisone flare" – a temporary increase in pain for 24-48 hours after the injection before the anti-inflammatory effects kick in.</p>
 
-<p>Following these instructions helps maximize the **benefits of corticosteroid injections** and minimize potential complications.</p>
+<p>Following these instructions helps maximise the **benefits of corticosteroid injections** and minimise potential complications.</p>
 
 <p>### Benefits and Potential Risks/Side Effects</p>
 
@@ -73,16 +73,16 @@ order: 42
 *   **Improved Function and Mobility:** Reduced pain and inflammation often lead to better movement and ability to perform daily activities.
 *   **Minimally Invasive:** A non-surgical option that can often postpone or eliminate the need for surgery.
 *   **Diagnostic Tool:** Sometimes, significant relief after an injection helps confirm the source of the pain.
-*   **Facilitates Physical Therapy:** Pain reduction can make it possible to engage more effectively in rehabilitation exercises.</p>
+*   **Facilitates Physiotherapy:** Pain reduction can make it possible to engage more effectively in rehabilitation exercises.</p>
 
 <p>**Potential Risks and Side Effects:**</p>
 
 <p>While generally safe when administered by a trained professional, potential side effects can occur:</p>
 
 <p>*   **Cortisone Flare:** A temporary worsening of pain at the injection site (mentioned above).
-*   **Infection:** A rare but serious risk. Strict sterile technique minimizes this.
+*   **Infection:** A rare but serious risk. Strict sterile technique minimises this.
 *   **Tissue Damage:** Repeated injections into the same area, especially tendons, can potentially weaken tissue over time. Doctors limit the frequency of injections (usually no more than 3-4 per year into the same site).
-*   **Skin Changes:** Thinning or lightening of the skin color at the injection site.
+*   **Skin Changes:** Thinning or lightening of the skin colour at the injection site.
 *   **Tendon Rupture:** Very rare, primarily a concern if injected directly into a tendon.
 *   **Nerve Damage:** Rare, but possible if a nerve is accidentally hit during injection.
 *   **Temporary Blood Sugar Increase:** Patients with diabetes should monitor their blood sugar levels closely for a few days after injection.
@@ -93,13 +93,13 @@ order: 42
 
 <p>### Recovery and Long-Term Outlook</p>
 
-<p>After your **steroid injection**, the local anesthetic provides immediate relief for a few hours. The corticosteroid typically starts working within a few days, though it can sometimes take up to a week to feel the full anti-inflammatory effects.</p>
+<p>After your **steroid injection**, the local anaesthetic provides immediate relief for a few hours. The corticosteroid typically starts working within a few days, though it can sometimes take up to a week to feel the full anti-inflammatory effects.</p>
 
-<p>The duration of relief varies widely. Some people experience relief for several months, while others may only get a few weeks. Factors influencing this include the specific condition, its severity, individual response to the medication, and adherence to aftercare instructions, including participation in recommended physical therapy.</p>
+<p>The duration of relief varies widely. Some people experience relief for several months, while others may only get a few weeks. Factors influencing this include the specific condition, its severity, individual response to the medication, and adherence to aftercare instructions, including participation in recommended physiotherapy.</p>
 
 <p>**Steroid injection therapy** is often most effective as part of a comprehensive treatment plan that may include:</p>
 
-<p>*   **Physical Therapy:** Strengthening muscles around the joint, improving flexibility, and addressing biomechanical issues.
+<p>*   **Physiotherapy:** Strengthening muscles around the joint, improving flexibility, and addressing biomechanical issues.
 *   **Activity Modification:** Avoiding activities that aggravate the condition.
 *   **Weight Management:** Reducing stress on weight-bearing joints like knees and hips.
 *   **Other Medications:** Oral anti-inflammatories or other pain relievers as needed.</p>
@@ -115,7 +115,7 @@ order: 42
 *   The procedure is quick, minimally invasive, and often provides significant **symptomatic relief**.
 *   Benefits include targeted pain reduction, improved mobility, and potentially delaying surgery.
 *   Potential **side effects** exist, including temporary pain flare-ups, skin changes, and (rarely) infection or tissue damage. Discuss risks with your doctor.
-*   Relief duration varies, and injections are often part of a broader **treatment plan** including physical therapy.</p>
+*   Relief duration varies, and injections are often part of a broader **treatment plan** including physiotherapy.</p>
 
 <p>**Ready to Discuss Your Options?**</p>
 

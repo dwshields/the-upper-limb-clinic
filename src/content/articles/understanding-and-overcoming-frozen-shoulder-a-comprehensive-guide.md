@@ -17,27 +17,27 @@ order: 81
 <li><strong>Frozen Stage:</strong> During this stage, the pain may start to subside, but the stiffness remains. Your shoulder is significantly restricted, making it difficult to perform everyday activities like reaching for objects or getting dressed. This stage typically lasts from 4 to 12 months.</li>
 <li><strong>Thawing Stage:</strong> This final stage marks a gradual return of movement in your shoulder. It can take anywhere from 5 months to 2 years for your shoulder to fully recover. While movement improves, some pain may persist.</li>
 </ul>
-<p>Understanding these stages can help you anticipate the progression of the condition and tailor your treatment accordingly. Recognizing frozen shoulder symptoms early is crucial for effective management.</p>
+<p>Understanding these stages can help you anticipate the progression of the condition and tailor your treatment accordingly. Recognising frozen shoulder symptoms early is crucial for effective management.</p>
 <h3 id="whatcausesfrozenshoulder">What Causes Frozen Shoulder?</h3>
 <p>While the exact cause of frozen shoulder is not fully understood, several factors can increase your risk of developing the condition. These include:</p>
 <ul>
-<li><strong>Immobility:</strong> Prolonged immobilization of the shoulder, such as after surgery or a fracture, can increase the risk of developing frozen shoulder.</li>
+<li><strong>Immobility:</strong> Prolonged immobilisation of the shoulder, such as after surgery or a fracture, can increase the risk of developing frozen shoulder.</li>
 <li><strong>Diabetes:</strong> People with diabetes are more likely to develop frozen shoulder. The reason for this association is not fully clear but may be related to changes in collagen, a protein found in the shoulder capsule.</li>
 <li><strong>Other Medical Conditions:</strong> Certain medical conditions, such as thyroid disorders, cardiovascular disease, and Parkinson's disease, have been linked to an increased risk of frozen shoulder.</li>
 <li><strong>Age and Gender:</strong> Frozen shoulder is most common in people between the ages of 40 and 60, and it affects women more often than men.</li>
 <li><strong>Injury:</strong> Shoulder injuries, even minor ones, can sometimes trigger frozen shoulder.</li>
 </ul>
 <h3 id="diagnosingfrozenshoulder">Diagnosing Frozen Shoulder</h3>
-<p>Diagnosing frozen shoulder typically involves a physical examination by a doctor or physical therapist. During the exam, they will assess your shoulder's range of motion, both actively (movements you perform yourself) and passively (movements the examiner performs for you).</p>
+<p>Diagnosing frozen shoulder typically involves a physical examination by a doctor or physiotherapist. During the exam, they will assess your shoulder's range of motion, both actively (movements you perform yourself) and passively (movements the examiner performs for you).</p>
 <p>Imaging tests, such as X-rays or MRI scans, are usually not necessary to diagnose frozen shoulder. However, they may be used to rule out other conditions that could be causing your shoulder pain and stiffness, such as rotator cuff tears or arthritis. A frozen shoulder diagnosis relies heavily on clinical assessment of restricted movement.</p>
 <h3 id="frozenshouldertreatmentoptions">Frozen Shoulder Treatment Options</h3>
 <p>The primary goals of frozen shoulder treatment are to relieve pain and restore range of motion. Treatment options typically include a combination of:</p>
 <ul>
 <li><strong>Pain Relief:</strong> Over-the-counter pain relievers, such as ibuprofen or naproxen, can help reduce pain and inflammation. In some cases, your doctor may prescribe stronger pain medications, such as corticosteroids.</li>
-<li><strong>Physical Therapy:</strong> Physical therapy is a cornerstone of frozen shoulder treatment. A physical therapist can teach you specific exercises to improve your shoulder's range of motion and reduce stiffness. These exercises may include stretches, strengthening exercises, and joint mobilization techniques. A tailored frozen shoulder physical therapy program is essential for recovery.</li>
+<li><strong>Physiotherapy:</strong> Physiotherapy is a cornerstone of frozen shoulder treatment. A physiotherapist can teach you specific exercises to improve your shoulder's range of motion and reduce stiffness. These exercises may include stretches, strengthening exercises, and joint mobilisation techniques. A tailored frozen shoulder physiotherapy programme is essential for recovery.</li>
 <li><strong>Frozen Shoulder Exercises</strong>: Specific exercises are designed to target the shoulder capsule and improve flexibility. Examples include pendulum exercises, towel stretches, and cross-body reaches. Regular performance of these exercises at home is crucial for regaining full range of motion.</li>
-<li><strong>Corticosteroid Injections:</strong> Corticosteroid injections into the shoulder joint can help reduce pain and inflammation. These injections are often used in conjunction with physical therapy.</li>
-<li><strong>Manipulation Under Anesthesia:</strong> In this procedure, a doctor manipulates your shoulder joint while you are under anesthesia. This can help to break up the tight tissue in the capsule and improve your range of motion.</li>
+<li><strong>Corticosteroid Injections:</strong> Corticosteroid injections into the shoulder joint can help reduce pain and inflammation. These injections are often used in conjunction with physiotherapy.</li>
+<li><strong>Manipulation Under Anaesthesia:</strong> In this procedure, a doctor manipulates your shoulder joint while you are under anaesthesia. This can help to break up the tight tissue in the capsule and improve your range of motion.</li>
 <li><strong>Surgery:</strong> Surgery is rarely necessary for frozen shoulder. However, it may be considered in cases where other treatments have failed to provide relief. The most common surgical procedure for frozen shoulder is arthroscopic capsular release, in which a surgeon uses small instruments to cut and release the tight tissue in the shoulder capsule. Arthroscopic capsular release frozen shoulder aims to surgically release the contracted capsule.</li>
 </ul>
 <h3 id="howtoeasefrozenshoulderpain">How to Ease Frozen Shoulder Pain</h3>
@@ -59,13 +59,13 @@ order: 81
 </ul>
 <h3 id="keytakeaways">Key Takeaways</h3>
 <ul>
-<li>Frozen shoulder, or adhesive capsulitis, is a condition characterized by pain and stiffness in the shoulder joint, leading to restricted movement.</li>
+<li>Frozen shoulder, or adhesive capsulitis, is a condition characterised by pain and stiffness in the shoulder joint, leading to restricted movement.</li>
 <li>Symptoms progress through three stages: freezing, frozen, and thawing.</li>
 <li>Causes include immobility, diabetes, other medical conditions, and injury.</li>
 <li>Diagnosis involves a physical exam to assess range of motion.</li>
-<li>Treatment options include pain relief, physical therapy, exercises, corticosteroid injections, manipulation under anesthesia, and, rarely, surgery.</li>
+<li>Treatment options include pain relief, physiotherapy, exercises, corticosteroid injections, manipulation under anaesthesia, and, rarely, surgery.</li>
 <li>Recovery time varies, but early intervention and consistent treatment are key.</li>
 <li>Prevention includes maintaining shoulder mobility, addressing injuries promptly, and managing underlying medical conditions.</li>
 </ul>
 <p>If you are experiencing shoulder pain and stiffness, it's important to seek medical attention for proper diagnosis and treatment. Don't let frozen shoulder limit your life.</p>
-<p>For expert consultation and personalized treatment plans, please contact David Shields at <a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">https://www.circlehealthgroup.co.uk/consultants/david-shields</a> or email info@theupperlimbclinic.co.uk to schedule an appointment.</p>
+<p>For expert consultation and personalised treatment plans, please contact David Shields at <a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">https://www.circlehealthgroup.co.uk/consultants/david-shields</a> or email info@theupperlimbclinic.co.uk to schedule an appointment.</p>

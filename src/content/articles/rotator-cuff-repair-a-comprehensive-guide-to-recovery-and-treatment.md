@@ -26,14 +26,14 @@ order: 84
 <ul>
 <li><strong>Rest:</strong> Avoiding activities that aggravate your shoulder pain.</li>
 <li><strong>Pain medication:</strong> Over-the-counter or prescription pain relievers to reduce pain and inflammation.</li>
-<li><strong>Physical therapy:</strong> Exercises to strengthen the muscles around your shoulder, improve range of motion, and promote healing. <strong>Rotator cuff repair physiotherapy</strong> plays a crucial role in regaining function.</li>
+<li><strong>Physiotherapy:</strong> Exercises to strengthen the muscles around your shoulder, improve range of motion, and promote healing. <strong>Rotator cuff repair physiotherapy</strong> plays a crucial role in regaining function.</li>
 <li><strong>Injections:</strong> Corticosteroid injections can provide temporary pain relief, but they are not a long-term solution.</li>
 </ul>
 <h3 id="whenisrotatorcuffrepairsurgerynecessary">When is Rotator Cuff Repair Surgery Necessary?</h3>
 <p>If non-surgical treatments fail to provide adequate relief, or if you have a large or full-thickness tear, your doctor may recommend <strong>rotator cuff repair surgery</strong>. This surgery aims to reattach the torn tendon to the bone, restoring stability and function to your shoulder.</p>
 <p>There are two main surgical approaches:</p>
 <ul>
-<li><strong>Arthroscopic Rotator Cuff Repair:</strong> This minimally invasive procedure involves making small incisions and using a camera and specialized instruments to repair the tear. <strong>Rotator cuff arthroscopic repair</strong> typically results in less pain, smaller scars, and a faster recovery compared to open surgery.</li>
+<li><strong>Arthroscopic Rotator Cuff Repair:</strong> This minimally invasive procedure involves making small incisions and using a camera and specialised instruments to repair the tear. <strong>Rotator cuff arthroscopic repair</strong> typically results in less pain, smaller scars, and a faster recovery compared to open surgery.</li>
 <li><strong>Open Rotator Cuff Repair:</strong> In some cases, an open incision may be necessary to repair the tear, especially for large or complex tears.</li>
 </ul>
 <h3 id="whattoexpectduringrotatorcuffrepairsurgery">What to Expect During Rotator Cuff Repair Surgery</h3>
@@ -49,7 +49,7 @@ order: 84
 <p><strong>Rotator cuff repair recovery</strong> is a gradual process that requires patience and adherence to your surgeon's instructions.</p>
 <p><strong>Immediately After Surgery:</strong></p>
 <ul>
-<li>You will likely wear a sling to immobilize your shoulder and protect the repair. A <strong>rotator cuff repair sling</strong> is crucial in the initial stages.</li>
+<li>You will likely wear a sling to immobilise your shoulder and protect the repair. A <strong>rotator cuff repair sling</strong> is crucial in the initial stages.</li>
 <li>Pain management is essential. You'll receive pain medication to keep you comfortable.</li>
 <li>Occupational therapy and gentle range-of-motion exercises may start soon after surgery. <strong>Rotator cuff repair occupational therapy</strong> guides you in performing daily tasks while protecting your shoulder.</li>
 </ul>
@@ -57,7 +57,7 @@ order: 84
 <ul>
 <li>Continue wearing the sling as instructed.</li>
 <li>Focus on gentle range-of-motion exercises to prevent stiffness.</li>
-<li>Begin physical therapy to restore strength and function. <strong>Rotator cuff repair exercises</strong> are critical for a successful recovery.</li>
+<li>Begin physiotherapy to restore strength and function. <strong>Rotator cuff repair exercises</strong> are critical for a successful recovery.</li>
 </ul>
 <p><strong>Weeks 6-12:</strong></p>
 <ul>
@@ -72,7 +72,7 @@ order: 84
 <li>Full recovery may take several months, depending on the severity of your tear and your individual progress.</li>
 </ul>
 <h3 id="rotatorcuffrepairrehabilitation">Rotator Cuff Repair Rehabilitation</h3>
-<p><strong>Rotator cuff repair rehabilitation</strong> is a critical component of a successful outcome. Your physical therapist will guide you through a progressive exercise program to:</p>
+<p><strong>Rotator cuff repair rehabilitation</strong> is a critical component of a successful outcome. Your physiotherapist will guide you through a progressive exercise programme to:</p>
 <ul>
 <li>Restore range of motion.</li>
 <li>Strengthen the muscles around your shoulder.</li>
@@ -92,7 +92,7 @@ order: 84
 <p>Following <strong>rotator cuff repair after surgery</strong>, it's crucial to follow your surgeon's instructions carefully. This includes:</p>
 <ul>
 <li>Taking pain medication as prescribed.</li>
-<li>Attending all physical therapy appointments.</li>
+<li>Attending all physiotherapy appointments.</li>
 <li>Avoiding activities that could re-injure your shoulder.</li>
 <li>Gradually returning to your normal activities as tolerated.</li>
 </ul>
@@ -106,7 +106,7 @@ order: 84
 <h3 id="rotatorcuffpaintreatmentedinburgh">Rotator Cuff Pain Treatment Edinburgh</h3>
 <p>If you are looking for <strong>rotator cuff pain treatment Edinburgh</strong>, several options are available. Private hospitals like Spire Edinburgh offer comprehensive rotator cuff repair services, including surgery and rehabilitation. Ensure you consult with the <strong>best shoulder surgeon Edinburgh rotator cuff</strong> to discuss the most suitable treatment plan.</p>
 <h3 id="conclusion">Conclusion</h3>
-<p>Rotator cuff repair can be a highly effective treatment for restoring function and relieving pain caused by a torn rotator cuff. By understanding the injury, exploring treatment options, and following a comprehensive rehabilitation program, you can increase your chances of a successful outcome and return to an active, pain-free lifestyle.</p>
+<p>Rotator cuff repair can be a highly effective treatment for restoring function and relieving pain caused by a torn rotator cuff. By understanding the injury, exploring treatment options, and following a comprehensive rehabilitation programme, you can increase your chances of a successful outcome and return to an active, pain-free lifestyle.</p>
 <p><strong>Key Takeaways:</strong></p>
 <ul>
 <li>Rotator cuff tears can cause significant shoulder pain and limited range of motion.</li>

@@ -35,7 +35,7 @@ order: 44
 <li>Ice application</li>
 <li>Pain relief medication (NSAIDs)</li>
 <li>Immobilisation in a <strong>sling</strong> for comfort (usually 1-3 weeks)</li>
-<li><strong>Physical therapy</strong> to restore range of motion and strength.</li>
+<li><strong>Physiotherapy</strong> to restore range of motion and strength.</li>
 <li>For Grade III injuries, non-operative treatment is often successful, although a persistent bump may remain. However, some individuals, especially high-demand athletes or manual labourers, may experience ongoing pain or functional limitations.</li></ul></li>
 <li><p><strong>Surgical Treatment:</strong> <strong>AC joint surgery</strong> is typically considered for:</p>
 <ul>
@@ -44,7 +44,7 @@ order: 44
 <li>Acute injuries (ideally within 2-3 weeks) often undergo <strong>primary acromioclavicular joint repair</strong>.</li>
 <li>Chronic injuries (often those presenting months or years later) may require <strong>AC joint reconstruction</strong>.</li></ul></li>
 </ul>
-<p>The goal of <strong>AC joint stabilization surgery</strong> is to realign the joint and repair or reconstruct the torn ligaments to restore stability and function.</p>
+<p>The goal of <strong>AC joint stabilisation surgery</strong> is to realign the joint and repair or reconstruct the torn ligaments to restore stability and function.</p>
 <h3 id="surgicaltechniquesforacjointrepairandreconstruction">Surgical Techniques for AC Joint Repair and Reconstruction</h3>
 <p>Several <strong>surgical procedure</strong> options exist for treating severe AC joint separations. The choice often depends on whether the injury is acute or chronic, the surgeon's preference, and the specific patient factors.</p>
 <ol>
@@ -52,8 +52,8 @@ order: 44
 <ul>
 <li>Often preferred for injuries treated within a few weeks.</li>
 <li>This is a minimally invasive (<strong>keyhole surgery</strong>) approach.</li>
-<li>The surgeon uses small incisions and a camera (arthroscope) to visualize the joint.</li>
-<li>Strong, suture-like materials (<strong>fiber-tapes</strong>) are passed around the coracoid process and through tunnels drilled in the clavicle.</li>
+<li>The surgeon uses small incisions and a camera (arthroscope) to visualise the joint.</li>
+<li>Strong, suture-like materials (<strong>fibre-tapes</strong>) are passed around the coracoid process and through tunnels drilled in the clavicle.</li>
 <li>These tapes are secured with small metal (<strong>titanium buttons</strong>) or <strong>endobuttons</strong> on the bone surface, pulling the clavicle down into its correct position and holding it while the ligaments heal.</li>
 <li>Sometimes combined with a mini-open incision over the collarbone.</li></ul></li>
 <li><p><strong>AC Joint Reconstruction (for Chronic Instability):</strong></p>
@@ -75,7 +75,7 @@ order: 44
 <li>Involves removing a small portion of the end of the clavicle to prevent painful bone-on-bone contact with the acromion.</li></ul></li>
 </ol>
 <h3 id="recoveryandrehabilitationafteracjointsurgery">Recovery and Rehabilitation After AC Joint Surgery</h3>
-<p>Recovery after <strong>acromioclavicular joint repair</strong> or reconstruction is crucial for a successful outcome. It requires patience and commitment to a structured rehabilitation program.</p>
+<p>Recovery after <strong>acromioclavicular joint repair</strong> or reconstruction is crucial for a successful outcome. It requires patience and commitment to a structured rehabilitation programme.</p>
 <ul>
 <li><strong>Immobilisation:</strong> Your arm will be placed in a <strong>sling</strong> immediately after surgery, typically worn for 4-6 weeks to protect the repair/reconstruction. You may be allowed to remove it for gentle, controlled exercises as advised by your surgeon or therapist.</li>
 <li><strong>Pain Management:</strong> Pain relief medication will be prescribed to manage discomfort in the initial post-operative period. Ice packs can also help reduce pain and swelling.</li>
@@ -95,8 +95,8 @@ order: 44
 <li>Severity is graded (I-VI), influencing treatment decisions.</li>
 <li>Grades I-II and many Grade III injuries are managed non-operatively with rest, ice, sling use, and physiotherapy.</li>
 <li>Surgery (<strong>AC joint repair</strong> or <strong>reconstruction</strong>) is considered for higher-grade injuries or failed conservative treatment, especially in active individuals.</li>
-<li>Surgical techniques include <strong>arthroscopic AC joint repair</strong> with fiber-tapes and buttons, or reconstruction using grafts (<strong>LARS ligament</strong>, tendon grafts).</li>
-<li>Recovery involves sling immobilisation followed by a progressive physiotherapy program lasting several months.</li>
+<li>Surgical techniques include <strong>arthroscopic AC joint repair</strong> with fibre-tapes and buttons, or reconstruction using grafts (<strong>LARS ligament</strong>, tendon grafts).</li>
+<li>Recovery involves sling immobilisation followed by a progressive physiotherapy programme lasting several months.</li>
 </ul>
 <p>If you're suffering from shoulder pain or instability following an injury, seeking expert assessment is crucial. Understanding the nature of your AC joint injury and the available treatment options is the first step towards recovery.</p>
 <p><strong>Ready to discuss your shoulder concerns?</strong></p>

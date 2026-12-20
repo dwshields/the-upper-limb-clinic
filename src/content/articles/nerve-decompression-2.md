@@ -26,7 +26,7 @@ order: 73
 <li><strong>Weakness:</strong> Difficulty moving or using the affected muscles.</li>
 </ul>
 <h3 id="whenisnervedecompressionnecessary">When is Nerve Decompression Necessary?</h3>
-<p>Nerve decompression is typically considered when conservative treatments, such as physical therapy, pain medication, and injections, have failed to provide adequate relief. It's often recommended for conditions like:</p>
+<p>Nerve decompression is typically considered when conservative treatments, such as physiotherapy, pain medication, and injections, have failed to provide adequate relief. It's often recommended for conditions like:</p>
 <ul>
 <li><strong>Carpal Tunnel Syndrome:</strong> Decompression of the median nerve in the wrist.</li>
 <li><strong>Ulnar Nerve Entrapment (Cubital Tunnel Syndrome):</strong> Decompression of the ulnar nerve at the elbow.</li>
@@ -38,13 +38,13 @@ order: 73
 <h3 id="whattoexpectduringnervedecompression">What to Expect During Nerve Decompression</h3>
 <p>Nerve decompression surgery is often performed on an outpatient basis, meaning you can go home the same day. The procedure typically involves the following steps:</p>
 <ol>
-<li><strong>Anesthesia:</strong> You will receive anesthesia to ensure you are comfortable during the surgery. This may be local anesthesia with sedation or general anesthesia.</li>
+<li><strong>Anaesthesia:</strong> You will receive anaesthesia to ensure you are comfortable during the surgery. This may be local anaesthesia with sedation or general anaesthesia.</li>
 <li><strong>Incision:</strong> The surgeon will make an incision over the area where the nerve is compressed.</li>
 <li><strong>Decompression:</strong> The surgeon will carefully release any tissues or structures that are compressing the nerve. This may involve cutting ligaments, removing bone spurs, or releasing scar tissue.</li>
 <li><strong>Closure:</strong> The incision will be closed with sutures or staples.</li>
 </ol>
 <h3 id="recoveryandrehabilitation">Recovery and Rehabilitation</h3>
-<p>Following nerve decompression surgery, you can expect some pain, swelling, and stiffness. Your surgeon will provide you with pain medication and instructions on how to care for your incision. Physical therapy may be recommended to help you regain strength, flexibility, and range of motion.</p>
+<p>Following nerve decompression surgery, you can expect some pain, swelling, and stiffness. Your surgeon will provide you with pain medication and instructions on how to care for your incision. Physiotherapy may be recommended to help you regain strength, flexibility, and range of motion.</p>
 <p>Recovery time varies depending on the type of nerve decompression surgery performed and individual factors. It can take several weeks or months to fully recover. It is important to follow your surgeon's instructions carefully and attend all follow-up appointments.</p>
 <h3 id="benefitsandrisks">Benefits and Risks</h3>
 <p>Nerve decompression surgery can provide significant relief from pain, numbness, tingling, and weakness. It can improve your quality of life and allow you to return to your normal activities. However, like any surgery, nerve decompression carries some risks, including:</p>

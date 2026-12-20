@@ -45,7 +45,7 @@ You should seek immediate medical attention if you suspect a broken collarbone.
 <p>Treatment for a broken collarbone depends on the severity of the break. <strong>Nonsurgical treatment</strong> is common and may involve:</p>
 
 <ul>
- 	<li>Wearing a sling to immobilize your arm and promote healing</li>
+ 	<li>Wearing a sling to immobilise your arm and promote healing</li>
  	<li>Taking painkillers for pain relief</li>
  	<li>Doing shoulder and arm exercises to aid recovery</li>
 </ul>

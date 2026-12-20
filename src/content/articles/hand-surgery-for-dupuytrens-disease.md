@@ -64,7 +64,7 @@ order: 60
 <ul>
 <li><strong>Wound care:</strong> Keep the dressings clean and dry. Your surgical team will provide instructions on bathing and when stitches will be removed.</li>
 <li><strong>Splinting:</strong> You may need to wear a splint, often at night, for several weeks or months to maintain finger extension as tissues heal.</li>
-<li><strong>Hand Therapy/Physiotherapy:</strong> This is a vital part of recovery. A specialized <strong>hand therapist</strong> will guide you through specific <strong>exercises</strong> designed to:<ul>
+<li><strong>Hand Therapy/Physiotherapy:</strong> This is a vital part of recovery. A specialised <strong>hand therapist</strong> will guide you through specific <strong>exercises</strong> designed to:<ul>
 <li>Reduce stiffness and swelling.</li>
 <li>Improve <strong>range of motion</strong> in your fingers and hand.</li>
 <li>Regain strength and coordination.</li>

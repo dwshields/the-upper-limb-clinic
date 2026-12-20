@@ -72,7 +72,7 @@ If the hyperextension is severe, you might even notice an elbow deformity, disco
  	<li><strong>Cortisone injections: </strong>For more severe cases, injections might be suggested to reduce inflammation.</li>
  	<li><strong>Platelet-Rich Plasma (PRP) injections:</strong> PRP injections involve injecting your own blood platelets into the injury to help stimulate healing.</li>
  	<li><strong>Surgery: </strong>If there’s a lot of damage to the ligaments or other tissues, you might need surgery. The two surgical options available are open elbow surgery and arthroscopic (keyhole) elbow surgery. Arthroscopic surgery is less intrusive.</li>
- 	<li><strong>Physical therapy:</strong> This is a critical component of recovery to improve strength and healing.</li>
+ 	<li><strong>Physiotherapy:</strong> This is a critical component of recovery to improve strength and healing.</li>
 </ul>
 
 <h4>Prevention</h4>
@@ -110,7 +110,7 @@ If the hyperextension is severe, you might even notice an elbow deformity, disco
 
 <h4>What kind of treatments does the Upper Limb Clinic offer?</h4>
 
-<p>Our multidisciplinary approach combines several modalities, including physical therapy, osteopathy, and when required, injections like cortisone or PRP. We also offer rehabilitation and preventative strategies.</p>
+<p>Our multidisciplinary approach combines several modalities, including physiotherapy, osteopathy, and when required, injections like cortisone or PRP. We also offer rehabilitation and preventative strategies.</p>
 
 <h4>Conclusion</h4>
 

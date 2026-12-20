@@ -15,7 +15,7 @@ order: 37
 
 <p>### Understanding Elbow Pain: When is Replacement Considered?</p>
 
-<p>The elbow is a complex hinge joint connecting the upper arm bone (humerus) to the forearm bones (radius and ulna). Damage to this joint, whether from disease or injury, can cause debilitating pain, stiffness, and instability. While treatments like medication, injections, and physical therapy are often the first line of defense, **elbow replacement** becomes a viable option when:</p>
+<p>The elbow is a complex hinge joint connecting the upper arm bone (humerus) to the forearm bones (radius and ulna). Damage to this joint, whether from disease or injury, can cause debilitating pain, stiffness, and instability. While treatments like medication, injections, and physiotherapy are often the first line of defence, **elbow replacement** becomes a viable option when:</p>
 
 <p>*   **Severe Arthritis:**
     *   **Rheumatoid Arthritis:** This autoimmune disease causes chronic inflammation that attacks the joint lining (synovium), leading to cartilage destruction, pain, swelling, and deformity. **Elbow replacement rheumatoid arthritis** is a common reason for the procedure.
@@ -47,19 +47,19 @@ order: 37
 
 <p>*   **Before Surgery (Consultation and Preparation):**
     *   **Initial Consultation:** You'll discuss your symptoms, medical history, and treatment goals with your surgeon (like Mr. David Shields). They will perform a physical exam and review imaging. This is the time to ask questions about the **procedure**, **potential risks**, benefits, and the expected **recovery time**. An **elbow replacement patient guide** may be provided.
-    *   **Pre-operative Assessment:** You'll undergo medical checks (blood tests, ECG, etc.) to ensure you're fit for surgery and anesthesia.
+    *   **Pre-operative Assessment:** You'll undergo medical checks (blood tests, ECG, etc.) to ensure you're fit for surgery and anaesthesia.
     *   **Planning:** Discuss medications, arrange for help at home during recovery, and plan time off work.</p>
 
 <p>*   **During Surgery:**
-    *   **Anesthesia:** Elbow replacement is typically performed under general anesthesia (you're asleep) or regional anesthesia (your arm is numbed), often combined with sedation.
+    *   **Anaesthesia:** Elbow replacement is typically performed under general anaesthesia (you're asleep) or regional anaesthesia (your arm is numbed), often combined with sedation.
     *   **The Procedure:** The surgery itself usually takes around 1-2 hours. The surgeon makes the incision, removes the damaged joint surfaces, prepares the bones, and implants the **artificial components**.
     *   **Closure:** The incision is closed with sutures or staples, and a dressing and often a splint or cast are applied.</p>
 
 <p>*   **After Surgery (Recovery and Rehabilitation):**
     *   **Hospital Stay:** You'll typically stay in the hospital for 1-3 days for pain management and initial monitoring.
     *   **Pain Management:** Pain is expected but will be managed with medication.
-    *   **Immobilization:** Your arm will likely be immobilized in a splint or sling initially to protect the healing joint.
-    *   **Physical Therapy:** This is **crucial** for a successful outcome. Therapy often starts soon after surgery, initially focusing on gentle range-of-motion exercises and gradually progressing to strengthening exercises as healing permits. Consistent participation in the prescribed **post-operative elbow care** program is vital.
+    *   **Immobilisation:** Your arm will likely be immobilised in a splint or sling initially to protect the healing joint.
+    *   **Physiotherapy:** This is **crucial** for a successful outcome. Therapy often starts soon after surgery, initially focusing on gentle range-of-motion exercises and gradually progressing to strengthening exercises as healing permits. Consistent participation in the prescribed **post-operative elbow care** programme is vital.
     *   **Activity Restrictions:** You'll have restrictions, especially regarding lifting. Most surgeons advise against lifting anything heavier than 2-5 kg (or a specific weight like a kettle or bag of shopping) *for life* with the replaced elbow to protect the implant from excessive stress and loosening. High-impact activities are also discouraged.
     *   **Recovery Time:** Full **elbow replacement recovery time** varies but regaining functional use often takes 3-6 months, with ongoing improvements possible for up to a year. You'll need patience and dedication to your rehabilitation plan.</p>
 
@@ -83,9 +83,9 @@ order: 37
 *   **Nerve or Blood Vessel Injury:** The nerves and blood vessels around the elbow are delicate and can potentially be injured during surgery, leading to numbness, weakness, or circulatory issues.
 *   **Fracture:** The bone around the implant could fracture during or after surgery.
 *   **Stiffness:** Despite rehabilitation, some residual stiffness can occur.
-*   **General Surgical Risks:** Blood clots, anesthesia complications.</p>
+*   **General Surgical Risks:** Blood clots, anaesthesia complications.</p>
 
-<p>Your surgical team will discuss these **risks** in detail and implement strategies to minimize them. Overall, **elbow replacement surgery** has a high success rate in carefully selected patients.</p>
+<p>Your surgical team will discuss these **risks** in detail and implement strategies to minimise them. Overall, **elbow replacement surgery** has a high success rate in carefully selected patients.</p>
 
 <p>### Key Takeaways and Next Steps</p>
 
@@ -93,7 +93,7 @@ order: 37
 
 <p>*   **Key Goal:** Pain relief and functional restoration for daily activities.
 *   **Procedure:** Involves replacing damaged joint surfaces with **artificial components**.
-*   **Recovery:** Requires significant commitment to **physical therapy** and adherence to activity restrictions (especially lifelong lifting limits).
+*   **Recovery:** Requires significant commitment to **physiotherapy** and adherence to activity restrictions (especially lifelong lifting limits).
 *   **Outcomes:** Generally very positive, leading to improved quality of life, but carries **potential risks** like any major surgery.</p>
 
 <p>If chronic elbow pain is limiting your life, exploring your options is the first step towards relief.</p>

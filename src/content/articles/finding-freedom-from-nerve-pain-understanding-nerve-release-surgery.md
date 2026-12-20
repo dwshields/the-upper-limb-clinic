@@ -40,9 +40,9 @@ order: 43
 </ul>
 <p>If these approaches fail to resolve symptoms after several weeks or months, or if diagnostic tests show significant compression, nerve release surgery might be the next step. Diagnostic tools help pinpoint the location and severity of the compression:</p>
 <ul>
-<li><strong>Physical Examination:</strong> Assessing sensation, strength, and performing specific maneuvers.</li>
+<li><strong>Physical Examination:</strong> Assessing sensation, strength, and performing specific manoeuvres.</li>
 <li><strong>Nerve Conduction Studies (NCS) & Electromyography (EMG):</strong> Measuring how well nerves transmit signals and how muscles respond.</li>
-<li><strong>Imaging:</strong> Ultrasound, MRI, or MR Neurography can visualize the nerve and surrounding structures to identify the source of compression. <strong>MRI imaging</strong> is often used in <strong>nerve decompression diagnostic blocks</strong>.</li>
+<li><strong>Imaging:</strong> Ultrasound, MRI, or MR Neurography can visualise the nerve and surrounding structures to identify the source of compression. <strong>MRI imaging</strong> is often used in <strong>nerve decompression diagnostic blocks</strong>.</li>
 </ul>
 <h3 id="commontypesofnervereleaseprocedures">Common Types of Nerve Release Procedures</h3>
 <p>Nerve release surgery aims to create more space for the compressed nerve, thereby relieving the pressure. The specific procedure depends on the nerve involved and the location of the compression. <strong>Neurolysis</strong>, the process of freeing the nerve from scar tissue or adhesions, is often a key component.</p>
@@ -54,21 +54,21 @@ order: 43
 <li><em>Laminectomy:</em> Removing a portion of the vertebral bone (lamina).</li>
 <li><em>Discectomy:</em> Removing part of a herniated disc.</li>
 <li><em>Foraminotomy:</em> Widening the opening where nerves exit the spine.</li>
-<li><em>Spinal Fusion:</em> Sometimes performed alongside decompression to stabilize the spine.</li></ul></li>
+<li><em>Spinal Fusion:</em> Sometimes performed alongside decompression to stabilise the spine.</li></ul></li>
 <li><strong>Peripheral Nerve Release (e.g., Peroneal, Sciatic, Tarsal Tunnel):</strong> Surgery can relieve pressure on nerves in the legs or feet, such as the <strong>peroneal nerve</strong> near the knee, the <strong>sciatic nerve</strong> in the buttock/leg (<strong>sciatic nerve decompression</strong>), or the tibial nerve in the ankle (tarsal tunnel release). <strong>Peripheral nerve release surgery</strong> addresses these specific entrapments.</li>
 <li><strong>Radial Nerve Release:</strong> Addresses compression of the radial nerve, often in the forearm.</li>
 </ul>
-<p>Many of these procedures can be performed using <strong>minimally invasive</strong> techniques, involving smaller incisions and specialized instruments, which may lead to faster recovery.</p>
+<p>Many of these procedures can be performed using <strong>minimally invasive</strong> techniques, involving smaller incisions and specialised instruments, which may lead to faster recovery.</p>
 <h3 id="thenervereleasesurgeryjourneywhattoexpect">The Nerve Release Surgery Journey: What to Expect</h3>
 <p>Understanding the process can help alleviate anxiety about the surgery.</p>
 <ul>
 <li><strong>Preparation:</strong> You'll have consultations with your surgeon to discuss the procedure, risks, benefits, and alternatives. You may need pre-operative tests and instructions on managing medications (especially blood thinners).</li>
-<li><strong>The Procedure:</strong> Nerve release surgery is often an outpatient procedure but can sometimes require a short hospital stay, especially for spinal surgeries. Anesthesia may be local (numbing the area), regional (numbing the limb, like a <strong>nerve block</strong>), or general (putting you to sleep). The surgeon makes an incision near the compression site, carefully identifies the nerve, and releases the constricting tissue (ligament, scar tissue, bone). The incision is then closed with sutures.</li>
+<li><strong>The Procedure:</strong> Nerve release surgery is often an outpatient procedure but can sometimes require a short hospital stay, especially for spinal surgeries. Anaesthesia may be local (numbing the area), regional (numbing the limb, like a <strong>nerve block</strong>), or general (putting you to sleep). The surgeon makes an incision near the compression site, carefully identifies the nerve, and releases the constricting tissue (ligament, scar tissue, bone). The incision is then closed with sutures.</li>
 <li><strong>Recovery:</strong> Recovery time varies depending on the type of surgery and the individual.<ul>
 <li><strong>Pain Management:</strong> You'll likely experience some pain or soreness at the <strong>surgical site</strong>, managed with medication.</li>
 <li><strong>Wound Care:</strong> Instructions will be given on keeping the incision clean and dry.</li>
-<li><strong>Immobilization:</strong> A splint or brace might be used initially to protect the area.</li>
-<li><strong>Physiotherapy:</strong> This is crucial for restoring range of motion, strength, and function. You'll be guided through specific exercises as the nerve heals. <strong>Physical therapy after nerve decompression surgery</strong> is vital.</li>
+<li><strong>Immobilisation:</strong> A splint or brace might be used initially to protect the area.</li>
+<li><strong>Physiotherapy:</strong> This is crucial for restoring range of motion, strength, and function. You'll be guided through specific exercises as the nerve heals. <strong>Physiotherapy after nerve decompression surgery</strong> is vital.</li>
 <li><strong>Return to Activity:</strong> Your surgeon will advise when you can return to work and normal activities. Full nerve recovery can take weeks or even months, as nerves heal slowly.</li></ul></li>
 </ul>
 <h3 id="benefitsandpotentialrisks">Benefits and Potential Risks</h3>
@@ -82,7 +82,7 @@ order: 43
 </ul>
 <p><strong>Risks:</strong></p>
 <ul>
-<li>General surgical risks: Infection, bleeding, blood clots, reaction to anesthesia.</li>
+<li>General surgical risks: Infection, bleeding, blood clots, reaction to anaesthesia.</li>
 <li>Specific risks:<ul>
 <li>Nerve injury (temporary or permanent)</li>
 <li>Incomplete relief of symptoms</li>

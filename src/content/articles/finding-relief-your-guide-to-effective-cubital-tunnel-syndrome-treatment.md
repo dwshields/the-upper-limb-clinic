@@ -24,7 +24,7 @@ Several factors can contribute to <strong>ulnar nerve compression</strong> at th
  	<li><strong>Direct Trauma:</strong> A previous fracture or dislocation of the elbow can damage the surrounding area and lead to nerve compression.</li>
 </ul>
 While anyone can develop it, certain factors might increase your risk, although specific medical conditions weren't explicitly linked in the provided data overview.
-<h3 id="recognizingthesymptoms">Recognizing the Symptoms</h3>
+<h3 id="recognizingthesymptoms">Recognising the Symptoms</h3>
 Symptoms often start gradually and may come and go. Being aware of them is crucial for seeking timely <strong>cubital tunnel syndrome diagnosis</strong> and treatment. Key signs include:
 <ul>
  	<li><strong>Numbness and Tingling:</strong> Primarily felt in the <strong>ring finger</strong> and <strong>little finger</strong>. This might feel like the fingers have "fallen asleep," especially upon waking.</li>
@@ -36,7 +36,7 @@ Symptoms often start gradually and may come and go. Being aware of them is cruci
 If you experience persistent <strong>hand numbness</strong>, <strong>elbow pain</strong>, or weakness, consulting a healthcare professional is essential.
 <h3 id="nonsurgicalcubitaltunnelsyndrometreatment">Non-Surgical Cubital Tunnel Syndrome Treatment</h3>
 For many people, especially those with mild to moderate symptoms, conservative <strong>cubital tunnel syndrome treatment</strong> is highly effective. The goal is to reduce pressure on the <strong>ulnar nerve</strong> and allow it to heal.
-<h3 id="conservativeapproachesyourfirstlineofdefense">Conservative Approaches: Your First Line of Defense</h3>
+<h3 id="conservativeapproachesyourfirstlineofdefense">Conservative Approaches: Your First Line of Defence</h3>
 <ul>
  	<li><strong>Activity Modification:</strong> Identifying and avoiding activities that aggravate your symptoms is key. This means trying not to lean on your elbow, limiting repetitive elbow bending, and being mindful of your arm position during daily tasks and sleep.</li>
  	<li><strong>Splinting or Bracing:</strong> Wearing a splint or padded brace, particularly at night, helps keep the <strong>elbow</strong> in a straighter position (generally no more than 45 degrees bent). This prevents prolonged bending that compresses the nerve while you sleep.</li>
@@ -51,10 +51,10 @@ Specific exercises can often help manage <strong>cubital tunnel syndrome symptom
  	<li>Start with your arm extended straight out in front of you, palm facing the ceiling.</li>
  	<li>Curl your fingers inward, towards your palm.</li>
  	<li>Bend your elbow, bringing your hand towards your shoulder.</li>
- 	<li>Gently extend your wrist backward (like signaling 'stop').</li>
+ 	<li>Gently extend your wrist backward (like signalling 'stop').</li>
  	<li>Hold briefly, then slowly return to the starting position. Repeat several times.</li>
 </ol>
-A <strong>hand therapy</strong> specialist or occupational therapist can provide personalized exercises, including <strong>nerve mobility exercises</strong> and strengthening routines, as part of a <strong>non-surgical treatment</strong> plan. Resources like the NHS often provide patient information leaflets with illustrated exercises (as suggested by the search results mentioning <code>nth.nhs.uk/resources/hand-therapy-cubital-tunnel-syndrome/</code>).
+A <strong>hand therapy</strong> specialist or occupational therapist can provide personalised exercises, including <strong>nerve mobility exercises</strong> and strengthening routines, as part of a <strong>non-surgical treatment</strong> plan. Resources like the NHS often provide patient information leaflets with illustrated exercises (as suggested by the search results mentioning <code>nth.nhs.uk/resources/hand-therapy-cubital-tunnel-syndrome/</code>).
 <h3 id="whenissurgeryconsidered">When is Surgery Considered?</h3>
 While conservative measures are often successful, <strong>surgical treatment</strong> may be recommended if:
 <ul>
@@ -71,7 +71,7 @@ Several surgical procedures can effectively treat <strong>cubital tunnel syndrom
  	<li><strong>Ulnar Nerve Anterior Transposition:</strong> In this procedure, the surgeon moves the <strong>ulnar nerve</strong> from its position behind the <strong>medial epicondyle</strong> to a new location in front of it. This prevents the nerve from being stretched or catching on the bone when the elbow is bent. It might be done under subcutaneous fat or within/under muscle tissue. This is often considered if the nerve is unstable (subluxating).</li>
  	<li><strong>Medial Epicondylectomy:</strong> This involves removing a portion of the bony prominence (<strong>medial epicondyle</strong>). This effectively removes one wall of the tunnel, preventing the nerve from getting compressed against the bone.</li>
 </ul>
-These surgeries can often be performed under regional or local anesthesia, sometimes using techniques like <strong>wide awake local anesthesia no tourniquet</strong> (WALANT), allowing the <strong>patient</strong> to be awake without general anesthesia risks. <strong>Surgery frequently improves</strong> symptoms, especially pain and tingling.
+These surgeries can often be performed under regional or local anaesthesia, sometimes using techniques like <strong>wide awake local anaesthesia no tourniquet</strong> (WALANT), allowing the <strong>patient</strong> to be awake without general anaesthesia risks. <strong>Surgery frequently improves</strong> symptoms, especially pain and tingling.
 <h3 id="recoveryandlifeaftertreatment">Recovery and Life After Treatment</h3>
 Recovery varies depending on the severity of the nerve compression before treatment and whether surgery was performed.
 <h3 id="whattoexpectaftersurgery">What to Expect After Surgery</h3>
@@ -88,9 +88,9 @@ Recovery varies depending on the severity of the nerve compression before treatm
  	<li><strong>Potential Complications:</strong> While generally safe, potential <strong>cubital tunnel release complications</strong> include infection, bleeding, persistent numbness or pain, <strong>nerve injury</strong>, scarring, or, rarely, <strong>complex regional pain syndrome</strong> (CRPS). The <strong>cubital tunnel release success rate</strong> is generally high, but discussing potential risks with your surgeon is important. <strong>Recurrent cubital tunnel syndrome</strong> is also possible, though less common.</li>
 </ul>
 <h3 id="keytakeawaysandnextsteps">Key Takeaways and Next Steps</h3>
-<strong>Cubital tunnel syndrome</strong>, characterized by <strong>ulnar nerve compression</strong> at the elbow, can cause significant discomfort and functional limitation with symptoms like numbness in the <strong>little finger</strong> and <strong>ring finger</strong>, <strong>elbow pain</strong>, and <strong>hand weakness</strong>.
+<strong>Cubital tunnel syndrome</strong>, characterised by <strong>ulnar nerve compression</strong> at the elbow, can cause significant discomfort and functional limitation with symptoms like numbness in the <strong>little finger</strong> and <strong>ring finger</strong>, <strong>elbow pain</strong>, and <strong>hand weakness</strong>.
 <ul>
- 	<li><strong>Early Diagnosis is Key:</strong> Recognizing symptoms and seeking medical advice promptly improves the chances of successful treatment and prevents long-term issues like <strong>muscle wasting</strong>.</li>
+ 	<li><strong>Early Diagnosis is Key:</strong> Recognising symptoms and seeking medical advice promptly improves the chances of successful treatment and prevents long-term issues like <strong>muscle wasting</strong>.</li>
  	<li><strong>Treatment Options Abound:</strong> Effective <strong>cubital tunnel syndrome treatment</strong> ranges from conservative measures like activity modification, splinting, and <strong>nerve gliding exercises</strong> to surgical procedures like <strong>cubital tunnel release</strong> or <strong>ulnar nerve transposition</strong>.</li>
  	<li><strong>Recovery Takes Time:</strong> Whether pursuing non-surgical or <strong>surgical treatment</strong>, patience and adherence to the recommended plan, including <strong>hand therapy</strong>, are vital for optimal recovery.</li>
 </ul>

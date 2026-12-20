@@ -19,7 +19,7 @@ order: 70
 
 <p>*   **Arthritis:** Osteoarthritis, rheumatoid arthritis, and post-traumatic arthritis can all damage the elbow joint.
 *   **Severe Fractures:** Complex elbow fractures that are difficult to repair may necessitate replacement.
-*   **Tumors:** In rare cases, tumors in the elbow joint may require surgical removal and replacement.
+*   **Tumours:** In rare cases, tumours in the elbow joint may require surgical removal and replacement.
 *   **Instability:** Chronic elbow instability can lead to joint damage and the need for **elbow replacement**.</p>
 
 <p>The procedure typically involves making an incision over the elbow joint, removing the damaged bone and cartilage, and then implanting the artificial joint components. The components are usually fixed to the bone with cement.</p>
@@ -37,20 +37,20 @@ order: 70
 
 <p>The recovery process following **elbow replacement** is crucial for achieving the best possible outcome. Here's a general overview of what to expect:</p>
 
-<p>*   **Hospital Stay:** You'll typically spend a few days in the hospital after surgery. During this time, you'll receive pain medication and begin physical therapy.
-*   **Immobilization:** Your arm will likely be placed in a splint or cast to protect the new joint and allow it to heal.
-*   **Physical Therapy:** Physical therapy is a vital part of the recovery process. A physical therapist will guide you through exercises to regain strength, range of motion, and function in your elbow.
+<p>*   **Hospital Stay:** You'll typically spend a few days in the hospital after surgery. During this time, you'll receive pain medication and begin physiotherapy.
+*   **Immobilisation:** Your arm will likely be placed in a splint or cast to protect the new joint and allow it to heal.
+*   **Physiotherapy:** Physiotherapy is a vital part of the recovery process. A physiotherapist will guide you through exercises to regain strength, range of motion, and function in your elbow.
 *   **Pain Management:** Managing pain is essential for a comfortable recovery. Your doctor will prescribe pain medication and may recommend other pain-relief techniques, such as ice packs.
 *   **Gradual Return to Activity:** As your elbow heals and strengthens, you'll gradually be able to return to your normal activities. However, it's important to avoid activities that put excessive stress on the joint.</p>
 
-<p>It's important to closely follow your surgeon's and physical therapist's instructions to ensure a successful recovery. Regular follow-up appointments will be necessary to monitor your progress.</p>
+<p>It's important to closely follow your surgeon's and physiotherapist's instructions to ensure a successful recovery. Regular follow-up appointments will be necessary to monitor your progress.</p>
 
 <p>**Key Takeaways**</p>
 
 <p>*   **Elbow replacement** is a surgical procedure to alleviate pain and restore function in a damaged elbow joint.
-*   Conditions like arthritis, severe fractures, and tumors can necessitate **elbow replacement**.
+*   Conditions like arthritis, severe fractures, and tumours can necessitate **elbow replacement**.
 *   The procedure offers significant benefits, including pain relief, improved range of motion, and enhanced function.
-*   Recovery involves a hospital stay, immobilization, physical therapy, and gradual return to activity.</p>
+*   Recovery involves a hospital stay, immobilisation, physiotherapy, and gradual return to activity.</p>
 
 <p>Ready to take the next step towards a pain-free life? Schedule a consultation today! Book an appointment through this booking link: https://www.circlehealthgroup.co.uk/consultants/david-shields or contact mail for an appointment: info@theupperlimbclinic.co.uk.
 </code></pre></p>

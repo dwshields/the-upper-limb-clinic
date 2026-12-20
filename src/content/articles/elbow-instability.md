@@ -60,7 +60,7 @@ tendons. However, they aren't always necessary to make a diagnosis.</li>
 <h4>Non-Operative Treatment</h4>
 
 <ul>
- 	<li><strong>Physiotherapy:</strong> A tailored program to strengthen the muscles around your elbow, improve range of motion, and help regain stability.</li>
+ 	<li><strong>Physiotherapy:</strong> A tailored programme to strengthen the muscles around your elbow, improve range of motion, and help regain stability.</li>
  	<li><strong>Activity Modification:</strong> Avoid activities that make your elbow feel unstable or irritated, but don't stop moving completely to avoid stiffness.</li>
  	<li><strong>Rest:</strong> Following a dislocation, some rest will allow the soft tissues to heal, but you need to balance this with avoiding stiffness.</li>
  	<li><strong>Bracing:</strong> A brace can help to limit painful movements and stabilise the elbow.</li>

@@ -30,14 +30,14 @@ order: 47
 <li>Clicking, popping, or grinding sensations.</li>
 <li>Reduced <strong>range of motion</strong> or apprehension about moving the arm in certain directions.</li>
 </ul>
-<p>Diagnosing <strong>shoulder instability</strong> involves a thorough <strong>physical examination</strong> by an <strong>orthopaedic surgeon</strong> or specialist, reviewing your medical history, and imaging tests like <strong>X-rays</strong> (to check bone alignment and fractures) and <strong>MRI scans</strong> (to visualize soft tissues like ligaments and the <strong>labrum</strong>).</p>
+<p>Diagnosing <strong>shoulder instability</strong> involves a thorough <strong>physical examination</strong> by an <strong>orthopaedic surgeon</strong> or specialist, reviewing your medical history, and imaging tests like <strong>X-rays</strong> (to check bone alignment and fractures) and <strong>MRI scans</strong> (to visualise soft tissues like ligaments and the <strong>labrum</strong>).</p>
 <h3 id="whenisdislocatedshoulderstabilisationnecessary">When is Dislocated Shoulder Stabilisation Necessary?</h3>
 <p>Not every dislocated shoulder requires surgery. For first-time dislocations without significant structural damage, <strong>non-surgical treatment</strong> is often the initial approach. This typically includes:</p>
 <ol>
-<li><strong>Reduction:</strong> A doctor will carefully maneuver the humerus back into the socket.</li>
+<li><strong>Reduction:</strong> A doctor will carefully manoeuvre the humerus back into the socket.</li>
 <li><strong>Immobilisation:</strong> Wearing a <strong>sling</strong> for a period (often 3-6 weeks, as suggested by sources like the Royal Orthopaedic Hospital NHS Foundation Trust and South Tees Hospitals NHS Foundation Trust resources) to allow initial healing and reduce <strong>pain</strong>.</li>
 <li><strong>Pain Management:</strong> Using ice packs and pain relief medication.</li>
-<li><strong>Physiotherapy:</strong> A structured <strong>rehabilitation program</strong> is crucial. A <strong>physiotherapist</strong> guides patients through <strong>exercises</strong> to gradually restore <strong>range of motion</strong>, strengthen the surrounding <strong>muscles</strong> (especially the rotator cuff), and improve <strong>shoulder stability</strong>.</li>
+<li><strong>Physiotherapy:</strong> A structured <strong>rehabilitation programme</strong> is crucial. A <strong>physiotherapist</strong> guides patients through <strong>exercises</strong> to gradually restore <strong>range of motion</strong>, strengthen the surrounding <strong>muscles</strong> (especially the rotator cuff), and improve <strong>shoulder stability</strong>.</li>
 </ol>
 <p>However, <strong>shoulder stabilisation surgery</strong> is often recommended in cases of:</p>
 <ul>
@@ -50,7 +50,7 @@ order: 47
 <h3 id="surgicaloptionsforshoulderstabilisation">Surgical Options for Shoulder Stabilisation</h3>
 <p>The type of <strong>shoulder stabilisation surgery</strong> performed depends on the specific damage, the chronicity of the instability, patient factors (age, activity level), and the <strong>surgeon's</strong> preference. Common procedures include:</p>
 <ul>
-<li><strong>Arthroscopic Bankart Repair:</strong> This is the most common <strong>stabilisation surgery</strong>, particularly for <strong>anterior shoulder instability</strong> caused by a <strong>Bankart lesion</strong>. Performed using <strong>keyhole surgery</strong> (<strong>arthroscopic shoulder stabilization</strong>), the surgeon inserts a tiny camera and instruments through small incisions. They reattach the torn <strong>labrum</strong> and tighten the stretched ligaments back to the <strong>glenoid</strong> rim using suture anchors. Benefits include smaller scars, potentially less pain, and faster initial recovery compared to open surgery.</li>
+<li><strong>Arthroscopic Bankart Repair:</strong> This is the most common <strong>stabilisation surgery</strong>, particularly for <strong>anterior shoulder instability</strong> caused by a <strong>Bankart lesion</strong>. Performed using <strong>keyhole surgery</strong> (<strong>arthroscopic shoulder stabilisation</strong>), the surgeon inserts a tiny camera and instruments through small incisions. They reattach the torn <strong>labrum</strong> and tighten the stretched ligaments back to the <strong>glenoid</strong> rim using suture anchors. Benefits include smaller scars, potentially less pain, and faster initial recovery compared to open surgery.</li>
 <li><strong>Open Bankart Repair:</strong> Similar to the arthroscopic approach but performed through a larger incision. This might be chosen for complex tears, revision surgeries, or surgeon preference.</li>
 <li><strong>Latarjet Procedure (Bone Graft):</strong> This open procedure is often used for recurrent instability, especially when there is significant bone loss from the <strong>glenoid</strong> socket or if previous soft tissue repairs have failed. It involves transferring a piece of bone (the coracoid process) along with its attached tendons to the front of the glenoid socket. This <strong>bone graft</strong> provides a bony block, preventing the humeral head from dislocating forward, and the transferred tendons add dynamic stability. Resources like Nuffield Health and South Tees mention this procedure.</li>
 <li><strong>Capsular Shift/Plication:</strong> This procedure involves tightening the stretched joint capsule, often performed arthroscopically alongside a <strong>Bankart repair</strong>, to reduce overall <strong>joint laxity</strong>.</li>
@@ -58,11 +58,11 @@ order: 47
 </ul>
 <p>Your <strong>orthopaedic surgeon</strong> will discuss the most appropriate <strong>surgical procedure</strong> based on your individual diagnosis. Most <strong>shoulder stabilisation</strong> surgeries are performed under <strong>general anaesthetic</strong>, often combined with a <strong>nerve block</strong> for post-operative <strong>pain control</strong>.</p>
 <h3 id="recoveryandrehabilitationafterstabilisationsurgery">Recovery and Rehabilitation After Stabilisation Surgery</h3>
-<p>Recovery after <strong>shoulder stabilisation surgery</strong> is a gradual process requiring commitment to a <strong>rehabilitation program</strong>. Here’s a general outline:</p>
+<p>Recovery after <strong>shoulder stabilisation surgery</strong> is a gradual process requiring commitment to a <strong>rehabilitation programme</strong>. Here’s a general outline:</p>
 <ul>
 <li><strong>Immobilisation:</strong> You will wear a <strong>sling</strong> for several weeks (typically 3-6 weeks) to protect the <strong>repair</strong> and allow tissues to heal. Your surgeon will advise on when and how to remove the <strong>sling</strong>, usually only for specific <strong>exercises</strong> initially. Resources from South Tees Hospitals and ROH NHS Trust highlight this period.</li>
 <li><strong>Pain Management:</strong> Pain is expected after <strong>surgery</strong>. Your <strong>surgeon</strong> will prescribe pain medication, and <strong>nerve blocks</strong> administered during surgery provide initial relief. Using ice packs as directed can also help manage pain and swelling.</li>
-<li><strong>Physiotherapy:</strong> This is arguably the most critical part of recovery. You will work closely with a <strong>physiotherapist</strong>, starting with gentle passive and active-assisted <strong>range of motion exercises</strong> while still in the <strong>sling</strong>. As healing progresses, the program will focus on:<ul>
+<li><strong>Physiotherapy:</strong> This is arguably the most critical part of recovery. You will work closely with a <strong>physiotherapist</strong>, starting with gentle passive and active-assisted <strong>range of motion exercises</strong> while still in the <strong>sling</strong>. As healing progresses, the programme will focus on:<ul>
 <li>Regaining full <strong>range of motion</strong>.</li>
 <li><strong>Strengthening exercises</strong> for the rotator cuff and surrounding shoulder <strong>muscles</strong>.</li>
 <li>Improving <strong>shoulder stability</strong> and control.</li>
@@ -75,7 +75,7 @@ order: 47
 <p>It's crucial to follow your <strong>surgeon's</strong> and <strong>physiotherapist's</strong> instructions carefully to optimise healing and minimise the risk of <strong>complications</strong> like stiffness, re-injury, or <strong>nerve damage</strong>. Full recovery and return to peak performance can take 6-12 months.</p>
 <h3 id="takeawayandnextsteps">Takeaway and Next Steps</h3>
 <p><strong>Dislocated shoulder stabilisation</strong> is a vital treatment for individuals suffering from recurrent <strong>shoulder instability</strong>. While <strong>non-surgical treatment</strong> like <strong>physiotherapy</strong> can be effective for some, <strong>stabilisation surgery</strong> offers a reliable solution for repairing structural damage and preventing future dislocations, allowing a return to an active lifestyle. Procedures like <strong>arthroscopic Bankart repair</strong> and the <strong>Latarjet procedure</strong> are common surgical options tailored to individual needs.</p>
-<p>Successful outcomes rely heavily on accurate diagnosis, appropriate <strong>surgical treatment</strong>, and dedicated adherence to a post-operative <strong>rehabilitation program</strong>.</p>
+<p>Successful outcomes rely heavily on accurate diagnosis, appropriate <strong>surgical treatment</strong>, and dedicated adherence to a post-operative <strong>rehabilitation programme</strong>.</p>
 <p>If you are experiencing symptoms of <strong>shoulder instability</strong> or have suffered a <strong>dislocated shoulder</strong>, seeking expert medical advice is essential.</p>
 <p><strong>Ready to discuss your shoulder concerns?</strong></p>
 <ul>

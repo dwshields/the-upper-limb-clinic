@@ -17,10 +17,10 @@ order: 61
 <ul>
 <li><strong>Inflammation of tendons:</strong> Specifically, the APL and EPB tendons.</li>
 <li><strong>Tenosynovitis:</strong> Inflammation of the synovial sheath that covers these tendons.</li>
-<li><strong>Location:</strong> The pain is typically localized to the <strong>thumb side of the wrist</strong>, often radiating up the forearm or down into the thumb.</li>
+<li><strong>Location:</strong> The pain is typically localised to the <strong>thumb side of the wrist</strong>, often radiating up the forearm or down into the thumb.</li>
 </ul>
 <p>Understanding this mechanism is crucial because it helps explain why certain activities exacerbate the pain and why specific <strong>De Quervain's tenosynovitis treatment</strong> strategies are effective.</p>
-<h3 id="recognizingthesymptomsisitdequervains">Recognizing the Symptoms: Is It De-Quervain's?</h3>
+<h3 id="recognizingthesymptomsisitdequervains">Recognising the Symptoms: Is It De-Quervain's?</h3>
 <p>The symptoms of De Quervain's tenosynovitis usually develop gradually, but they can also appear suddenly. The primary and most noticeable symptom is <strong>pain over the thumb side of your wrist</strong>. This pain might:</p>
 <ul>
 <li>Appear gradually or suddenly.</li>
@@ -40,7 +40,7 @@ order: 61
 <li><strong>Difficulty with fine motor skills:</strong> Tasks requiring precise thumb movements can become challenging.</li>
 <li><strong>Numbness:</strong> Occasionally, numbness may be felt on the back of the thumb and index finger due to irritation of a nearby nerve branch.</li>
 </ul>
-<p>A common diagnostic tool used by healthcare professionals is the <strong>Finkelstein test</strong>. To perform this test (though it's best done by a professional to avoid further irritation), you make a fist with your fingers closed over your thumb, and then bend your wrist towards your little finger. If this movement causes significant pain on the thumb side of your wrist, it's a strong indicator of De Quervain's tenosynovitis. Recognizing these <strong>De Quervain's tenosynovitis symptoms</strong> early can lead to more effective and quicker treatment.</p>
+<p>A common diagnostic tool used by healthcare professionals is the <strong>Finkelstein test</strong>. To perform this test (though it's best done by a professional to avoid further irritation), you make a fist with your fingers closed over your thumb, and then bend your wrist towards your little finger. If this movement causes significant pain on the thumb side of your wrist, it's a strong indicator of De Quervain's tenosynovitis. Recognising these <strong>De Quervain's tenosynovitis symptoms</strong> early can lead to more effective and quicker treatment.</p>
 <h3 id="uncoveringthecausesandriskfactors">Uncovering the Causes and Risk Factors</h3>
 <p>While the exact cause of De Quervain's tenosynovitis isn't always clear, it's strongly linked to <strong>chronic overuse of the wrist and thumb</strong>. Any activity that involves repetitive hand or wrist movements, particularly those involving forceful gripping or sideways deviation of the wrist while gripping with the thumb, can contribute to the condition.</p>
 <p><strong>Common causes and risk factors include:</strong></p>
@@ -71,7 +71,7 @@ order: 61
 <li><strong>Rest and Activity Modification:</strong> This is the cornerstone of treatment.<ul>
 <li>Avoid or reduce activities that aggravate your pain, especially repetitive thumb and wrist movements.</li>
 <li>Learn new ways to perform tasks that put less stress on your wrist and thumb. Your <strong>occupational health service</strong> or a hand therapist can provide guidance.</li></ul></li>
-<li><strong>Splinting:</strong> Wearing a <strong>De Quervain's tenosynovitis splint</strong>, often a thumb spica splint, helps to immobilize the thumb and wrist. This rests the affected tendons and prevents movements that cause pain.<ul>
+<li><strong>Splinting:</strong> Wearing a <strong>De Quervain's tenosynovitis splint</strong>, often a thumb spica splint, helps to immobilise the thumb and wrist. This rests the affected tendons and prevents movements that cause pain.<ul>
 <li>The splint is typically worn continuously for several weeks, or at least during activities that cause pain and at night.</li></ul></li>
 <li><strong>Ice or Heat Therapy:</strong><ul>
 <li><strong>Ice packs</strong> can be applied to the affected area for 15-20 minutes several times a day to help reduce swelling and pain, especially after activity.</li>
@@ -90,7 +90,7 @@ order: 61
 <p>For the approximately 20% of patients who do not find lasting relief from non-surgical treatments, or for those with severe and persistent symptoms, <strong>De Quervain's tenosynovitis surgery</strong> may be recommended.</p>
 <p>The surgical procedure is called a "De Quervain's release" or "first dorsal compartment release." The goal is to open up the tunnel (tendon sheath) to create more space for the irritated tendons, thereby relieving pressure and friction.</p>
 <ul>
-<li><strong>Procedure:</strong> The surgery is typically performed as an <strong>outpatient procedure</strong>, meaning you can go home the same day. It can be done under local anesthesia (numbing only the hand and wrist area), regional anesthesia (numbing the arm), or general anesthesia.</li>
+<li><strong>Procedure:</strong> The surgery is typically performed as an <strong>outpatient procedure</strong>, meaning you can go home the same day. It can be done under local anaesthesia (numbing only the hand and wrist area), regional anaesthesia (numbing the arm), or general anaesthesia.</li>
 <li>The surgeon makes a small incision over the affected area on the thumb side of your wrist.</li>
 <li>The tight sheath covering the tendons is carefully cut (released), allowing the tendons to glide more freely.</li>
 <li>The incision is then closed with stitches.</li>

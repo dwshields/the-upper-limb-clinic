@@ -29,7 +29,7 @@ order: 36
 <li>Reduced range of motion.</li>
 <li><strong>Elbow clunking</strong> or catching sensations.</li>
 </ul>
-<p>Diagnosing an elbow ligament injury typically involves a physical examination where your surgeon assesses pain points, stability (using specific stress tests like the <strong>valgus stress</strong> test for the UCL), and range of motion. Imaging tests like X-rays (to rule out fractures) and MRI scans (to visualize the soft tissues like ligaments) are often used to confirm the diagnosis and determine the extent of the tear.</p>
+<p>Diagnosing an elbow ligament injury typically involves a physical examination where your surgeon assesses pain points, stability (using specific stress tests like the <strong>valgus stress</strong> test for the UCL), and range of motion. Imaging tests like X-rays (to rule out fractures) and MRI scans (to visualise the soft tissues like ligaments) are often used to confirm the diagnosis and determine the extent of the tear.</p>
 <h3 id="treatmentpathwaysfromconservativecaretosurgicalintervention">Treatment Pathways: From Conservative Care to Surgical Intervention</h3>
 <p>Not every elbow ligament injury requires surgery. The best treatment approach depends on the specific ligament injured, the severity of the tear, the patient's activity level, and their functional goals.</p>
 <p><strong>1. Non-Surgical Treatment:</strong></p>
@@ -48,18 +48,18 @@ order: 36
 <ul>
 <li><strong>Elbow Ligament Repair:</strong> If the ligament is torn directly off the bone (an avulsion), it might be possible to surgically reattach it using sutures or <strong>suture anchors</strong>. This is more common for acute traumatic injuries, particularly involving the LCL (<strong>lateral collateral ligament repair elbow</strong>) or MCL (<strong>medial collateral ligament repair elbow</strong>). The goal is an anatomical repair, reattaching the ligament to its original footprint on the bone (e.g., <strong>lateral epicondyle</strong>, <strong>medial epicondyle</strong>).</li>
 <li><strong>Elbow Ligament Reconstruction:</strong> This is necessary when the ligament tissue itself is too damaged or degenerated for a direct repair, or in chronic cases. <strong>Elbow ligament reconstruction</strong> involves replacing the damaged ligament with a <strong>tendon graft</strong>. This graft acts as a scaffold for new ligament tissue to grow onto.<ul>
-<li><strong>Ulnar Collateral Ligament (UCL) Reconstruction (Tommy John Surgery):</strong> This is the most well-known type. The graft (often taken from the patient's own forearm - <strong>palmaris longus</strong>, hamstring, or foot, or sometimes using donor tissue) is passed through bone tunnels drilled in the humerus and ulna to recreate the path of the original UCL. Techniques like the <strong>docking technique</strong> aim to minimize tissue disruption and allow robust graft tensioning.</li>
+<li><strong>Ulnar Collateral Ligament (UCL) Reconstruction (Tommy John Surgery):</strong> This is the most well-known type. The graft (often taken from the patient's own forearm - <strong>palmaris longus</strong>, hamstring, or foot, or sometimes using donor tissue) is passed through bone tunnels drilled in the humerus and ulna to recreate the path of the original UCL. Techniques like the <strong>docking technique</strong> aim to minimise tissue disruption and allow robust graft tensioning.</li>
 <li><strong>Lateral Collateral Ligament (LCL) Reconstruction:</strong> Similar principles apply, using a graft to restore the stability on the outside of the elbow.</li></ul></li>
 </ul>
 <p>The choice between repair and reconstruction depends on the specific injury pattern and tissue quality, as determined by your <strong>orthopaedic surgeon</strong>.</p>
 <h3 id="thesurgicalprocedurewhatdoeselbowligamentsurgeryinvolve">The Surgical Procedure: What Does Elbow Ligament Surgery Involve?</h3>
-<p><strong>Elbow ligament repair/reconstruction</strong> is typically performed under general anesthesia (you'll be asleep) often combined with a <strong>nerve block</strong> to provide extended pain relief after the surgery.</p>
+<p><strong>Elbow ligament repair/reconstruction</strong> is typically performed under general anaesthesia (you'll be asleep) often combined with a <strong>nerve block</strong> to provide extended pain relief after the surgery.</p>
 <p>The basic steps usually involve:</p>
 <ol>
 <li><strong>Incision:</strong> The surgeon makes an incision over the affected side of the elbow (inner side for UCL/MCL, outer side for LCL). Care is taken to protect nearby nerves (especially the ulnar nerve during UCL surgery) and blood vessels.</li>
 <li><strong>Exposure:</strong> Muscles and other tissues are carefully moved aside to expose the damaged ligament and the bones where it attaches.</li>
 <li><strong>Repair or Reconstruction:</strong><ul>
-<li><em>Repair:</em> The torn ligament is reattached to the bone using sutures passed through <strong>drill holes</strong> or specialized <strong>suture anchors</strong>.</li>
+<li><em>Repair:</em> The torn ligament is reattached to the bone using sutures passed through <strong>drill holes</strong> or specialised <strong>suture anchors</strong>.</li>
 <li><em>Reconstruction:</em> If a <strong>tendon graft</strong> is needed, it's harvested (if using the patient's own tissue). Tunnels are drilled in the humerus and ulna (or radius, depending on the ligament) at the ligament's attachment points. The graft is passed through these tunnels and secured under appropriate tension, often using sutures, screws, or buttons. Various techniques exist, like the <strong>docking technique</strong> or modifications thereof.</li></ul></li>
 <li><strong>Closure:</strong> The overlying tissues and skin are closed with stitches.</li>
 </ol>
@@ -68,7 +68,7 @@ order: 36
 <p>Recovery after <strong>elbow ligament repair/reconstruction</strong> is a gradual process that requires patience and dedication, with <strong>physiotherapy</strong> playing a vital role. The specific <strong>rehabilitation protocol</strong> will vary depending on the procedure performed and your surgeon's preferences, but generally follows phases:</p>
 <ul>
 <li><strong>Initial Phase (Weeks 0-6): Protection and Early Motion:</strong><ul>
-<li>Your arm will likely be immobilized in a splint or brace, often locked at a specific angle initially.</li>
+<li>Your arm will likely be immobilised in a splint or brace, often locked at a specific angle initially.</li>
 <li>The primary goals are to protect the healing repair/graft, control pain and swelling, and begin very gentle <strong>range of motion</strong> exercises (often passive or active-assisted) as guided by your surgeon and therapist. Wrist and hand exercises are usually started early.</li></ul></li>
 <li><strong>Intermediate Phase (Weeks 6-12): Restoring Motion and Light Strengthening:</strong><ul>
 <li>The brace may be gradually unlocked or removed.</li>
@@ -76,10 +76,10 @@ order: 36
 <li>Light strengthening exercises for the elbow, forearm, and shoulder begin, avoiding stress on the healing ligament.</li></ul></li>
 <li><strong>Advanced Phase (Months 3-6+): Strengthening and Return to Activity:</strong><ul>
 <li>More advanced strengthening exercises are introduced.</li>
-<li>For athletes, sport-specific drills and a gradual <strong>return to sport</strong> program (like an interval throwing program after <strong>UCL reconstruction</strong>) will be implemented under supervision.</li></ul></li>
+<li>For athletes, sport-specific drills and a gradual <strong>return to sport</strong> programme (like an interval throwing programme after <strong>UCL reconstruction</strong>) will be implemented under supervision.</li></ul></li>
 <li><strong>Full Recovery:</strong> Achieving maximum strength and function can take 6-12 months, or even longer for high-level athletes returning to throwing.</li>
 </ul>
-<p><strong>Potential risks and complications</strong> associated with the surgery include infection, bleeding, nerve irritation or damage (particularly the ulnar nerve), stiffness, persistent pain, <strong>elbow instability</strong> (if the repair/reconstruction fails), and complications related to anesthesia or graft harvest. However, <strong>elbow ligament reconstruction</strong> generally has good success rates, especially <strong>UCL reconstruction</strong> in returning throwing athletes to their previous level of competition when combined with diligent rehabilitation.</p>
+<p><strong>Potential risks and complications</strong> associated with the surgery include infection, bleeding, nerve irritation or damage (particularly the ulnar nerve), stiffness, persistent pain, <strong>elbow instability</strong> (if the repair/reconstruction fails), and complications related to anaesthesia or graft harvest. However, <strong>elbow ligament reconstruction</strong> generally has good success rates, especially <strong>UCL reconstruction</strong> in returning throwing athletes to their previous level of competition when combined with diligent rehabilitation.</p>
 <h3 id="takingthenextsteptowardselbowstability">Taking the Next Step Towards Elbow Stability</h3>
 <p>Living with elbow pain and instability can significantly impact your quality of life and ability to participate in activities you enjoy. If you suspect an <strong>elbow ligament injury</strong>, seeking expert evaluation is crucial. <strong>Elbow ligament repair/reconstruction</strong> offers a reliable solution for restoring stability and function when conservative measures aren't enough.</p>
 <p>Remember, successful outcomes depend not only on skilled surgery but also on your commitment to the <strong>rehabilitation</strong> process. Working closely with your surgeon and physiotherapist is key to achieving the best possible result.</p>

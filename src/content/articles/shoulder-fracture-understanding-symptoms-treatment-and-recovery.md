@@ -21,14 +21,14 @@ order: 86
 <ul>
 <li><strong>Clavicle Fractures:</strong> Often caused by a direct blow to the shoulder or a fall onto an outstretched arm.</li>
 <li><strong>Scapula Fractures:</strong> Usually the result of high-energy trauma, such as a car accident.</li>
-<li><strong>Proximal Humerus Fractures:</strong> Common in older adults due to falls, especially those with osteoporosis. These can be further categorized as:<ul>
+<li><strong>Proximal Humerus Fractures:</strong> Common in older adults due to falls, especially those with osteoporosis. These can be further categorised as:<ul>
 <li><strong>Non-displaced fractures:</strong> The bone fragments remain aligned.</li>
 <li><strong>Displaced fractures:</strong> The bone fragments have shifted out of alignment.</li>
 <li><strong>Open fractures:</strong> The bone breaks through the skin (requires immediate medical attention).</li>
 <li><strong>Comminuted fractures:</strong> The bone breaks into multiple pieces.</li></ul></li>
 </ul>
 <h3 id="whatarethesymptomsofabrokenshoulder">What are the Symptoms of a Broken Shoulder?</h3>
-<p>Recognizing the symptoms of a shoulder fracture is essential for prompt diagnosis and treatment. Common symptoms include:</p>
+<p>Recognising the symptoms of a shoulder fracture is essential for prompt diagnosis and treatment. Common symptoms include:</p>
 <ul>
 <li><strong>Severe pain:</strong> Often described as a deep, aching pain that worsens with movement.</li>
 <li><strong>Swelling and bruising:</strong> Around the shoulder and upper arm.</li>
@@ -42,7 +42,7 @@ order: 86
 <h3 id="diagnosingashoulderfracture">Diagnosing a Shoulder Fracture</h3>
 <p>A healthcare provider will typically diagnose a shoulder fracture through a physical examination and imaging tests. These may include:</p>
 <ul>
-<li><strong>X-rays:</strong> To visualize the fracture and determine its type and severity.</li>
+<li><strong>X-rays:</strong> To visualise the fracture and determine its type and severity.</li>
 <li><strong>CT scans:</strong> To provide more detailed images of the bone and surrounding tissues, especially for complex fractures.</li>
 <li><strong>MRI scans:</strong> To assess soft tissue injuries, such as ligament or tendon damage.</li>
 </ul>
@@ -51,10 +51,10 @@ order: 86
 <p><strong>1. Non-Surgical Treatment:</strong></p>
 <p>Many shoulder fractures, particularly non-displaced fractures, can be treated non-surgically. This typically involves:</p>
 <ul>
-<li><strong>Immobilization:</strong> Using a sling or shoulder immobilizer to support the arm and prevent movement. The duration of sling use varies, but it's typically worn for several weeks.</li>
+<li><strong>Immobilisation:</strong> Using a sling or shoulder immobiliser to support the arm and prevent movement. The duration of sling use varies, but it's typically worn for several weeks.</li>
 <li><strong>Pain Management:</strong> Over-the-counter or prescription pain medications to alleviate pain and inflammation.</li>
 <li><strong>Icing:</strong> Applying ice packs to the shoulder for 15-20 minutes at a time, several times a day, to reduce swelling and pain.</li>
-<li><strong>Physical Therapy:</strong> Once the initial pain and swelling have subsided, physical therapy is crucial to restore range of motion, strength, and function. Exercises will gradually progress from gentle range of motion exercises to strengthening exercises.</li>
+<li><strong>Physiotherapy:</strong> Once the initial pain and swelling have subsided, physiotherapy is crucial to restore range of motion, strength, and function. Exercises will gradually progress from gentle range of motion exercises to strengthening exercises.</li>
 </ul>
 <p><strong>2. Surgical Treatment:</strong></p>
 <p>Surgery may be necessary for displaced fractures, open fractures, or fractures that involve significant ligament or tendon damage. Surgical options include:</p>
@@ -66,12 +66,12 @@ order: 86
 <h3 id="shoulderfracturerecoverytime">Shoulder Fracture Recovery Time</h3>
 <p>The recovery timeline for a shoulder fracture varies depending on the type and severity of the fracture, the treatment approach, and individual factors. However, here's a general guideline:</p>
 <ul>
-<li><strong>Initial Healing (0-6 weeks):</strong> Focus on pain management, immobilization, and gentle range of motion exercises.</li>
+<li><strong>Initial Healing (0-6 weeks):</strong> Focus on pain management, immobilisation, and gentle range of motion exercises.</li>
 <li><strong>Early Rehabilitation (6-12 weeks):</strong> Gradual increase in range of motion and strengthening exercises.</li>
 <li><strong>Late Rehabilitation (3-6 months):</strong> Continued strengthening and functional exercises to return to normal activities.</li>
 <li><strong>Full Recovery (6-12 months):</strong> Complete return to pre-injury activity level may take up to a year or longer.</li>
 </ul>
-<p>Adhering to the prescribed rehabilitation program and following your healthcare provider's instructions are essential for optimal recovery. Physiotherapy after shoulder fracture is very important.</p>
+<p>Adhering to the prescribed rehabilitation programme and following your healthcare provider's instructions are essential for optimal recovery. Physiotherapy after shoulder fracture is very important.</p>
 <h3 id="exercisesforshoulderfracturerecovery">Exercises for Shoulder Fracture Recovery</h3>
 <p>Rehabilitation exercises are crucial for regaining full function after a shoulder fracture. These exercises typically progress through different stages, starting with gentle range of motion exercises and gradually advancing to strengthening exercises. Examples include:</p>
 <ul>
@@ -81,9 +81,9 @@ order: 86
 <li><strong>Isometric Exercises:</strong> Contracting the shoulder muscles without moving the joint.</li>
 <li><strong>Resistance Band Exercises:</strong> Using resistance bands to strengthen the shoulder muscles.</li>
 </ul>
-<p>It's important to consult with a physical therapist to develop a personalized exercise program that is tailored to your specific needs and limitations.</p>
+<p>It's important to consult with a physiotherapist to develop a personalised exercise programme that is tailored to your specific needs and limitations.</p>
 <h3 id="returningtoactivitiesafterashoulderfracture">Returning to Activities After a Shoulder Fracture</h3>
-<p>Returning to activities after a shoulder fracture should be a gradual process, guided by your healthcare provider and physical therapist. Factors to consider include:</p>
+<p>Returning to activities after a shoulder fracture should be a gradual process, guided by your healthcare provider and physiotherapist. Factors to consider include:</p>
 <ul>
 <li><strong>Pain Level:</strong> Ensure that you can perform activities without significant pain.</li>
 <li><strong>Range of Motion:</strong> Achieve a sufficient range of motion to perform the necessary movements.</li>
@@ -115,10 +115,10 @@ order: 86
 <li>A shoulder fracture is a break in one or more of the bones that make up the shoulder joint.</li>
 <li>Symptoms include pain, swelling, bruising, and limited range of motion.</li>
 <li>Diagnosis is typically made through a physical examination and imaging tests.</li>
-<li>Treatment options include non-surgical measures (immobilization, pain management, physical therapy) and surgery.</li>
+<li>Treatment options include non-surgical measures (immobilisation, pain management, physiotherapy) and surgery.</li>
 <li>Recovery time varies depending on the type and severity of the fracture.</li>
 <li>Rehabilitation exercises are crucial for regaining full function.</li>
 <li>Preventive measures can help reduce the risk of shoulder fractures.</li>
 </ul>
-<p>If you are experiencing shoulder pain or suspect you may have a fracture, seeking prompt medical attention is essential. Contact David Shields at The Upper Limb Clinic to schedule a consultation and receive personalized care.</p>
+<p>If you are experiencing shoulder pain or suspect you may have a fracture, seeking prompt medical attention is essential. Contact David Shields at The Upper Limb Clinic to schedule a consultation and receive personalised care.</p>
 <p>To book an appointment, visit: <a href="https://www.circlehealthgroup.co.uk/consultants/david-shields">https://www.circlehealthgroup.co.uk/consultants/david-shields</a> or contact via email at info@theupperlimbclinic.co.uk for an appointment.</p>

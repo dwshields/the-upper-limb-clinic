@@ -22,8 +22,8 @@ Have you noticed lumps or thickening skin on your palm? Are one or more of your 
  	<li><strong>Contracture:</strong> These cords gradually tighten and shorten. As they pull on the fingers, they cause one or more <strong>fingers</strong> (most commonly the ring and little fingers) to bend inwards towards the <strong>palm</strong>. This bent position is the 'contracture' part of the name.</li>
 </ol>
 It becomes difficult, and eventually impossible, to fully <strong>straighten</strong> the affected <strong>fingers</strong>. This can interfere with simple actions like shaking hands, washing your face, wearing gloves, or placing your hand flat on a surface.
-<h3 id="recognizingthesignssymptomsandearlystages">Recognizing the Signs: Symptoms and Early Stages</h3>
-<strong>Dupuytren's contracture</strong> typically progresses slowly. Recognizing the <strong>early stages</strong> is key to understanding the condition, although treatment isn't always necessary immediately.
+<h3 id="recognizingthesignssymptomsandearlystages">Recognising the Signs: Symptoms and Early Stages</h3>
+<strong>Dupuytren's contracture</strong> typically progresses slowly. Recognising the <strong>early stages</strong> is key to understanding the condition, although treatment isn't always necessary immediately.
 <h4 id="earlysymptoms">Early Symptoms:</h4>
 <ul>
  	<li><strong>Thickening Skin:</strong> You might first notice areas of thickened skin on your palm.</li>
@@ -59,7 +59,7 @@ While the exact trigger for the changes in the <strong>palmar fascia</strong> is
  	<li><strong>Epilepsy</strong> (and potentially some medications used to treat it)</li>
 </ul>
 </li>
- 	<li><strong>Previous Hand Trauma or Manual Labor:</strong> While less definitively proven than other factors, some studies suggest a possible link with repetitive handling of <strong>vibrating tools</strong> or previous hand injuries, though this is debated.</li>
+ 	<li><strong>Previous Hand Trauma or Manual Labour:</strong> While less definitively proven than other factors, some studies suggest a possible link with repetitive handling of <strong>vibrating tools</strong> or previous hand injuries, though this is debated.</li>
 </ul>
 It's crucial to remember that having one or more <strong>risk factors</strong> doesn't guarantee you'll develop <strong>Dupuytren's contracture</strong>, and some people develop it with no obvious risk factors present. The underlying cause seems to be a complex interplay between <strong>genetic</strong> susceptibility and potential environmental or health triggers.
 <h3 id="navigatingdiagnosisandtreatmentoptions">Navigating Diagnosis and Treatment Options</h3>
@@ -79,7 +79,7 @@ Treatment for <strong>Dupuytren's contracture</strong> aims to improve <strong>f
  	<li><strong>Non-Surgical Treatments:</strong> These are often considered for moderate contractures or for patients who prefer to avoid or are unsuitable for surgery.
 <ul>
  	<li><strong>Needle Fasciotomy (or Needle Aponeurotomy):</strong> This minimally invasive procedure is often done under <strong>local anaesthetic</strong>. A <strong>hand surgeon</strong> uses the tip of a hypodermic <strong>needle</strong> to make <strong>small tears</strong> in the tight <strong>cord</strong>, weakening it until the <strong>finger</strong> can be manipulated and <strong>straightened</strong>. Recovery is typically quick.</li>
- 	<li><strong>Collagenase Injection:</strong> This involves injecting an enzyme (<strong>collagenase</strong>) directly into the <strong>Dupuytren's cord</strong>. The enzyme works to dissolve and weaken the collagen fibers in the cord over 24-72 hours. Following the <strong>injection</strong>, the doctor manipulates the <strong>finger</strong> to break the cord and <strong>straighten</strong> it. Swelling, bruising, and temporary pain at the <strong>injection site</strong> are common.</li>
+ 	<li><strong>Collagenase Injection:</strong> This involves injecting an enzyme (<strong>collagenase</strong>) directly into the <strong>Dupuytren's cord</strong>. The enzyme works to dissolve and weaken the collagen fibres in the cord over 24-72 hours. Following the <strong>injection</strong>, the doctor manipulates the <strong>finger</strong> to break the cord and <strong>straighten</strong> it. Swelling, bruising, and temporary pain at the <strong>injection site</strong> are common.</li>
 </ul>
 </li>
  	<li><strong>Surgical Treatments:</strong> Surgery is often recommended for more severe contractures or when non-surgical options are not suitable or have failed. The goal is to remove the diseased <strong>fascia tissue</strong>.
@@ -104,7 +104,7 @@ Whether you undergo treatment or are in the observation stage, managing <strong>
  	<li><strong>Adaptations:</strong> If hand function is limited, simple adaptations or assistive devices might help with daily tasks.</li>
 </ul>
 <h3 id="keytakeaways">Key Takeaways</h3>
-<strong>Dupuytren's contracture</strong> is a progressive <strong>hand</strong> condition characterized by thickening tissue (<strong>palmar fascia</strong>) that forms <strong>nodules</strong> and <strong>cords</strong>, eventually causing <strong>fingers</strong> to bend towards the <strong>palm</strong>.
+<strong>Dupuytren's contracture</strong> is a progressive <strong>hand</strong> condition characterised by thickening tissue (<strong>palmar fascia</strong>) that forms <strong>nodules</strong> and <strong>cords</strong>, eventually causing <strong>fingers</strong> to bend towards the <strong>palm</strong>.
 <ul>
  	<li><strong>Symptoms:</strong> Start with palm thickening, lumps (<strong>nodules</strong>), and progress to <strong>cords</strong> and <strong>finger</strong> bending (<strong>contracture</strong>).</li>
  	<li><strong>Risk Factors:</strong> Include <strong>genetics</strong> (especially <strong>Northern European descent</strong>), increasing age, male sex, <strong>family history</strong>, <strong>smoking</strong>, <strong>alcohol</strong> use, and conditions like <strong>diabetes</strong>.</li>
